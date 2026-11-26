@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gem Rings: Rotate Ring Puzzle — Untangle Rings &amp; Unlock 6 Themes</title>
+  <meta name="description" content="Rotate and untangle colorful interlocked rings in this relaxing offline brain puzzle. 1,000+ levels, 6 unlockable themes, no timer, and Momo the red panda!">
+  <link rel="canonical" href="https://ashbuild.app/apps/gemrings/">
+  <meta name="theme-color" content="#2d1e9b">
+  <link rel="icon" type="image/png" href="static/img/favicon.png">
+  <link rel="apple-touch-icon" href="static/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ashbuild.app/apps/gemrings/">
+  <meta property="og:title" content="Gem Rings: Rotate Ring Puzzle">
+  <meta property="og:description" content="Rotate &amp; untangle rings! Relaxing offline circle puzzle with 6 custom themes and 1,000+ levels.">
+  <meta property="og:image" content="https://ashbuild.app/apps/gemrings/static/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Gem Rings: Rotate Ring Puzzle","operatingSystem":"Android","applicationCategory":"GameApplication","url":"https://ashbuild.app/apps/gemrings/","image":"https://ashbuild.app/apps/gemrings/static/img/icon-512.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Ash Build","url":"https://ashbuild.app","email":"contact@ashbuild.app"}}
+  </script>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Gem Rings home"><img src="static/img/icon-192.png" alt="" width="42" height="42">Gem Rings</a>
+    <div class="nav-links">
+      <a href="#how">How to Play</a>
+      <a href="#themes">6 Themes</a>
+      <a href="support/">Support</a>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.ashbuild.rings" rel="noopener">Get on Play</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- ================= hero ================= -->
+  <header class="hero">
+    <div class="sparkles" data-count="22" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="reveal in">
+        <h1 class="outlined gold">Gem Rings</h1>
+        <div class="sub outlined">Rotate Ring Puzzle</div>
+        <p class="lead">Rotate, untangle, and pop every ring! 1,000+ relaxing offline puzzles, 6 gorgeous themes, and Momo the red panda.</p>
+        <div class="cta">
+          <a class="badge-store" id="get" href="https://play.google.com/store/apps/details?id=com.ashbuild.rings" rel="noopener" aria-label="Get Gem Rings on Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M3.6 2.2 13.4 12 3.6 21.8a1.4 1.4 0 0 1-.6-1.2V3.4c0-.5.2-.9.6-1.2Z"/><path fill="#60a5fa" d="M16.9 8.5 13.4 12 3.6 2.2c.4-.3 1-.3 1.5 0l11.8 6.3Z"/><path fill="#f87171" d="M16.9 15.5 5.1 21.8c-.5.3-1.1.3-1.5 0l9.8-9.8 3.5 3.5Z"/><path fill="#fbbf24" d="m20.3 10.3-3.4-1.8-3.5 3.5 3.5 3.5 3.4-1.8c1-.6 1-2.8 0-3.4Z"/></svg>
+            <span><small>Get it on</small><b>Google Play</b></span>
+          </a>
+          <a class="btn btn-gold" href="#themes">Explore 6 Themes</a>
+        </div>
+        <p class="note">Free to play · 100% playable offline · Zero timers · Fair ads</p>
+      </div>
+
+      <div class="stage" aria-label="Interactive Gem Rings logo with Momo">
+        <div class="rays" aria-hidden="true"></div>
+        <div class="glow" aria-hidden="true"></div>
+        <img class="orbit o1" src="static/img/gem-ruby.webp" alt="" width="82">
+        <img class="orbit o2" src="static/img/gem-diamond.webp" alt="" width="86">
+        <img class="orbit o3" src="static/img/gem-emerald.webp" alt="" width="78">
+        <img class="orbit o4" src="static/img/jelly-star.webp" alt="" width="82">
+        <button class="hero-ring-btn" id="heroSpin" type="button" aria-label="Spin Gem Rings">
+          <span class="body">
+            <img src="static/img/hero-momo-rings.webp" alt="Momo the red panda peeking through four glossy interlocked puzzle rings" width="420">
+          </span>
+        </button>
+        <div class="spin-hint" id="spinHint">Tap to spin!</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= how it works ================= -->
+  <section class="section" id="how">
+    <div class="wrap center">
+      <div class="reveal">
+        <span class="eyebrow">Simple to learn · Deep to master</span>
+        <h2>Rotate. Untangle. Pop!</h2>
+        <p class="intro">One finger is all it takes — with crisp tactile ticks, smart sliding bars, and big chain reactions.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <span class="num">1</span>
+          <div class="art"><img class="wiggle" src="static/img/momo_wave.webp" alt="Momo waving with a glossy ring" width="180" loading="lazy"></div>
+          <h3>Rotate with one finger</h3>
+          <p>Spin any free ring to line up its opening with its clip. Lift your finger to pop it cleanly free.</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">2</span>
+          <div class="art"><img class="wiggle" src="static/img/icon-hammer.webp" alt="Hammer booster icon" width="170" loading="lazy"></div>
+          <h3>Slide bars &amp; use boosters</h3>
+          <p>Slide straight, L-shaped, and U-shaped bars out of silver sleeves — or tap Hint &amp; Hammer when stuck.</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">3</span>
+          <div class="art"><img class="wiggle" src="static/img/icon-jar.webp" alt="Momo's treasure jar" width="170" loading="lazy"></div>
+          <h3>Chain pops &amp; fill the jar</h3>
+          <p>Freeing one ring triggers cascading combos and flies hidden gems straight into Momo's Treasure Jar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 6 themes ================= -->
+  <section class="section themes-bg" id="themes">
+    <div class="sparkles" data-count="18" aria-hidden="true"></div>
+    <div class="wrap center" style="position:relative">
+      <div class="reveal">
+        <span class="eyebrow">Play your style</span>
+        <h2>6 Unlockable Themes</h2>
+        <p class="intro">Every theme transforms the rings, background, collectible charms, pop sounds, and particles — switch anytime, even mid-level!</p>
+      </div>
+      <div class="themes-grid">
+        <article class="theme-card reveal">
+          <div class="preview"><img src="static/img/theme-classic.webp" alt="Classic flat rings on warm cream paper" loading="lazy"><span class="badge">Default</span></div>
+          <div class="info"><h3>Classic</h3><p>Crisp matte rings with clean depth on warm cream paper.</p></div>
+        </article>
+        <article class="theme-card reveal">
+          <div class="preview"><img src="static/img/theme-jelly.webp" alt="Glossy Jelly translucent rings on pastel sky" loading="lazy"><span class="badge">Free at Lv 20</span></div>
+          <div class="info"><h3>Glossy Jelly</h3><p>Juicy, luminous candy-gloss rings with bouncy pop cubes.</p></div>
+        </article>
+        <article class="theme-card reveal">
+          <div class="preview"><img src="static/img/theme-jewelry.webp" alt="Gold Jewelry metallic rings with gem clips" loading="lazy"><span class="badge">Free at Lv 50</span></div>
+          <div class="info"><h3>Gold Jewelry</h3><p>Polished gold, silver &amp; bronze metal with sparkling rubies and diamonds.</p></div>
+        </article>
+        <article class="theme-card reveal">
+          <div class="preview"><img src="static/img/theme-candy.webp" alt="Candy striped rings with sugar sparkle" loading="lazy"><span class="badge">Free at Lv 100</span></div>
+          <div class="info"><h3>Candy</h3><p>Sweet candy-cane stripes, frosted cupcakes, and sugar bursts.</p></div>
+        </article>
+        <article class="theme-card reveal">
+          <div class="preview"><img src="static/img/theme-neon.webp" alt="Neon glowing tube rings on dark grid" loading="lazy"><span class="badge">Free at Lv 175</span></div>
+          <div class="info"><h3>Neon</h3><p>Electric glowing tubes and vibrant dark-mode bloom.</p></div>
+        </article>
+        <article class="theme-card reveal">
+          <div class="preview"><img src="static/img/theme-ice.webp" alt="Frosty see-through Ice rings" loading="lazy"><span class="badge">Free at Lv 250</span></div>
+          <div class="info"><h3>Ice</h3><p>Frosty translucent crystal rings that shatter into icy shards.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= screenshots ================= -->
+  <section class="section screens-bg" id="screens">
+    <div class="wrap center">
+      <div class="reveal">
+        <span class="eyebrow">Inside the game</span>
+        <h2>Crafted for pure flow</h2>
+        <p class="intro">Silky 60 fps rotation, fixed studio highlights, gentle haptics, and zero clutter.</p>
+      </div>
+      <div class="phones reveal">
+        <figure class="phone"><img src="static/img/shot-jelly.webp" alt="Glossy Jelly ring cascade with Fantastic praise and Momo" loading="lazy"><figcaption>Chain Pops</figcaption></figure>
+        <figure class="phone"><img src="static/img/shot-themes.webp" alt="Themes screen showing all 6 unlockable themes" loading="lazy"><figcaption>6 Themes</figcaption></figure>
+        <figure class="phone"><img src="static/img/shot-neon.webp" alt="Neon glowing puzzle board mid-pop" loading="lazy"><figcaption>Neon Glow</figcaption></figure>
+        <figure class="phone"><img src="static/img/shot-candy.webp" alt="Candy theme with Hammer booster smashing a ring" loading="lazy"><figcaption>Boosters</figcaption></figure>
+        <figure class="phone"><img src="static/img/shot-jewelry.webp" alt="Gold Jewelry theme with sparkling gems" loading="lazy"><figcaption>Gem Hunt</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= fair play ================= -->
+  <section class="section" id="fair">
+    <div class="wrap center">
+      <div class="reveal">
+        <span class="eyebrow">Respectful design</span>
+        <h2>No gimmicks. Just great puzzles.</h2>
+        <p class="intro">Built to be the ring puzzle we actually wanted on our own phones.</p>
+      </div>
+      <div class="fair">
+        <article class="fact reveal">
+          <div class="ico green">✈</div>
+          <h3>100% Offline</h3>
+          <p>Play all 1,000+ levels on planes, trains, or anywhere with zero Wi-Fi required.</p>
+        </article>
+        <article class="fact reveal">
+          <div class="ico sky">∞</div>
+          <h3>No Timers</h3>
+          <p>Take your time, think ahead, and unwind without stressful countdown clocks.</p>
+        </article>
+        <article class="fact reveal">
+          <div class="ico panda">♥</div>
+          <h3>Fair Ads Only</h3>
+          <p>Never mid-level. Optional videos double rewards, and every theme can be unlocked free by playing.</p>
+        </article>
+        <article class="fact reveal">
+          <div class="ico gold">★</div>
+          <h3>No Fake Rivals</h3>
+          <p>No fake bot leaderboards — just real progress, gifts every 5 levels, and Momo's Treasure Jar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq" style="padding-top:20px">
+    <div class="wrap center">
+      <div class="reveal">
+        <span class="eyebrow">Quick answers</span>
+        <h2>Frequently asked</h2>
+      </div>
+      <div class="faq reveal" style="text-align:left">
+        <details><summary>Can I unlock all 6 themes for free?</summary><p>Yes! Every theme unlocks automatically just by playing: Glossy Jelly at level 20, Gold Jewelry at level 50, Candy at level 100, Neon at level 175, and Ice at level 250. If you don't want to wait, you can optionally unlock individual themes or the All Themes pack on the Themes screen.</p></details>
+        <details><summary>Does Gem Rings work without internet?</summary><p>Yes — every level, theme, sound, and booster works completely offline. Video reward buttons simply hide when you're offline so nothing gets in your way.</p></details>
+        <details><summary>Do I need an account to play?</summary><p>No account or sign-up is ever required. Your progress is saved privately on your phone, and any Google Play theme purchases automatically restore if you reinstall.</p></details>
+        <details><summary>Need help with a bug or purchase?</summary><p>Check our <a href="support/">Support page</a> or email us anytime at <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta-band reveal">
+    <img class="momo l" src="static/img/momo_cheer.webp" alt="" loading="lazy">
+    <img class="momo r" src="static/img/momo_thumbsup.webp" alt="" loading="lazy">
+    <h2>Ready to untangle?</h2>
+    <p>Download Gem Rings free on Android and start popping rings with Momo today.</p>
+    <a class="badge-store" href="https://play.google.com/store/apps/details?id=com.ashbuild.rings" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M3.6 2.2 13.4 12 3.6 21.8a1.4 1.4 0 0 1-.6-1.2V3.4c0-.5.2-.9.6-1.2Z"/><path fill="#60a5fa" d="M16.9 8.5 13.4 12 3.6 2.2c.4-.3 1-.3 1.5 0l11.8 6.3Z"/><path fill="#f87171" d="M16.9 15.5 5.1 21.8c-.5.3-1.1.3-1.5 0l9.8-9.8 3.5 3.5Z"/><path fill="#fbbf24" d="m20.3 10.3-3.4-1.8-3.5 3.5 3.5 3.5 3.4-1.8c1-.6 1-2.8 0-3.4Z"/></svg>
+      <span><small>Download free on</small><b>Google Play</b></span>
+    </a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="static/img/icon-192.png" alt="" width="40" height="40">Gem Rings</a>
+      <p class="small">Rotate Ring Puzzle, crafted by Ash Build.<br>Package: <code>com.ashbuild.rings</code></p>
+    </div>
+    <div>
+      <h4>Game</h4>
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="#themes">6 Themes</a></li>
+        <li><a href="support/">Support &amp; FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="privacy/">Privacy Policy</a></li>
+        <li><a href="terms/">Terms of Use</a></li>
+        <li><a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Ash Build. All rights reserved.</span>
+      <a href="https://ashbuild.app">ashbuild.app</a>
+    </div>
+  </div>
+</footer>
+
+<script src="static/site.js" defer></script>
+</body>
+</html>
