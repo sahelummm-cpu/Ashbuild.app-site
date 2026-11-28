@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — SalahFirst</title>
+  <meta name="description" content="How SalahFirst handles your data: no accounts, on-device storage, local GPS, strict Android AccessibilityService privacy, Unity LevelPlay ads, and RevenueCat purchases.">
+  <link rel="canonical" href="https://salahfirst.ashbuild.app/privacy/">
+  <meta name="theme-color" content="#26336E">
+  <link rel="icon" type="image/png" href="../static/img/favicon.png">
+  <link rel="apple-touch-icon" href="../static/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../" aria-label="SalahFirst home">
+      <img src="../static/img/icon-192.png" alt="SalahFirst icon" width="38" height="38">
+      <span>SalahFirst</span>
+    </a>
+    <div class="nav-links">
+      <a href="../support/">Support</a>
+      <a href="../privacy/" aria-current="page">Privacy</a>
+      <a href="../terms/">Terms</a>
+      <a class="btn btn-indigo btn-sm" href="../">Home</a>
+    </div>
+  </div>
+</nav>
+
+<header class="doc-hero">
+  <div class="wrap-narrow">
+    <h1>Privacy Policy</h1>
+    <p>How SalahFirst (<code>com.ashbuild.salahfirst</code>) respects and protects your privacy.</p>
+    <span class="doc-meta">Effective &amp; Last Updated: November 28, 2026 · Published by Ash Build</span>
+  </div>
+</header>
+
+<main class="doc-main">
+  <div class="wrap-narrow">
+    <article class="doc-card">
+      <div class="doc-callout">
+        <strong>The short version:</strong> SalahFirst has <strong>no user accounts</strong> and stores your prayer logs, streaks, Quran bookmarks, journal entries, Qada counts, fasting logs, and App Lock rules <strong>privately on your phone</strong>. Your location is used on-device only and never uploaded to our servers.
+      </div>
+
+      <p>This Privacy Policy explains how <strong>Ash Build</strong> ("we", "us", "our") handles information in the <strong>SalahFirst</strong> Android application (package <code>com.ashbuild.salahfirst</code>) and on <code>salahfirst.ashbuild.app</code>.</p>
+
+      <h2>1. No Accounts — On-Device Data Only</h2>
+      <p>SalahFirst does not ask you to register, create an account, or provide your name, email address, or phone number. We do not operate a cloud database of user worship records.</p>
+      <p>The following data is stored solely in local storage (SQLite and app preferences) on your Android device:</p>
+      <ul>
+        <li>Daily prayer check-ins, streaks, Qada counts, and fasting logs;</li>
+        <li>Quran reading progress, bookmarks, and personal reflection journal notes;</li>
+        <li>Tasbih counts, bead themes, calculation method, adhan, and notification settings;</li>
+        <li>App Lock preferences (selected apps, prayer windows, and mode).</li>
+      </ul>
+      <p>If you use the optional <strong>Backup &amp; Restore</strong> feature in Settings, SalahFirst exports a JSON file directly to the location you choose on your device. We never see or receive that file.</p>
+
+      <h2>2. Location &amp; Compass</h2>
+      <p>If you grant optional Location permission, SalahFirst reads your latitude and longitude strictly <strong>on your device</strong> to calculate accurate prayer times, Hijri date offsets, and Qibla bearing. Your location is never transmitted to Ash Build servers or shared with third parties by us.</p>
+      <p>You may decline Location permission and pick a city manually at any time.</p>
+
+      <h2>3. Android AccessibilityService API Disclosure (Optional App Lock)</h2>
+      <p>SalahFirst offers an optional <strong>"Pray to Unlock" App Lock</strong> feature that helps you pause distracting apps during your chosen prayer windows. This feature is completely off by default and is only activated after you review our in-app Prominent Disclosure and explicitly enable it in Android Accessibility Settings.</p>
+      <p>When enabled, SalahFirst uses Android's <code>AccessibilityService</code> API (configured with <code>isAccessibilityTool="false"</code> and <code>canRetrieveWindowContent="false"</code>) for <strong>one single purpose</strong>: detecting the package name of the foreground app during an active prayer window so SalahFirst can show your prayer reminder screen.</p>
+      <ul>
+        <li><strong>Does NOT</strong> read, log, or access screen content, text, messages, notifications, keystrokes, or passwords;</li>
+        <li><strong>Does NOT</strong> capture screenshots, record audio/video, or perform automated gestures/clicks;</li>
+        <li><strong>Does NOT</strong> change system settings without your permission or prevent you from disabling the service;</li>
+        <li><strong>Does NOT</strong> transmit app-usage data or your installed app list off your device — all checks happen 100% locally;</li>
+        <li>Essential apps (Phone, Dialer, Contacts, Emergency, Launcher, Android System, Settings) are always excluded from locking.</li>
+      </ul>
+      <p>You can pause or disable App Lock at any time in SalahFirst Settings or in Android <strong>Settings → Accessibility → SalahFirst</strong>.</p>
+
+      <h2>4. Quran Translations &amp; Audio Recitations</h2>
+      <p>Arabic Quran text, Hisnul Muslim duas, and the 99 Names of Allah are bundled offline inside the app. When you request English Quran translations, transliteration, or recitation audio, SalahFirst fetches public Quran content from Quran Foundation via our Cloudflare content proxy. These requests contain no personal account identifiers, prayer records, or location coordinates.</p>
+
+      <h2>5. Advertising (Free Version)</h2>
+      <p>The free version of SalahFirst displays limited ads (such as banner ads on non-worship list screens) using <strong>Unity LevelPlay</strong> mediation with the following ad network partners:</p>
+      <table class="doc-table">
+        <thead>
+          <tr>
+            <th>Partner</th>
+            <th>Purpose</th>
+            <th>Privacy Policy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Unity LevelPlay &amp; Unity Ads</strong></td>
+            <td>Ad mediation, ad delivery, frequency capping, fraud prevention</td>
+            <td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></td>
+          </tr>
+          <tr>
+            <td><strong>Meta Audience Network</strong></td>
+            <td>Ad delivery and measurement</td>
+            <td><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Privacy Policy</a></td>
+          </tr>
+          <tr>
+            <td><strong>Pangle</strong></td>
+            <td>Ad delivery and measurement</td>
+            <td><a href="https://www.pangleglobal.com/privacy" target="_blank" rel="noopener">Pangle Privacy Policy</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>These partners may collect standard device signals (such as the Android Advertising ID, IP address for coarse region/fraud prevention, device model, OS version, and ad interaction metrics) in accordance with their own privacy policies.</p>
+      <p><strong>Your ad privacy choices:</strong> You can switch between personalized and non-personalized ads anytime inside SalahFirst via <strong>Settings → Ad privacy</strong>, reset or delete your Android Advertising ID in Android <strong>Settings → Privacy → Ads</strong>, or upgrade to <strong>SalahFirst Pro</strong> to remove all ads completely (ads are not initialized for Pro users).</p>
+
+      <h2>6. In-App Purchases &amp; Subscriptions</h2>
+      <p>Optional <strong>SalahFirst Pro</strong> subscriptions (monthly, yearly with free trial) and lifetime purchases are processed securely through <strong>Google Play Billing</strong> and validated by <strong>RevenueCat</strong> using a randomly generated anonymous App User ID. We never receive your credit card, bank, or billing address details. See the <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <p>Because your personal app data lives only on your phone, you control it completely. Clear the app's storage or uninstall SalahFirst to erase all local records immediately. For step-by-step instructions (including resetting ad IDs and canceling Play subscriptions), see our <a href="../delete-account/">Delete Your Data</a> page.</p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>SalahFirst is intended for general audiences aged 13 and older. We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe a child has provided us personal information (for example, by email), please contact <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a> and we will delete it promptly.</p>
+
+      <h2>9. Your Privacy Rights (GDPR, UK GDPR, CCPA/CPRA)</h2>
+      <p>Depending on where you live, you may have rights to access, correct, delete, or restrict processing of personal data, and to opt out of personalized advertising. You can exercise these choices directly in SalahFirst (<strong>Settings → Ad privacy</strong>), in Android device settings, or by emailing us at <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a>.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy as SalahFirst evolves. Any updates will be posted on this page with an updated effective date.</p>
+
+      <h2>11. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy or your privacy in SalahFirst, please contact Ash Build at:<br>
+      <strong>Email:</strong> <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a><br>
+      <strong>Website:</strong> <a href="https://salahfirst.ashbuild.app/">https://salahfirst.ashbuild.app/</a></p>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../">
+          <img src="../static/img/icon-192.png" alt="SalahFirst icon" width="38" height="38">
+          <span>SalahFirst</span>
+        </a>
+        <p class="footer-desc">Pray first. Scroll later. Crafted by Ash Build.</p>
+      </div>
+      <div>
+        <h4>App</h4>
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../support/">Support &amp; FAQ</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.ashbuild.salahfirst" target="_blank" rel="noopener">Google Play</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="../privacy/">Privacy Policy</a></li>
+          <li><a href="../terms/">Terms of Use</a></li>
+          <li><a href="../delete-account/">Delete Your Data</a></li>
+          <li><a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Ash Build. All rights reserved.</span>
+      <a href="https://ashbuild.app">ashbuild.app</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../static/site.js" defer></script>
+</body>
+</html>

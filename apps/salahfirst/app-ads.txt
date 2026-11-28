@@ -1,0 +1,3 @@
+# Ash Build publisher app-ads.txt for SalahFirst (com.ashbuild.salahfirst)
+# Add your Unity LevelPlay, Unity Ads, Meta Audience Network, and Pangle publisher lines below.
+google.com, pub-6799355728341823, DIRECT, f08c47fec0942fa0

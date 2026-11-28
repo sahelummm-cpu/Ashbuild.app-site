@@ -57,6 +57,9 @@ $appMap = [
     'eggthief' => 'eggthief',
     'egg-thief' => 'eggthief',
     'posebuddy' => 'posebuddy',
+    'zakat' => 'zakat',
+    'salahfirst' => 'salahfirst',
+    'salah-first' => 'salahfirst',
 ];
 
 $requestUri = $_SERVER['REQUEST_URI'] ?? '/';
