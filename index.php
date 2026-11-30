@@ -60,6 +60,8 @@ $appMap = [
     'zakat' => 'zakat',
     'salahfirst' => 'salahfirst',
     'salah-first' => 'salahfirst',
+    'dino' => 'dino',
+    'dinoprank' => 'dino',
 ];
 
 $requestUri = $_SERVER['REQUEST_URI'] ?? '/';

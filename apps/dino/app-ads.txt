@@ -1,0 +1,2 @@
+# Ash Build publisher app-ads.txt for Dino Park Prankster 3D (com.dinoprank.jurassicchaos)
+google.com, pub-6799355728341823, DIRECT, f08c47fec0942fa0
