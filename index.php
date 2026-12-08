@@ -13,6 +13,8 @@
  * - squishybun.ashbuild.app (and squishy-bun.ashbuild.app)
  * - veil.ashbuild.app
  * - eggthief.ashbuild.app (and egg-thief.ashbuild.app)
+ * - posebuddy.ashbuild.app
+ * - liquidglass.ashbuild.app (and liquid-glass.ashbuild.app)
  * 
  * Clean URLs supported automatically:
  * - /policy
@@ -62,6 +64,8 @@ $appMap = [
     'salah-first' => 'salahfirst',
     'dino' => 'dino',
     'dinoprank' => 'dino',
+    'liquidglass' => 'liquidglass',
+    'liquid-glass' => 'liquidglass',
 ];
 
 $requestUri = $_SERVER['REQUEST_URI'] ?? '/';
