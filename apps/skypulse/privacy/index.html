@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy: SkyPulse</title>
+<meta name="description" content="What SkyPulse keeps on your phone, what it sends and why, and the choices you have.">
+<link rel="canonical" href="https://ashbuild.app/apps/skypulse/privacy/">
+<link rel="icon" type="image/png" href="../assets/skypulse-icon-96.png">
+<link rel="apple-touch-icon" href="../assets/skypulse-icon-192.png">
+<link rel="stylesheet" href="../assets/skypulse.css?v=1">
+<meta name="theme-color" content="#09090B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SkyPulse: Live Flight Radar">
+<meta property="og:title" content="Privacy Policy: SkyPulse">
+<meta property="og:description" content="What SkyPulse keeps on your phone, what it sends and why, and the choices you have.">
+<meta property="og:image" content="https://ashbuild.app/apps/skypulse/assets/skypulse-icon-512.png">
+<meta property="og:url" content="https://ashbuild.app/apps/skypulse/privacy/">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../"><img src="../assets/skypulse-icon-96.png" alt="" width="36" height="36"><span>Sky<b>Pulse</b></span></a>
+<nav class="site-nav"><a href="../privacy/" aria-current="page">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a></nav>
+</div></header>
+<main class="wrap narrow doc">
+<h1>Privacy Policy</h1>
+<p class="meta">SkyPulse: Live Flight Radar · Android package <code>app.skypulse.flightradar.tracker</code> · Effective December 12, 2026</p>
+<p>This policy explains what SkyPulse (“the app”), made by Ash Build (“we”), keeps on your phone, what it sends over the internet and why. The short version: there is no account, we don't sell your data, and your logbook stays on your phone.</p>
+
+<h2 id="phone">1. What stays on your phone</h2>
+<ul>
+<li><b>Flight Passport and saved flights.</b> Flights you save and your totals are stored in the app's private storage only.</li>
+<li><b>Settings.</b> Appearance, map style, filters and similar choices are stored on your phone.</li>
+<li><b>Widget.</b> The flight you pin to the home-screen widget is stored on your phone. To refresh it, the app sends that flight number to our server (see section 3).</li>
+</ul>
+
+<h2 id="location">2. Location</h2>
+<p>If you allow it, the app uses your phone's location while you are using it, to centre the radar on you and to show the planes nearest to you. Your location is not stored by us. The app sends the map area you are looking at (not your exact position) to fetch the planes in it. You can use the app without location access, and turn it off any time in Android Settings.</p>
+
+<h2 id="server">3. What the app sends to our server</h2>
+<p>The app talks to our server, which runs on Cloudflare, to fetch flight data. It sends:</p>
+<ul>
+<li>the map area you are viewing, to get the planes in it;</li>
+<li>flight numbers, callsigns and airports you search or open, to get their status, route or board. Our server looks these up with AeroDataBox and caches the answers for up to a few hours. They are not linked to you;</li>
+<li>the flight pinned to your widget, to refresh it.</li>
+</ul>
+<p>Like any website, our server sees your IP address. We use it only in memory, for one minute, to limit how many requests one device can make, and we do not store it.</p>
+<p>When our server is busy, the app may fetch the planes in your map area directly from <a href="https://adsb.lol" rel="noopener">adsb.lol</a>, which then sees your IP address and that map area.</p>
+
+<h2 id="alerts">4. Gate and delay alerts (Pro)</h2>
+<p>When you turn on alerts for a flight, the app sends our server that flight, your phone's push notification token and the random purchase ID described in section 6. We keep them only until the flight lands, or for at most 48 hours, and use them only to send you alerts about that flight. Notifications are delivered through the <a href="https://expo.dev/privacy" rel="noopener">Expo push service</a> and <a href="https://firebase.google.com/support/privacy" rel="noopener">Google Firebase Cloud Messaging</a>. You can turn notifications off any time in Android Settings.</p>
+
+<h2 id="maps">5. Maps, weather and photos</h2>
+<ul>
+<li><b>Maps.</b> Map tiles come from <a href="https://www.mapbox.com/legal/privacy" rel="noopener">Mapbox</a>. The Mapbox map collects anonymous usage and location data to improve its maps. You can turn this off with the (i) button on the map.</li>
+<li><b>Weather radar.</b> Rain radar images load from RainViewer's servers, which see your IP address.</li>
+<li><b>Aircraft photos.</b> If the app shows a photo of an aircraft, it loads from Planespotters.net, which sees your IP address.</li>
+</ul>
+
+<h2 id="purchases">6. Purchases</h2>
+<p>SkyPulse Pro is paid through Google Play. We never see your card or payment details. To check whether you have Pro, the app uses <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat</a>, which receives a random purchase ID created on your phone, your purchase receipts from Google Play, and basic device information such as Android version, app version, country and language. Our server asks RevenueCat whether that ID has Pro before giving Pro data.</p>
+
+<h2 id="ads">7. Ads in the free version</h2>
+<p>When the free version shows ads, they come through Unity LevelPlay (ironSource Ads and Unity Ads). These companies may collect your Android advertising ID, IP address, device and app information, and how you interact with ads, to show, measure and limit ads and to prevent fraud. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity's privacy policy</a>.</p>
+<p>If you are in the EU, EEA, UK or Switzerland, the app asks once whether you allow personalised ads, and you can change your answer in Settings → Ad privacy. You can also reset or delete your advertising ID in Android Settings → Privacy → Ads. SkyPulse Pro removes all ads.</p>
+
+<h2 id="not">8. What the app does not do</h2>
+<p>There is no sign-up or account. The app does not read your contacts, photos, messages or calendar, and it does not use your camera or microphone.</p>
+
+<h2 id="sharing">9. Selling and sharing</h2>
+<p>We do not sell your personal information. Beyond the services named above, which process data for us, we do not share data with anyone, unless the law requires us to.</p>
+
+<h2 id="retention">10. Keeping and deleting your data</h2>
+<p>Alert data deletes itself when the flight lands or within 48 hours. Clearing the app's storage in Android Settings, or uninstalling the app, deletes everything it stored on your phone. To ask about or delete data linked to your purchase ID, see <a href="../delete-data/">Delete your data</a> or email us.</p>
+
+<h2 id="children">11. Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+
+<h2 id="security">12. Security</h2>
+<p>All network requests made by the app use encrypted HTTPS connections.</p>
+
+<h2 id="changes">13. Changes and contact</h2>
+<p>If this policy changes we will update this page and the date at the top. Questions or requests: <a href="mailto:contact@ashbuild.app?subject=SkyPulse%20privacy">contact@ashbuild.app</a>.</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+<nav><a href="../">Home</a><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a><a href="../support/">Support</a><a href="../delete-data/">Delete your data</a></nav>
+<p>© 2026 Ash Build · <a href="https://ashbuild.app/">ashbuild.app</a> · <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></p>
+</div></footer>
+</body>
+</html>
