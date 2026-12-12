@@ -44,6 +44,7 @@
 <li>flight numbers, callsigns and airports you search or open, to get their status, route or board. Our server looks these up with AeroDataBox and caches the answers for up to a few hours. They are not linked to you;</li>
 <li>the flight pinned to your widget, to refresh it.</li>
 </ul>
+<p>With flight and airport lookups the app also sends the random purchase ID described in section 6. Fresh lookups use a paid data service with a daily allowance, and we use this ID to share it fairly between phones and to give Pro users theirs: our server keeps a count of fresh lookups per ID (stored as a one-way hash) for up to one day.</p>
 <p>Like any website, our server sees your IP address. We use it only in memory, for one minute, to limit how many requests one device can make, and we do not store it.</p>
 <p>When our server is busy, the app may fetch the planes in your map area directly from <a href="https://adsb.lol" rel="noopener">adsb.lol</a>, which then sees your IP address and that map area.</p>
 
