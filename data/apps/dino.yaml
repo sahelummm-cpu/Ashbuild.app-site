@@ -1,0 +1,73 @@
+slug: dino
+name: Dino Park Prankster 3D
+short: Dino Prank
+category: games
+schema_category: GameApplication
+title: "Dino Park Prankster 3D: Jurassic Chaos"
+desc: "Prank tourists, outrun guards, ride raptors, trigger dino stampedes, and morph into a T-Rex in an open-island 3D Jurassic Waterpark sandbox."
+blurb: "3D prank sandbox. Prank tourists, ride raptors, trigger stampedes and turn into a T-Rex."
+keywords: "dinosaur dino prank 3d sandbox t-rex raptor jurassic park game"
+store: "https://play.google.com/store/apps/details?id=com.dinoprank.jurassicchaos"
+status: live
+scheme: dark
+colors:
+  bg: "#08150f"
+  ink: "#f1f7f3"
+  muted: "#a7c4b3"
+  card: "#0f241a"
+  card2: "#153224"
+  line: "rgba(74,222,128,.16)"
+  hero: "#153224"
+  hero_ink: "#f1f7f3"
+  accent: "#fbbf24"
+  accent_ink: "#1a1300"
+  link: "#fbbf24"
+  doc_link: "#8a5a00"
+  wall: "#1d6b3a"
+icon: assets/dino-icon.png
+og: assets/dino-feature.png
+foot_blurb: "Dino Park Prankster 3D: Jurassic Chaos. A 3D prank sandbox by Ash Build."
+nav:
+  - {label: Screens, href: "#screens"}
+  - {label: Pranks, href: "#pranks"}
+  - {label: Features, href: "#features"}
+hero:
+  h1: "Prank the park. Ride the raptors."
+  lead: "Prank tourists, outrun security guards, ride Blue Raptors, trigger dinosaur stampedes, and morph into a T-Rex inside a sunny Jurassic waterpark."
+  small: "3D prank sandbox. Plays offline."
+  media: {type: graphic, src: assets/dino-feature.png, alt: "Dino Park Prankster 3D title art"}
+blocks:
+  - type: gallery
+    id: screens
+    h2: "Gameplay"
+    land: true
+    items:
+      - {src: assets/shot-01.png, cap: "Open-island 3D Jurassic waterpark sandbox"}
+      - {src: assets/shot-02.png, cap: "Left-thumb joystick and a clear camera swipe"}
+      - {src: assets/shot-03.png, cap: "First-person prank chaos with a live Chaos Meter"}
+      - {src: assets/shot-04.png, cap: "Audio, sensitivity and graphics settings"}
+      - {src: assets/shot-05.png, cap: "Lucky Chaos Wheel for cash and dino morph jackpots"}
+      - {src: assets/shot-06.png, cap: "Launch tourists and guards straight into the pool"}
+  - type: list
+    id: pranks
+    h2: "8 prank tools and gadgets"
+    items:
+      - {t: "Slap Hands", d: "Classic rapid-fire slap with infinite free melee attacks."}
+      - {t: "Caveman Bonk Club", d: "Heavy comic bonk that sends park visitors flying."}
+      - {t: "Prankster Whip", d: "Snap-back range prank to startle guards and tourists."}
+      - {t: "Water Blaster", d: "Soak dinosaurs to trigger wild park-wide stampedes."}
+      - {t: "Mega Airhorn", d: "Blast shockwaves of panic across the waterpark plaza."}
+      - {t: "Electric Shock Buzzer", d: "Zappy handshake prank with ragdoll reactions."}
+      - {t: "Shrink Ray", d: "Shrink tourists and guards for chaotic comic relief."}
+      - {t: "Banana Peel Launcher", d: "Drop slippery traps along guard patrol routes."}
+  - type: features
+    id: features
+    h2: "Built for non-stop island chaos"
+    items:
+      - {t: "Trigger dino stampedes", d: "Splash a Triceratops, Spinosaurus, Blue Raptor or T-Rex to send them charging and launching tourists into the pool."}
+      - {t: "Ride and morph into dinos", d: "Hop onto a Blue Raptor at 2.2x speed with a rapid water blaster, or fill your Chaos Meter to transform into a T-Rex or Triceratops."}
+      - {t: "Super boss quests", d: "Battle the Giant Angry Baby Dino Boss and the Mecha-Guard Robot Boss to earn cash and Lucky Chaos Wheel spins."}
+      - {t: "No ammo paywalls", d: "Infinite free melee attacks, responsive controls, and a right-side camera swipe kept clear of banners."}
+cta:
+  h2: "The park is open."
+  p: "Get Dino Park Prankster 3D on Google Play."

@@ -1,0 +1,18 @@
+title: "Ash Build — Android apps and games"
+desc: "Ash Build is an independent studio making Android apps and games. Find each app's website, Google Play page, privacy policy, terms and support here."
+h1: "Small apps that do one job well."
+lead: "Ash Build is an independent studio making Android apps and games. Every app here has its own website, privacy policy and support page."
+legal: "Ash Build is a studio of VOLTGENIX LLC, Houston, Texas."
+groups:
+  - key: health
+    name: Health and habits
+    order: [avolens, pouched, freed]
+  - key: faith
+    name: Faith
+    order: [salahfirst, zakat]
+  - key: tools
+    name: Tools
+    order: [skypulse, liquidglass, veil, posebuddy, trycut, respawn]
+  - key: games
+    name: Games
+    order: [gemrings, duoclash, squishybun, eggthief, dino, unpopularopinion]

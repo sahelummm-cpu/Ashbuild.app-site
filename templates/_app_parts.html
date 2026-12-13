@@ -1,0 +1,58 @@
+{% macro app_icon(app, cls='', size=32, src=None) -%}
+{%- if app.icon_url -%}
+<img class="{{ cls }}" src="{{ src or app.icon_url }}" alt="" width="{{ size }}" height="{{ size }}">
+{%- else -%}
+<span class="ph {{ cls }}" style="background:{{ app.ph_bg }};color:{{ app.ph_ink }}" aria-hidden="true">{{ app.ph_letter }}</span>
+{%- endif -%}
+{%- endmacro %}
+
+{% macro store_cta(app, where='hero') -%}
+{%- if app.status == 'live' -%}
+<a class="btn {{ 'btn-hero' if where in ('hero','cta') else 'btn-sm nav-cta' }}" href="{{ app.store }}" rel="noopener">{{ 'Get it on Google Play' if where != 'nav' else 'Get the app' }}</a>
+{%- elif app.status == 'soon' -%}
+{%- if where == 'nav' -%}<span class="chip nav-cta">Coming soon</span>
+{%- else -%}<span class="chip">Coming soon to Google Play</span>{%- endif -%}
+{%- else -%}
+{%- if where == 'nav' -%}<a class="btn btn-sm nav-cta" href="{{ app.docs.support.href if app.docs.support else 'mailto:contact@ashbuild.app' }}">Support</a>{%- endif -%}
+{%- endif -%}
+{%- endmacro %}
+
+{% macro app_nav(app, links) -%}
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/">{{ app_icon(app) }}<span>{{ app.name }}</span></a>
+    <nav class="nav-links collapse" aria-label="{{ app.name }}">
+      {%- for l in links %}
+      <a href="{{ l.href }}"{% if l.current %} aria-current="page"{% endif %}>{{ l.label }}</a>
+      {%- endfor %}
+    </nav>
+    {{ store_cta(app, 'nav') }}
+  </div>
+</header>
+{%- endmacro %}
+
+{% macro app_foot(app) -%}
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/">{{ app_icon(app) }}<span>{{ app.name }}</span></a>
+        <p>{{ app.foot_blurb }}</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        {%- for d in app.doc_order %}
+        <li><a href="{{ d.href }}">{{ d.label }}</a></li>
+        {%- endfor %}
+        {%- if app.status == 'live' %}
+        <li><a href="{{ app.store }}" rel="noopener">Google Play</a></li>
+        {%- endif %}
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; {{ build.year }} Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
+  </div>
+</footer>
+{%- endmacro %}

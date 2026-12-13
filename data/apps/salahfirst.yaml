@@ -1,0 +1,101 @@
+slug: salahfirst
+name: SalahFirst
+short: SalahFirst
+category: faith
+schema_category: LifestyleApplication
+title: "SalahFirst — Pray first. Scroll later."
+desc: "SalahFirst is a calm Muslim daily app for Android with Pray-to-Unlock App Lock, accurate offline prayer times, complete Quran with audio, authentic Hisnul Muslim duas, tasbih, Qibla, and home-screen widgets."
+blurb: "Pray first, scroll later. App Lock at prayer time, offline prayer times, Quran with audio, duas, tasbih and Qibla."
+keywords: "salah prayer namaz quran islam muslim app lock adhan qibla tasbih dua"
+store: "https://play.google.com/store/apps/details?id=com.ashbuild.salahfirst"
+status: live
+scheme: light
+colors:
+  bg: "#fbf7f0"
+  ink: "#1b1d2a"
+  muted: "#55596c"
+  card: "#ffffff"
+  card2: "#f2ece0"
+  line: "#e7dfd1"
+  hero: "#26336e"
+  hero_ink: "#fbf7f0"
+  accent: "#e8a33d"
+  accent_ink: "#1b1d2a"
+  link: "#8a5209"
+icon: static/img/icon-512.png
+og: static/img/feature.png
+foot_blurb: "Pray first. Scroll later. A calm, privacy-first Muslim daily app for Android."
+nav:
+  - {label: "App Lock", href: "#how-it-works"}
+  - {label: Features, href: "#features"}
+  - {label: FAQ, href: "#faq"}
+hero:
+  h1: "Pray first. Scroll later."
+  lead: "A calm daily companion for Muslims. SalahFirst gently pauses distracting apps when prayer time arrives, then unlocks them the moment you pray."
+  small: "Prayer times, Quran, duas, tasbih and Qibla work offline. Your data stays on your phone."
+  buttons:
+    - {label: "How App Lock works", href: "#how-it-works"}
+  media:
+    type: fan
+    items:
+      - {src: static/img/shot_01.webp, alt: "Pray-to-Unlock screen at Dhuhr time"}
+      - {src: static/img/shot_02.webp, alt: "Prayer times screen"}
+blocks:
+  - type: steps
+    id: how-it-works
+    h2: "Turn prayer time into a quiet pause"
+    intro: "Optional App Lock pauses the social, video or gaming apps you pick during your chosen prayer windows. Always under your control."
+    items:
+      - {t: "Pick the apps that distract you", d: "Choose only the apps you want paused, such as Instagram, TikTok or YouTube. Phone, Messages, Emergency and Settings always stay unlocked."}
+      - {t: "Choose your prayer windows", d: "Select which of the five daily prayers trigger App Lock and how long each window lasts, with gentle or firm reminder modes."}
+      - {t: "Tap “I prayed” to unlock", d: "Open a paused app at prayer time and a calm screen with a Quran verse reminds you to pray. Tap “I prayed” and your apps open right back up."}
+  - type: features
+    id: features
+    h2: "For every daily moment of worship"
+    intro: "Generous type, offline-first speed, and warm light and dark themes."
+    items:
+      - {t: "Accurate prayer times", d: "Calculated offline from your GPS or chosen city, with regional methods (MWL, ISNA, Umm al-Qura, Dubai, Egyptian, Karachi and more) and Hanafi or Shafi Asr."}
+      - {t: "Complete Quran and audio", d: "All 114 surahs offline in clear Uthmani script, with optional English translation, transliteration, bookmarks, last-read resume and recitation."}
+      - {t: "Authentic duas and adhkar", d: "The complete Hisnul Muslim collection offline: morning and evening adhkar, after-prayer remembrances, sleep, travel and daily life, with references."}
+      - {t: "Haptic tasbih counter", d: "Count dhikr with tactile beads, preset targets (33, 99 or free count), bead themes and gentle haptics."}
+      - {t: "Prayer, Qada and fasting tracker", d: "Check off each prayer on time, build streaks privately, track Qada prayers to make up, and log Ramadan or voluntary fasts."}
+      - {t: "Qibla, Hijri calendar and widgets", d: "Live Qibla compass, 99 Names of Allah, Hijri calendar, reflection journal and light and dark home-screen widgets."}
+  - type: gallery
+    id: screens
+    h2: "Calm, readable, distraction-free"
+    intro: "Every screen is made for clarity in daylight and at Fajr."
+    items:
+      - {src: static/img/shot_01.webp, cap: "Pray-to-Unlock"}
+      - {src: static/img/shot_02.webp, cap: "Prayer times"}
+      - {src: static/img/shot_03.webp, cap: "Prayer and fasting stats"}
+      - {src: static/img/shot_04.webp, cap: "Quran reader and audio"}
+      - {src: static/img/shot_05.webp, cap: "Hisnul Muslim duas"}
+      - {src: static/img/shot_06.webp, cap: "Tasbih counter"}
+      - {src: static/img/shot_07.webp, cap: "Qibla and daily tools"}
+      - {src: static/img/shot_08.webp, cap: "Home-screen widgets"}
+  - type: box
+    id: privacy
+    title: "Your worship is between you and Allah, never on our servers."
+    paras:
+      - "SalahFirst needs no sign-in. Your prayer history, journal, bookmarks and App Lock schedule are stored on your device, and you can export or delete everything at any time."
+    link: {href: "/privacy/", label: "Read the privacy policy"}
+    items:
+      - "<strong>No accounts.</strong> Start using SalahFirst straight away, with no sign-up or email."
+      - "<strong>On-device GPS.</strong> Your coordinates calculate prayer times and Qibla locally and are never uploaded."
+      - "<strong>Strict Accessibility privacy.</strong> Optional App Lock never reads screen text, messages or passwords."
+      - "<strong>Full local backup.</strong> Export and restore your data with a single JSON file in Settings."
+  - type: faq
+    id: faq
+    h2: "Questions"
+    items:
+      - q: "Is SalahFirst free to use?"
+        a: ["Yes. Prayer times, adhan notifications, the prayer tracker, the full offline Quran, Hisnul Muslim duas, tasbih, Qibla, 99 Names, Hijri calendar and the Next Prayer widget are free, supported by limited banner ads on list screens. Optional SalahFirst Pro removes all ads and unlocks App Lock for unlimited apps, Pro widgets, custom tasbih themes and advanced stats."]
+      - q: "Why does App Lock ask for Android Accessibility permission?"
+        a: ["On Android, noticing when you open a chosen app during a prayer window requires the AccessibilityService API. SalahFirst uses it only to read the foreground app's package name during active prayer windows, so it can show the prayer reminder screen. It is configured with <code>canRetrieveWindowContent=\"false\"</code>: it cannot read text, messages or passwords, and no data leaves your device. App Lock is completely optional."]
+      - q: "Does SalahFirst work offline?"
+        a: ["Yes. Prayer times, adhan alerts, the Qibla compass, Quran Arabic text, Hisnul Muslim duas, tasbih, 99 Names and your tracker all work offline. You only need internet to download Quran audio recitations or English translations."]
+      - q: "Can I move my prayer history to a new phone?"
+        a: ["Yes. Open Settings, then Backup & Restore, export a JSON backup file, and import it on your new Android phone."]
+cta:
+  h2: "Start with your next prayer."
+  p: "Free on Google Play, with optional SalahFirst Pro."

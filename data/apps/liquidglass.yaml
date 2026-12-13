@@ -1,0 +1,101 @@
+slug: liquidglass
+name: Liquid Glass Widgets
+short: Liquid Glass
+category: tools
+schema_category: PersonalizationApplication
+title: "Liquid Glass Widgets: OS 26 for Android"
+desc: "350+ frosted Liquid Glass widgets for your Android home screen: clocks, weather, battery, notes, quotes, steps, crypto, games, prayer times and more. Pin in one tap, no extra setup apps."
+blurb: "350+ frosted glass widgets for your home screen: clocks, weather, notes, battery, games and more."
+keywords: "widgets home screen glass liquid os 26 clock weather battery customize ios style"
+store: "https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets"
+status: live
+scheme: dark
+colors:
+  bg: "#000000"
+  ink: "#ffffff"
+  muted: "#a1a1a8"
+  card: "#0e0e10"
+  card2: "#1a1a1d"
+  line: "rgba(255,255,255,.12)"
+  hero: "#0e0e10"
+  hero_ink: "#ffffff"
+  accent: "#0a84ff"
+  accent_ink: "#000000"
+  link: "#4da3ff"
+  doc_link: "#0866d6"
+  wall: "#111827"
+icon: assets/liquidglass-icon-512.png
+og: assets/liquidglass-feature.jpg
+foot_blurb: "Frosted Liquid Glass widgets for your Android home screen."
+nav:
+  - {label: Screens, href: "#screens"}
+  - {label: Widgets, href: "#widgets"}
+  - {label: Pricing, href: "#pricing"}
+hero:
+  h1: "Liquid Glass for your home screen."
+  lead: "352 frosted glass widgets with crisp, bright edges: clocks, weather, battery, notes, steps, crypto, games, prayer times and more. Pick one, make it yours, pin it in one tap."
+  small: "Free download. 123 widgets free forever. Contains ads and in-app purchases."
+  media: {type: graphic, src: assets/liquidglass-feature.jpg, alt: "Liquid Glass Widgets on a phone home screen"}
+blocks:
+  - type: list
+    id: numbers
+    h2: "Made to be yours"
+    items:
+      - {t: "Liquid Glass widgets", n: "352"}
+      - {t: "Free forever", n: "123"}
+      - {t: "Glass styles", n: "36"}
+      - {t: "Extra battery used by clocks", n: "0%", d: "Clocks use Android's own clock text, which updates each minute with no app running in the background."}
+  - type: gallery
+    id: screens
+    h2: "See it on a real home screen"
+    intro: "Every widget is drawn on your phone, so it stays sharp at any size and in any colour."
+    items:
+      - assets/liquidglass-shot-1.webp
+      - assets/liquidglass-shot-2.webp
+      - assets/liquidglass-shot-3.webp
+      - assets/liquidglass-shot-4.webp
+      - assets/liquidglass-shot-5.webp
+      - assets/liquidglass-shot-6.webp
+      - assets/liquidglass-shot-7.webp
+      - assets/liquidglass-shot-8.webp
+  - type: features
+    id: features
+    h2: "What makes it different"
+    items:
+      - {t: "Pin straight from the app", d: "No extra launcher or widget-maker app. Pick a widget and Android asks where to put it."}
+      - {t: "Make the glass yours", d: "Smoked, clear, frost, tinted or neon edge. Change opacity, edge shine, corners, colours and 20+ fonts with a live preview."}
+      - {t: "Real frosted blur", d: "Set a wallpaper from the app and every widget frosts exactly what is behind it."}
+      - {t: "Clocks that sip power", d: "Clocks use Android's own clock text, which updates each minute with no app running in the background."}
+      - {t: "Tap to do things", d: "Toggles, sliders, music controls, calculator keys, checklists, games, and Call or Message on contact widgets."}
+      - {t: "No account, no snooping", d: "No accessibility service and no access to all your files. Your photos and settings stay on your phone."}
+  - type: list
+    id: widgets
+    h2: "17 kinds of widget"
+    intro: "Square, wide and tall sizes. Most can be resized after you place them."
+    items:
+      - {t: "Notes and quotes", d: "Sticky notes, reminders, big text, QR codes, daily quotes and verses", n: "35"}
+      - {t: "Clocks", d: "Digital, analog, flip, dot-matrix, world clocks, huge bold numerals", n: "34"}
+      - {t: "Quick toggles", d: "Wi-Fi, Bluetooth, flashlight, volume and brightness sliders", n: "34"}
+      - {t: "Photo frames", d: "Your photos in squircle, flower, star and other shapes", n: "23"}
+      - {t: "Battery and device", d: "Charge rings, solid capsules, storage and memory dots", n: "23"}
+      - {t: "Weather and air quality", d: "Big temperature, hourly bars, sunset arc, UV and AQI", n: "21"}
+      - {t: "Productivity", d: "Countdowns, Pomodoro, checklists, year in dots", n: "18"}
+      - {t: "Health", d: "Steps and water with tap-to-add cups", n: "18"}
+      - {t: "Folders and contacts", d: "App folders, a floating dock, one-tap Call and Message", n: "17"}
+      - {t: "Calendar", d: "Month grid, giant date, week capsules, month progress", n: "16"}
+      - {t: "Finance", d: "Crypto, gold and silver, exchange rates and travel money", n: "15"}
+      - {t: "Search and AI", d: "Search bars and one-tap docks for your AI chat apps", n: "10"}
+      - {t: "Games", d: "Tic-tac-toe, 2048, snake, slide puzzle, dice and coin flip", n: "10"}
+      - {t: "Music", d: "Now playing with play, pause and skip", n: "9"}
+      - {t: "Prayer times", d: "Offline times with 10 calculation methods", n: "8"}
+      - {t: "Calculator", d: "A working keypad right on your home screen", n: "5"}
+      - {t: "Compass", d: "Glass dial, big heading and heading capsule", n: "5"}
+  - type: features
+    id: pricing
+    h2: "Free, or Pro"
+    items:
+      - {t: "Free: 123 widgets, forever", d: "Customise and pin them with no time limit. Want a Pro widget? Watch one short video to unlock it for 7 days."}
+      - {t: "Liquid Glass Pro: every widget, no ads", d: "Every widget and every glass style, with no ads. Weekly, yearly with a 3-day free trial, or a one-time lifetime purchase. Cancel a subscription any time in Google Play."}
+cta:
+  h2: "Make your home screen glass."
+  p: "Free on Google Play for Android 8 and up."

@@ -1,0 +1,79 @@
+slug: respawn
+name: Respawn Maps
+short: Respawn
+category: tools
+schema_category: TravelApplication
+title: "Respawn Maps — Real-Time Mini-Map GPS Navigation & HUD Driving"
+desc: "Turn your daily drive into an open-world navigation experience. Real-time mini-map GPS navigation, high-contrast vector HUD themes, spoken voice guidance, Android Auto, and zero ads."
+blurb: "Game-style GPS navigation. Turn-by-turn driving with a mini-map radar, HUD themes and voice guidance."
+keywords: "gps navigation maps driving hud mini-map game theme android auto"
+store: "https://play.google.com/store/apps/details?id=app.Respawn.mobile"
+status: live
+scheme: dark
+colors:
+  bg: "#000000"
+  ink: "#f5f5f7"
+  muted: "#a1a1a6"
+  card: "#101014"
+  card2: "#1b1b21"
+  line: "rgba(255,255,255,.10)"
+  hero: "#0b131a"
+  hero_ink: "#f5f5f7"
+  accent: "#29d8ff"
+  accent_ink: "#001a22"
+  link: "#29d8ff"
+  doc_link: "#0b6d86"
+icon: icon.png
+og: feature-graphic.jpg
+support_page: true
+support_purchases: true
+foot_blurb: "Turn-by-turn GPS navigation with game-style mini-map HUD themes."
+nav:
+  - {label: Features, href: "#features"}
+  - {label: "Map themes", href: "#styles"}
+  - {label: Pro, href: "#pro"}
+hero:
+  h1: "Turn your drive into an open world."
+  lead: "Turn-by-turn GPS driving with custom vector HUD themes, a real-time mini-map radar, spoken voice guidance and Android Auto support. No ads."
+  buttons:
+    - {label: "Explore features", href: "#features"}
+  media: {type: graphic, src: feature-graphic.jpg, alt: "Respawn Maps mini-map navigation HUD"}
+blocks:
+  - type: features
+    id: features
+    h2: "Made for the road, designed for the driver"
+    intro: "Precise streets, clear manoeuvres, and an immersive heads-up display."
+    items:
+      - {t: "Turn-by-turn voice guidance", d: "Global vector maps with spoken prompts, manoeuvre banners, distance counters and automatic rerouting when you take another turn."}
+      - {t: "Zero tracking, zero ads", d: "No sign-ups, no passwords, no trackers and no ads. Your location stays on your device to guide your drive."}
+      - {t: "Android Auto", d: "Put your HUD navigation on your car's dashboard screen."}
+      - {t: "Fast vector maps", d: "Vector tiles render smoothly at 60 fps, with rotation, pitch control and quick map caching."}
+      - {t: "Destination weather", d: "A small badge shows live weather and temperature at your destination on the route summary."}
+      - {t: "High-contrast markers", d: "Fuel, charging, parking, food, hospitals and ATMs drawn in high-contrast styles you can read at a glance."}
+      - {t: "Mini-map radar and speedometer", d: "An auto-orienting radar compass, a glowing vehicle puck and a live speedometer, with zoom that adjusts to your speed."}
+  - type: show
+    id: styles
+    h2: "Handcrafted map themes"
+    intro: "High-contrast palettes, glare-free dark modes, and crisp visibility day and night."
+    cols: 4
+    items:
+      - {t: "Urban Night Radar", d: "Dark mode with amber highways, midnight blocks and bright radar badges.", swatch: "linear-gradient(135deg,#0d1117 0 55%,#ffb340 55% 62%,#1f2937 62%)"}
+      - {t: "Golden Coast '95", d: "Sun-drenched golden freeways and warm retro highway styling.", swatch: "linear-gradient(135deg,#f6c453 0 45%,#1fa4a8 45% 70%,#ef6f45 70%)"}
+      - {t: "Cyberneon Grid", d: "Electric cyan avenues and neon magenta interchanges for night drives.", swatch: "linear-gradient(135deg,#07070f 0 50%,#29d8ff 50% 60%,#ff3db2 60% 68%,#07070f 68%)"}
+      - {t: "Blockworld Voxel", d: "Pixel-crafted terrain, green block pathways and isometric geometry.", swatch: "linear-gradient(135deg,#5cae3e 0 40%,#7a5230 40% 60%,#9fd86b 60%)"}
+      - {t: "Frontier Parchment", d: "Aged 1899 parchment, sepia ridges and frontier trail contours.", swatch: "linear-gradient(135deg,#e9d8b4 0 55%,#8b5e34 55% 62%,#d4bf93 62%)"}
+      - {t: "Wasteland Radar", d: "Tactical khaki plains, hazard contours and terminal-style text.", swatch: "linear-gradient(135deg,#3a3d2c 0 50%,#c8b273 50% 60%,#8dc63f 60% 65%,#3a3d2c 65%)"}
+      - {t: "Sunset Pastel Coast", d: "Turquoise currents, pastel boulevards and a sunset glow.", swatch: "linear-gradient(135deg,#ff9ec4 0 40%,#ffd38a 40% 60%,#3fd0d4 60%)"}
+  - type: box
+    id: pro
+    title: "The full drive, unlocked"
+    paras:
+      - "The complete Respawn Maps collection adds every map theme, in-car dashboard sync and unlimited saved destinations."
+    items:
+      - "<strong>Navigation.</strong> Precise routing, spoken prompts and a live ETA."
+      - "<strong>Search.</strong> Find any street address, landmark, restaurant or business."
+      - "<strong>Android Auto.</strong> Full-screen navigation on your car's dashboard."
+      - "<strong>Favourites.</strong> Save the places you go and unlock every map style."
+cta:
+  h2: "Respawn your daily drive."
+  p: "Download Respawn Maps free on Google Play."

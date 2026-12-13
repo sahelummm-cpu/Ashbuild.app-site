@@ -1,0 +1,209 @@
+{% extends "base.html" %}
+{% from "_app_parts.html" import app_icon, store_cta, app_nav, app_foot with context %}
+
+{% block nav %}{{ app_nav(app, app.nav) }}{% endblock %}
+
+{% block main %}
+<section class="panel hero{% if app.hero.split %} split{% endif %}{% if not app.hero.media %} has-bigicon{% endif %}" aria-labelledby="app-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      {{ app_icon(app, 'hero-icon', 104) }}
+      <h1 id="app-title" class="display h1">{{ app.hero.h1 }}</h1>
+      <p class="lead">{{ app.hero.lead }}</p>
+      <div class="hero-cta">
+        {{ store_cta(app, 'hero') }}
+        {%- for b in app.hero.buttons %}
+        <a class="btn btn-ghost" href="{{ b.href }}">{{ b.label }}</a>
+        {%- endfor %}
+      </div>
+      {%- if app.hero.small %}
+      <p class="hero-small">{{ app.hero.small }}</p>
+      {%- endif %}
+    </div>
+    {%- set m = app.hero.media %}
+    {%- if not m %}
+    <div class="hero-media bigicon" aria-hidden="true">{{ app_icon(app, '', 330) }}</div>
+    {%- endif %}
+    {%- if m %}
+    <div class="hero-media">
+      {%- if m.type == 'fan' %}
+      <div class="fan {{ ['','one','two','three'][m['items']|length] }}">
+        {%- for s in m['items'] %}
+        <img src="{{ s.src }}" alt="{{ s.alt }}" width="{{ s.w }}" height="{{ s.h }}"{% if not loop.first %} loading="lazy"{% endif %}>
+        {%- endfor %}
+      </div>
+      {%- elif m.type == 'graphic' %}
+      <div class="graphic"><img src="{{ m.src }}" alt="{{ m.alt }}" width="{{ m.w }}" height="{{ m.h }}"></div>
+      {%- elif m.type == 'art' %}
+      <div class="art"><img src="{{ m.src }}" alt="{{ m.alt }}" width="{{ m.w }}" height="{{ m.h }}"></div>
+      {%- elif m.type == 'squish' %}
+      <button class="squish" type="button" aria-label="{{ m.label or 'Squeeze' }}">
+        <img class="s1" src="{{ m.src }}" alt="{{ m.alt }}" width="{{ m.w }}" height="{{ m.h }}">
+        <img class="s2" src="{{ m.src2 }}" alt="" width="{{ m.w }}" height="{{ m.h }}">
+      </button>
+      {%- if m.hint %}<span class="squish-hint">{{ m.hint }}</span>{% endif %}
+      {%- elif m.type == 'stats' %}
+      <ul class="stats">
+        {%- for s in m['items'] %}
+        <li><b>{{ s.n }}</b><span>{{ s.l }}</span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+    {%- endif %}
+  </div>
+</section>
+
+<div class="wrap">
+{%- for b in app.blocks %}
+  <section class="sec" {% if b.id %}id="{{ b.id }}"{% endif %} aria-labelledby="h-{{ loop.index }}">
+    {%- if b.h2 %}
+    <div class="sec-head">
+      <h2 id="h-{{ loop.index }}" class="display h2">{{ b.h2 }}</h2>
+      {%- if b.intro %}<p>{{ b.intro }}</p>{% endif %}
+    </div>
+    {%- endif %}
+
+    {%- if b.type == 'features' %}
+    <div class="feats {{ b.cls }}">
+      {%- for it in (b.get('items') or []) %}
+      <div class="feat">
+        {%- if it.img %}<div class="feat-media"><img src="{{ it.img }}" alt="" loading="lazy"></div>{% endif %}
+        <h3>{{ it.t }}{% if it.pro %}<span class="pro">Pro</span>{% endif %}</h3>
+        <p>{{ it.d }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+
+    {%- elif b.type == 'steps' %}
+    <ol class="steps {{ b.cls }}">
+      {%- for it in (b.get('items') or []) %}
+      <li class="step"><h3>{{ it.t }}</h3><p>{{ it.d }}</p></li>
+      {%- endfor %}
+    </ol>
+
+    {%- elif b.type == 'gallery' %}
+    <div class="shots{% if b.land %} land{% endif %}" tabindex="0" role="region" aria-label="{{ b.label or 'Screenshots' }}">
+      {%- for it in (b.get('items') or []) %}
+      <figure class="shot">
+        <img src="{{ it.src }}" alt="{{ it.alt or it.cap or '' }}" width="{{ it.w }}" height="{{ it.h }}" loading="lazy">
+        {%- if it.cap %}<figcaption>{{ it.cap }}</figcaption>{% endif %}
+      </figure>
+      {%- endfor %}
+    </div>
+
+    {%- elif b.type == 'show' %}
+    <div class="show {{ b.cls }}{% if b.wide %} wide{% endif %}">
+      {%- for it in (b.get('items') or []) %}
+      <div class="show-item{% if b.cover %} cover{% endif %}{% if b.tall %} tall{% endif %}">
+        {%- if it.img %}<img src="{{ it.img }}" alt="" loading="lazy">{% endif %}
+        {%- if it.swatch %}<div class="swatch" style="background:{{ it.swatch }}" aria-hidden="true"></div>{% endif %}
+        <h3>{{ it.t }}{% if it.pro %}<span class="pro">Pro</span>{% endif %}</h3>
+        {%- if it.d %}<p>{{ it.d }}</p>{% endif %}
+        {%- if it.tags %}<div class="tags">{% for tg in it.tags %}<span>{{ tg }}</span>{% endfor %}</div>{% endif %}
+      </div>
+      {%- endfor %}
+    </div>
+
+    {%- elif b.type == 'list' %}
+    <ul class="list">
+      {%- for it in (b.get('items') or []) %}
+      <li><b>{{ it.t }}</b>{% if it.n %}<em>{{ it.n }}</em>{% endif %}{% if it.d %}<span>{{ it.d }}</span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+
+    {%- elif b.type == 'prose' %}
+    <div class="prose-block">
+      {%- for p in b.paras %}<p>{{ p|safe }}</p>{% endfor %}
+    </div>
+
+    {%- elif b.type == 'ticks' %}
+    <ul class="ticks{% if app.tick_dark %} dark-tick{% endif %}">
+      {%- for it in (b.get('items') or []) %}<li>{{ it|safe }}</li>{% endfor %}
+    </ul>
+    {%- if b.link %}<a class="box-link" href="{{ b.link.href }}">{{ b.link.label }}</a>{% endif %}
+
+    {%- elif b.type == 'box' %}
+    <div class="box box-grid">
+      <div>
+        <h2 id="h-{{ loop.index }}" class="display h3">{{ b.title }}</h2>
+        {%- for p in b.paras %}<p class="muted">{{ p|safe }}</p>{% endfor %}
+        {%- if b.link %}<a class="box-link" href="{{ b.link.href }}">{{ b.link.label }}</a>{% endif %}
+      </div>
+      {%- if (b.get('items') or []) %}
+      <ul class="ticks{% if app.tick_dark %} dark-tick{% endif %}" style="grid-template-columns:1fr">
+        {%- for it in (b.get('items') or []) %}<li>{{ it|safe }}</li>{% endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+
+    {%- elif b.type == 'table' %}
+    <div class="box">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          {%- if b.head %}<thead><tr>{% for h in b.head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>{% endif %}
+          <tbody>
+            {%- for r in b.rows %}<tr>{% for c in r %}{% if loop.first %}<th scope="row">{{ c }}</th>{% else %}<td>{{ c }}</td>{% endif %}{% endfor %}</tr>{% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {%- for p in b.after or [] %}<p class="small muted" style="margin:16px 0 0">{{ p|safe }}</p>{% endfor %}
+    </div>
+
+    {%- elif b.type == 'calc' %}
+    <div class="box box-grid calc" data-calc="{{ b.formula }}">
+      <div class="calc-fields">
+        {%- for f in b.fields %}
+        <label class="calc-f">
+          <span class="calc-l">{{ f.label }} <output for="c-{{ f.id }}" data-out="{{ f.id }}" data-prefix="{{ f.prefix or '' }}">{{ f.prefix or '' }}{{ f.value }}</output></span>
+          <input type="range" id="c-{{ f.id }}" name="{{ f.id }}" min="{{ f.min }}" max="{{ f.max }}" step="{{ f.step }}" value="{{ f.value }}">
+        </label>
+        {%- endfor %}
+      </div>
+      <div class="calc-out">
+        <p class="calc-k">{{ b.result_label }}</p>
+        <p class="calc-n display" data-result aria-live="polite">$0</p>
+        <p class="small muted">{{ b.note }}</p>
+      </div>
+    </div>
+
+    {%- elif b.type == 'faq' %}
+    <div class="faq">
+      {%- for it in (b.get('items') or []) %}
+      <details>
+        <summary>{{ it.q }}</summary>
+        <div>{% for p in it.a %}<p>{{ p|safe }}</p>{% endfor %}</div>
+      </details>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </section>
+{%- endfor %}
+</div>
+
+{%- if app.cta %}
+<section class="panel cta{% if app.hero.split %} split{% endif %}" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
+    <div>
+      <h2 id="cta-title" class="display h2">{{ app.cta.h2 }}</h2>
+      {%- if app.cta.p %}<p>{{ app.cta.p }}</p>{% endif %}
+    </div>
+    <div class="hero-cta">
+      {%- if app.status == 'live' or app.status == 'soon' %}
+      {{ store_cta(app, 'cta') }}
+      {%- else %}
+      <a class="btn btn-hero" href="{{ app.cta.href or 'mailto:contact@ashbuild.app' }}">{{ app.cta.label or 'Email us' }}</a>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{%- if app.notes %}
+<div class="wrap notes">
+  {%- for n in app.notes %}<p>{{ n|safe }}</p>{% endfor %}
+</div>
+{%- endif %}
+{% endblock %}
+
+{% block foot %}{{ app_foot(app) }}{% endblock %}

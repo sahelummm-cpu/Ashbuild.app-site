@@ -1,0 +1,89 @@
+slug: freed
+name: Freed
+short: Freed
+category: health
+schema_category: HealthApplication
+title: "Freed — Break Free from Vaping | Gradual Puff Tracker"
+desc: "Freed helps you cut down on vaping gradually instead of going cold turkey. Track puffs, follow a daily limit that steps down, ride out cravings and see the money you save."
+blurb: "Quit vaping gradually. A daily puff limit that steps down, craving tools, an AI coach and a savings tracker."
+keywords: "quit vaping vape puff tracker nicotine taper e-cigarette cravings"
+store: null
+status: none
+scheme: dark
+colors:
+  bg: "#07090e"
+  ink: "#ffffff"
+  muted: "#a3b0c2"
+  card: "#111724"
+  card2: "#1a2233"
+  line: "rgba(255,255,255,.10)"
+  hero: "#2563eb"
+  hero_ink: "#ffffff"
+  accent: "#2563eb"
+  accent_ink: "#ffffff"
+  link: "#7cb3fb"
+  doc_link: "#1d4ed8"
+icon: assets/app-icon.png
+og: assets/og-feature-graphic.png
+foot_blurb: "A vape puff counter and gradual reduction companion."
+nav:
+  - {label: Savings, href: "#savings"}
+  - {label: Features, href: "#features"}
+  - {label: FAQ, href: "#faq"}
+hero:
+  h1: "Break free from vaping, one breath at a time."
+  lead: "Quit without the panic of cold turkey. Freed sets a daily puff limit that steps down at your pace, and helps you ride out cravings with grounding tools and a 24/7 AI coach."
+  buttons:
+    - {label: "See the features", href: "#features"}
+    - {label: "Support", href: "/support/"}
+  media: {type: graphic, src: assets/og-feature-graphic.png, max_w: 1200, alt: "Freed app screens showing today's puff allowance"}
+blocks:
+  - type: calc
+    id: savings
+    h2: "How much is vaping costing you?"
+    intro: "Slide to match your habit."
+    formula: "perWeek*cost*52"
+    fields:
+      - {id: perWeek, label: "Disposables or pods per week", min: 1, max: 10, step: 0.5, value: 2}
+      - {id: cost, label: "Cost per disposable or pod", min: 5, max: 40, step: 1, value: 15, prefix: "$"}
+    result_label: "You spend about this every year"
+    note: "Estimate only, based on the numbers you entered."
+  - type: prose
+    id: why
+    h2: "Why gradual beats cold turkey"
+    paras:
+      - "Stopping all at once means facing full withdrawal on day one. Freed lowers your daily limit step by step, so your routine adjusts gradually instead of all at once."
+  - type: features
+    id: features
+    h2: "What's inside Freed"
+    items:
+      - {t: "Gradual daily limits", d: "A custom daily limit that slowly steps down at your chosen pace: 14, 21, 30 or 60 days."}
+      - {t: "Nicotine detox timeline", d: "An estimate of how nicotine clears from your body since your last puff, with a 72-hour countdown."}
+      - {t: "Progress report", d: "Export a summary of your puff reduction, adherence and milestones to share with your doctor or therapist."}
+      - {t: "5-4-3-2-1 grounding", d: "Calm sudden urges with guided sensory grounding and soundscapes: gentle rain, ocean waves and white noise."}
+      - {t: "Relapse review", d: "No guilt and no punishing resets. Freed treats slips as information and helps you plan for that moment next time."}
+      - {t: "Danger zone heatmap", d: "A 24-hour heatmap of past cravings shows the hours you need to watch most."}
+      - {t: "Life regained", d: "See an estimate of the time and money you win back with every puff you skip."}
+      - {t: "Ask Freed AI coach", d: "Encouragement, withdrawal tips and habit swaps based on your own stats and triggers."}
+      - {t: "Private, with app lock", d: "Your tracking data stays on your device. Lock the app with your fingerprint or face. No ads."}
+  - type: faq
+    id: faq
+    h2: "Questions"
+    items:
+      - q: "How does the gradual reduction method work?"
+        a: ["When you set up Freed, you enter how often you vape now. Freed gives you a personal daily allowance that decreases a little each day, by about 2 to 5 percent, so you cut down gradually."]
+      - q: "What happens if I go over my limit on a hard day?"
+        a: ["Freed doesn't punish you. Slips are information, not failures. Freed notes the pattern, asks you to reflect on what triggered it, and your limit resets the next morning so you can get back on track."]
+      - q: "Is my data private?"
+        a: ["Yes. Freed stores your logs, reflections and stats on your device. We don't sell personal data, track your location or share your habits with third parties. You can turn on fingerprint or face lock in Settings."]
+      - q: "What is the nicotine detox timeline?"
+        a: ["It estimates how nicotine leaves your body since your last puff, using a half-life of about two hours, and counts down to the 72-hour mark. It's a general estimate, not a medical measurement."]
+      - q: "Can I share my progress with my doctor or therapist?"
+        a: ["Yes. Freed can export a progress report with your clean hours, puff reduction, adherence score and milestones, ready for a medical appointment or a check-in with your sponsor."]
+cta:
+  h2: "Ready to cut back?"
+  p: "Questions about Freed? We're happy to help."
+  label: "Email us"
+  href: "mailto:contact@ashbuild.app"
+notes:
+  - "Freed is a habit-tracking tool that supports cutting down on nicotine. It is not a medical device and does not diagnose, treat, cure or prevent any medical condition. If you have severe withdrawal symptoms, talk to a qualified healthcare professional. In the US, free quit support is available at 1-800-QUIT-NOW (1-800-784-8669)."

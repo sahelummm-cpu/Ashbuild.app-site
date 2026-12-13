@@ -1,0 +1,46 @@
+slug: trycut
+name: Trycut
+short: Trycut
+category: tools
+schema_category: LifestyleApplication
+title: "Trycut — See it before you cut it"
+desc: "Try hairstyles, colors and beards on your own photo with an AI preview. Trycut is for adults (18+)."
+blurb: "AI hairstyle try-on. See cuts, colours and beards on your own photo before you sit in the chair."
+keywords: "hair hairstyle haircut beard color colour ai try on barber salon"
+store: null
+status: soon
+scheme: light
+colors:
+  bg: "#f7f4ef"
+  ink: "#161412"
+  muted: "#635c55"
+  card: "#ffffff"
+  card2: "#f1e3d8"
+  line: "#e4ddd3"
+  hero: "#1c1713"
+  hero_ink: "#f7f4ef"
+  accent: "#9a4a22"
+  accent_ink: "#ffffff"
+  link: "#9a4a22"
+icon: static/img/icon-512.png
+og: static/img/og.jpg
+foot_blurb: "See hairstyles, colours and beards on your own photo before you commit. For adults (18+)."
+nav:
+  - {label: Features, href: "#features"}
+hero:
+  h1: "See it before you cut it"
+  lead: "Try haircuts, colours and beards on your own photo. A quick AI preview helps you decide before you sit in the chair."
+  small: "For adults aged 18 and over. Previews are AI-made and labelled as such."
+blocks:
+  - type: features
+    id: features
+    h2: "Try the look on you"
+    items:
+      - {t: "Your photo, your look", d: "Pick a cut, a colour or a beard and see it on you, not on a model."}
+      - {t: "Free colour studio", d: "Try hair colours live on your photo with a strength slider. No limits."}
+      - {t: "Private by design", d: "Your photos and saved looks stay on your phone. We never keep them on our servers."}
+cta:
+  h2: "Your next cut, previewed."
+  p: "Trycut is coming soon to Google Play."
+notes:
+  - "Trycut shows AI previews of styles. Real results can differ."

@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% from "_app_parts.html" import app_icon with context %}
+
+{% block nav %}
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">a</span><span>Ash Build</span></a>
+    <nav class="nav-links" aria-label="Site">
+      <a href="#apps">Apps</a>
+      <a href="#support">Support</a>
+    </nav>
+  </div>
+</header>
+{% endblock %}
+
+{% block main %}
+<section class="panel home" aria-labelledby="home-title">
+  <div class="wrap home-in">
+    <div class="home-copy">
+      <h1 id="home-title" class="display h1">{{ studio.h1 }}</h1>
+      <p class="lead">{{ studio.lead }}</p>
+      <p class="home-meta">Questions about an app? <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></p>
+    </div>
+    <div class="launcher">
+      <ul class="grid" id="grid" aria-label="Ash Build apps">
+        {%- for a in apps_sorted %}
+        <li data-k="{{ a.keywords }}"><a class="tile" data-app="{{ a.slug }}" href="{{ a.url }}">{{ app_icon(a, '', 78, a.grid_icon_url) }}<span class="tile-label">{{ a.short }}</span></a></li>
+        {%- endfor %}
+      </ul>
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg>
+        <span class="visually-hidden">Search apps</span>
+        <input id="q" type="search" placeholder="Search apps" autocomplete="off" enterkeyhint="go" spellcheck="false">
+      </label>
+      <p class="empty" id="empty" role="status" hidden>No app matches that. Try another word, or email contact@ashbuild.app.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="apps" aria-labelledby="apps-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="apps-title" class="display h2">All apps</h2>
+      <p>Each app&rsquo;s website, Google Play page, privacy policy, terms and support, in one list.</p>
+    </div>
+    {%- for g in groups %}
+    <div class="group" data-group>
+      <h3>{{ g.name }}</h3>
+      <ul class="rows">
+        {%- for a in g.apps %}
+        <li class="row" id="app-{{ a.slug }}" data-k="{{ a.keywords }}">
+          {{ app_icon(a, 'row-icon', 60, a.grid_icon_url) }}
+          <div class="row-title">
+            <h4><a href="{{ a.url }}">{{ a.name }}</a></h4>
+            {%- if a.status == 'live' %}<span class="status live">On Google Play</span>{% elif a.status == 'soon' %}<span class="status">Coming soon</span>{% endif %}
+          </div>
+          <p>{{ a.blurb }}</p>
+          <div class="row-links">
+            <a href="{{ a.url }}">Website</a>
+            {%- if a.status == 'live' %}<a href="{{ a.store }}" rel="noopener">Google Play</a>{% endif %}
+            {%- for d in a.doc_order %}<a href="{{ a.url.rstrip('/') }}{{ d.href }}">{{ d.short }}</a>{% endfor %}
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section" id="support" aria-labelledby="support-title">
+  <div class="wrap">
+    <div class="help">
+      <div>
+        <h2 id="support-title" class="display h2">Need help with an app?</h2>
+        <p class="muted">Email us and say which app it&rsquo;s about. Replies come from a real person at Ash Build.</p>
+        <a class="btn" href="mailto:contact@ashbuild.app">Email contact@ashbuild.app</a>
+      </div>
+      <ul class="help-list">
+        <li><strong>Purchases and refunds</strong><span>Google Play handles every payment. To cancel a subscription, open Google Play, tap your profile picture, then Payments &amp; subscriptions.</span></li>
+        <li><strong>Deleting your data</strong><span>Most apps have a Delete data page that explains how to remove everything. Find it in the list above.</span></li>
+        <li><strong>Privacy</strong><span>Each app&rsquo;s privacy policy lists what it collects, why, and who it&rsquo;s shared with.</span></li>
+        <li><strong>Reporting a bug</strong><span>Tell us the app, your phone model and Android version, and what happened just before the problem.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block foot %}
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><span class="mark" aria-hidden="true">a</span><span>Ash Build</span></a>
+        <p>{{ studio.legal }}</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="#apps">Apps</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></li>
+        <li><a href="/app-ads.txt">app-ads.txt</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <span>&copy; {{ build.year }} Ash Build</span>
+    </div>
+  </div>
+</footer>
+{% endblock %}

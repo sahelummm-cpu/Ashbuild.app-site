@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.desc }}">
+{%- if page.canonical %}
+<link rel="canonical" href="{{ page.canonical }}">
+{%- endif %}
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+<meta name="theme-color" content="{{ page.theme_color }}">
+<meta name="color-scheme" content="{{ 'dark' if page.dark else 'light' }}">
+{%- for ic in page.icons %}
+<link rel="{{ ic.rel }}"{% if ic.type %} type="{{ ic.type }}"{% endif %}{% if ic.sizes %} sizes="{{ ic.sizes }}"{% endif %} href="{{ ic.href }}">
+{%- endfor %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ page.site_name }}">
+<meta property="og:title" content="{{ page.og_title or page.title }}">
+<meta property="og:description" content="{{ page.desc }}">
+{%- if page.canonical %}
+<meta property="og:url" content="{{ page.canonical }}">
+{%- endif %}
+{%- if page.og_image %}
+<meta property="og:image" content="{{ page.og_image }}">
+<meta name="twitter:card" content="summary_large_image">
+{%- endif %}
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v={{ build.v }}">
+<style>
+:root{ {{ page.vars|safe }} }
+{%- if page.extra_css %}
+{{ page.extra_css|safe }}
+{%- endif %}
+</style>
+{%- for ld in page.jsonld %}
+<script type="application/ld+json">{{ ld|replace("</","<\\/")|safe }}</script>
+{%- endfor %}
+</head>
+<body class="{{ page.body_class }}">
+<a class="skip" href="#main">Skip to content</a>
+{% block nav %}{% endblock %}
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+{% block foot %}{% endblock %}
+{%- if page.script %}
+<script>{{ page.script|safe }}</script>
+{%- endif %}
+</body>
+</html>

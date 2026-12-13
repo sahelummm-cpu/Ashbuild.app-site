@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_app_parts.html" import app_icon, store_cta, app_nav, app_foot with context %}
+
+{% block nav %}{{ app_nav(app, []) }}{% endblock %}
+
+{% block main %}
+<section class="panel nf" aria-labelledby="nf-title">
+  <div class="wrap">
+    {{ app_icon(app, 'hero-icon', 104) }}
+    <h1 id="nf-title" class="display h1">This page isn&rsquo;t here.</h1>
+    <p>The link may be old or mistyped. Everything about {{ app.name }} starts on the home page.</p>
+    <div class="hero-cta">
+      <a class="btn btn-hero" href="/">Go to {{ app.name }}</a>
+      {%- if app.docs.support %}
+      <a class="btn btn-ghost" href="{{ app.docs.support.href }}">Support</a>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block foot %}{{ app_foot(app) }}{% endblock %}

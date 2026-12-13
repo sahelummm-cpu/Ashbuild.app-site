@@ -1,0 +1,71 @@
+slug: posebuddy
+name: PoseBuddy
+short: PoseBuddy
+category: tools
+schema_category: PhotographyApplication
+title: "PoseBuddy: pose guide camera"
+desc: "A faded pose photo over your live camera. Line up, shoot, full-quality photo with no overlay. Saved poses and your photos work offline."
+blurb: "Pose guide camera. A faded pose over your live camera, so you can line up and shoot."
+keywords: "pose camera photo selfie guide poses couples group photography"
+store: "https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy"
+status: live
+scheme: dark
+colors:
+  bg: "#0b0f14"
+  ink: "#f2f8fc"
+  muted: "#a3b3c0"
+  card: "#151a21"
+  card2: "#1e252e"
+  line: "#2a323d"
+  hero: "#cfeffc"
+  hero_ink: "#0a1a28"
+  accent: "#6fc4f5"
+  accent_ink: "#0a1a28"
+  link: "#6fc4f5"
+  doc_link: "#13628f"
+icon: assets/posebuddy-icon-512.png
+og: assets/posebuddy-feature.png
+foot_blurb: "A pose guide camera: a faded pose over your live camera, so you can line up and shoot."
+nav:
+  - {label: Features, href: "#features"}
+  - {label: Screens, href: "#screens"}
+  - {label: Pricing, href: "#pricing"}
+hero:
+  h1: "Nail any pose, every time."
+  lead: "Pick a pose, see it faded over your live camera, line yourself up and shoot. The photo you keep is the camera's full-quality frame: no overlay, no watermark."
+  small: "5 free poses, no sign-up."
+  media:
+    type: fan
+    items:
+      - {src: assets/posebuddy-shot-1.webp, alt: "A pose faded over the live camera"}
+      - {src: assets/posebuddy-shot-2.webp, alt: "PoseBuddy pose library"}
+blocks:
+  - type: features
+    id: features
+    h2: "What you get"
+    items:
+      - {t: "14,000+ real poses", d: "Solo, couples and groups. Search and filter, then flip, fade and line it up."}
+      - {t: "Use your own photos as poses", d: "Any picture from your gallery can be the guide."}
+      - {t: "Works with no internet", d: "Poses you save and your own photos stay on your phone and open offline."}
+      - {t: "Grid and level guides", d: "Keep every shot straight. Front and back camera, zoom, tap to shoot."}
+      - {t: "Private by design", d: "No account. Camera frames and your photos never leave your phone."}
+  - type: gallery
+    id: screens
+    h2: "How it looks"
+    items:
+      - assets/posebuddy-shot-1.webp
+      - assets/posebuddy-shot-2.webp
+      - assets/posebuddy-shot-3.webp
+      - assets/posebuddy-shot-4.webp
+      - assets/posebuddy-shot-5.webp
+      - assets/posebuddy-shot-6.webp
+      - assets/posebuddy-shot-7.webp
+  - type: prose
+    id: pricing
+    h2: "Free to try"
+    paras:
+      - "You get 5 free poses with no sign-up. After that, PoseBuddy Pro unlocks unlimited poses, the full library and your own gallery as poses."
+      - "Plans: weekly (with a 3-day free trial), yearly or lifetime. Cancel any time in Google Play."
+cta:
+  h2: "Line it up. Shoot."
+  p: "Try PoseBuddy free on Google Play."

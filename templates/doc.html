@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% from "_app_parts.html" import app_icon, store_cta, app_nav, app_foot with context %}
+
+{% block nav %}{{ app_nav(app, app.nav_doc) }}{% endblock %}
+
+{% block main %}
+<header class="panel doc-head">
+  <div class="wrap">
+    <a class="crumb" href="/">{{ app_icon(app, '', 30) }}<span>{{ app.name }}</span></a>
+    <h1 class="display">{{ doc.h1 }}</h1>
+    {%- if doc.meta %}
+    <p class="doc-meta">{{ doc.meta|safe }}</p>
+    {%- endif %}
+    {%- if app.doc_order|length > 1 %}
+    <nav class="doc-tabs" aria-label="{{ app.name }} documents">
+      {%- for d in app.doc_order %}
+      <a href="{{ d.href }}"{% if d.key == doc.key %} aria-current="page"{% endif %}>{{ d.label }}</a>
+      {%- endfor %}
+    </nav>
+    {%- endif %}
+  </div>
+</header>
+
+<div class="wrap doc{% if not doc.toc %} no-toc{% endif %}">
+  {%- if doc.toc %}
+  <aside class="toc" aria-label="On this page">
+    <div class="toc-in toc-desk">
+      <h2>On this page</h2>
+      <ol>
+        {%- for t in doc.toc %}
+        <li><a href="#{{ t.id }}">{{ t.text }}</a></li>
+        {%- endfor %}
+      </ol>
+    </div>
+    <details class="toc-mob">
+      <summary>On this page</summary>
+      <ol>
+        {%- for t in doc.toc %}
+        <li><a href="#{{ t.id }}">{{ t.text }}</a></li>
+        {%- endfor %}
+      </ol>
+    </details>
+  </aside>
+  {%- endif %}
+  <article class="prose">
+{{ doc.body|safe }}
+    {%- if doc.contact %}
+    <div class="doc-contact">
+      <h2>Questions?</h2>
+      <p>Email <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a> and include the app name, {{ app.name }}.</p>
+    </div>
+    {%- endif %}
+  </article>
+</div>
+{% endblock %}
+
+{% block foot %}{{ app_foot(app) }}{% endblock %}

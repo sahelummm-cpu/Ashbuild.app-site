@@ -1,0 +1,88 @@
+slug: duoclash
+name: DuoClash
+short: DuoClash
+category: games
+schema_category: GameApplication
+title: "DuoClash: 2 Player Games 1v1"
+desc: "Ten fast face-to-face duel games for two players on one phone. Air hockey, tug of war, tanks and more. Plays offline."
+blurb: "2 player games on one phone. Ten fast 1v1 duels, split screen, with a bot when you play alone."
+keywords: "2 player two player games 1v1 duel local multiplayer air hockey tanks offline party"
+store: "https://play.google.com/store/apps/details?id=game.duoclash.mobile"
+status: live
+scheme: dark
+colors:
+  bg: "#12161b"
+  ink: "#f1f3f6"
+  muted: "#a3abb7"
+  card: "#1c2026"
+  card2: "#262b33"
+  line: "#2f3540"
+  hero: "#c42b2b"
+  hero2: "#2f5fc4"
+  hero_ink: "#ffffff"
+  accent: "#ffc23d"
+  accent_ink: "#1a1200"
+  link: "#ffc23d"
+  doc_link: "#a15c00"
+  wall: "#c42b2b"
+icon: assets/duoclash-icon.png
+og: assets/duoclash-og.jpg
+foot_blurb: "2 player games, 1v1, face to face on one phone."
+nav:
+  - {label: Games, href: "#games"}
+  - {label: Screens, href: "#screens"}
+  - {label: Ads, href: "#ads"}
+hero:
+  split: true
+  h1: "Two players. One phone."
+  lead: "Put one phone flat between you and clash. Each player owns half the screen, and all ten games are quick, tactile duels. No second phone, no Wi-Fi, no sign-up."
+  small: "Free on Google Play. Plays offline."
+  media:
+    type: fan
+    items:
+      - {src: assets/duoclash-shot-1.jpg, alt: "DuoClash game menu"}
+      - {src: assets/duoclash-shot-2.jpg, alt: "Air hockey duel"}
+blocks:
+  - type: list
+    id: games
+    h2: "10 games, each with its own 3D board"
+    items:
+      - {t: "Air Hockey", d: "Physical puck, 3D mallets and a Smash Shot."}
+      - {t: "Energy Tug of War", d: "Tap to pull; grab orbs for 2x Turbo Pulls."}
+      - {t: "Vanishing Tic-Tac-Toe", d: "Three pieces each, the oldest vanishes. No ties."}
+      - {t: "Cyber Flash", d: "A Western quick-draw. Draw early and you lose."}
+      - {t: "Coin Snatch", d: "Grab the gold, dodge the decoy bombs."}
+      - {t: "Cyber Tanks", d: "One-touch tanks and ricochet lasers in a brick maze."}
+      - {t: "Neon Paint Splat", d: "A 15-second war to paint the most tiles."}
+      - {t: "Sumo Push", d: "Shove your rival off a shrinking ring."}
+      - {t: "Connect 4", d: "Classic four in a row with clattering 3D discs."}
+      - {t: "Color Trap", d: "The Stroop test: the word says BLUE, the ink is red."}
+  - type: features
+    id: two
+    h2: "Built for two people, one screen"
+    items:
+      - {t: "True split-screen multi-touch", d: "Both players play at once. The top half is turned around for Player 1, and one player's fingers never block the other's."}
+      - {t: "Tournament Cup", d: "A best-of-5 across random games, ending with a champion on the podium."}
+      - {t: "Playing alone? Take on the bot", d: "Casual, Pro or Unbeatable, in every game."}
+      - {t: "Plays offline", d: "Every game runs on your phone with no connection. Ads, if you haven't removed them, load when you're online."}
+  - type: gallery
+    id: screens
+    h2: "Every board, up close"
+    items:
+      - assets/duoclash-shot-1.jpg
+      - assets/duoclash-shot-2.jpg
+      - assets/duoclash-shot-3.jpg
+      - assets/duoclash-shot-4.jpg
+      - assets/duoclash-shot-5.jpg
+      - assets/duoclash-shot-6.jpg
+      - assets/duoclash-shot-7.jpg
+      - assets/duoclash-shot-8.jpg
+  - type: prose
+    id: ads
+    h2: "Ads, kept out of the way"
+    paras:
+      - "The first three sessions have no ads at all. After that there is a small banner on the main menu and, at most, one full-screen ad after a finished Tournament Cup, never more than once every 3.5 minutes and never in the middle of a game."
+      - "A one-time Remove Ads purchase turns them all off for good."
+cta:
+  h2: "Put the phone between you."
+  p: "DuoClash is free on Google Play and plays offline."

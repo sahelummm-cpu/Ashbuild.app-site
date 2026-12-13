@@ -1,0 +1,44 @@
+slug: zakat
+name: Zakat Calculator
+short: Zakat
+category: faith
+schema_category: FinanceApplication
+title: "Zakat Calculator — Nisab"
+desc: "Calculate Zakat on gold, silver, cash, savings and business assets with live Nisab rates. Free, simple, and private."
+blurb: "Zakat on gold, silver, cash, savings and business assets, with today's Nisab in your currency."
+keywords: "zakat nisab islam muslim gold silver charity sadaqah calculator"
+store: null
+status: none
+scheme: dark
+colors:
+  bg: "#1c1713"
+  ink: "#f5efe6"
+  muted: "#c9bfaf"
+  card: "#2a231d"
+  card2: "#352c24"
+  line: "rgba(245,239,230,.13)"
+  hero: "#d9a441"
+  hero_ink: "#1c1713"
+  accent: "#d9a441"
+  accent_ink: "#1c1713"
+  link: "#e2b866"
+  doc_link: "#8a5a10"
+icon: null
+ph: {letter: "Z", bg: "#1c1713", ink: "#d9a441"}
+foot_blurb: "A simple Zakat calculator by Ash Build. Calculations are estimates for guidance only."
+nav:
+  - {label: Features, href: "#features"}
+hero:
+  h1: "How much Zakat do I owe?"
+  lead: "Enter what you own and get your exact 2.5% Zakat in seconds, with live Nisab rates in your currency."
+  small: "Free. Works offline. Your financial data stays private on your phone."
+  buttons:
+    - {label: "Support", href: "/support/"}
+blocks:
+  - type: features
+    id: features
+    h2: "Everything Zakat is due on"
+    items:
+      - {t: "Gold, silver, cash and savings", d: "Zakat on gold and silver by weight or value, plus cash, bank savings and investments."}
+      - {t: "Live Nisab", d: "Today's Nisab from current gold and silver prices, converted into your currency."}
+      - {t: "Private by design", d: "No account, no sign-in. Your numbers never leave your phone."}

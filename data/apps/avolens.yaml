@@ -1,0 +1,132 @@
+slug: avolens
+name: AvoLens
+short: AvoLens
+category: health
+schema_category: HealthApplication
+title: "AvoLens — AI Calorie Counter, Macro Tracker & GLP-1 Log"
+desc: "AvoLens is an AI calorie counter that reads your plate. Snap a photo for instant calories, protein, carbs and fat — plus barcode, nutrition label and voice logging, weight trends, and optional GLP-1 tracking. Works offline."
+blurb: "AI calorie counter. Snap a meal, scan a label or speak it for calories and macros, with optional GLP-1 tracking."
+keywords: "calorie counter macro tracker nutrition diet food photo ai glp-1 weight protein"
+store: "https://play.google.com/store/apps/details?id=app.avolens.mobile"
+status: live
+scheme: light
+colors:
+  bg: "#ffffff"
+  ink: "#0e0e12"
+  muted: "#5a5a60"
+  card: "#f5f5f6"
+  card2: "#ececee"
+  line: "#e6e6e9"
+  hero: "#0e0e12"
+  hero_ink: "#ffffff"
+  accent: "#0e0e12"
+  accent_ink: "#ffffff"
+  link: "#0e0e12"
+  wall: "#0e0e12"
+icon: assets/icon-512.png
+og: assets/og.png
+foot_blurb: "Snap it. AvoLens tracks it. An AI calorie counter and macro tracker for Android."
+nav:
+  - {label: Logging, href: "#logging"}
+  - {label: "GLP-1", href: "#glp1"}
+  - {label: Pro, href: "#pro"}
+  - {label: FAQ, href: "#faq"}
+hero:
+  h1: "The calorie counter that understands food."
+  lead: "Snap your plate, scan a label, or just speak. AvoLens breaks down calories and macros in seconds, keeps a photo diary of your meals, and can track your GLP-1 medication too."
+  small: "3-day free trial of AvoLens Pro. Your diary lives on your device."
+blocks:
+  - type: features
+    id: logging
+    h2: "Log any meal in seconds, your way"
+    items:
+      - {t: "Photo scanner and visual diary", d: "Point your camera at any meal. AvoLens recognises the dish, calculates calories, protein, carbs and fat, and gives a 1 to 10 health score. Every photo is saved as a thumbnail in your food diary, and is always editable before logging."}
+      - {t: "Nutrition label scanner", d: "Snap the printed nutrition label on any package for exact per-serving values, instead of searching user-submitted entries."}
+      - {t: "Barcode scanner", d: "Instant barcode recognition linked to global product databases. Scale to the exact grams or portion you ate."}
+      - {t: "Voice logging", d: "Say “two scrambled eggs, whole wheat toast with butter and an iced black coffee” and AvoLens turns it into an itemised diary entry."}
+      - {t: "AI ingredient fallback", d: "When databases lack fresh produce, spices or family recipes, the AI ingredient analyser gives an estimate you can adjust with unit presets."}
+  - type: features
+    id: glp1
+    h2: "Built for GLP-1 journeys"
+    intro: "Taking semaglutide, tirzepatide or another GLP-1 medication? AvoLens tracks your nutrition and your dose ladder in one place, and stays out of the way if you don't."
+    items:
+      - {t: "Completely optional", d: "Turned off by default, and invisible until you switch it on."}
+      - {t: "Published dose ladders", d: "Standard titration schedules for semaglutide, tirzepatide, liraglutide, dulaglutide and exenatide, including telehealth and compounded prescriptions."}
+      - {t: "Medication curve and weight", d: "See estimated medication levels over time next to your weight trend and milestones."}
+      - {t: "Injection site rotation", d: "Keep track of sites (abdomen, thighs, upper arms) to avoid irritation."}
+      - {t: "Protein first", d: "Hitting your daily protein target sits front and centre, to help preserve lean muscle."}
+      - {t: "Reminders", d: "Timely injection reminders with a “Mark as taken” button."}
+  - type: features
+    id: targets
+    h2: "Your targets. Your pace."
+    items:
+      - {t: "Science-based targets", d: "Daily targets from the Mifflin-St Jeor equation, tailored to your body and activity level."}
+      - {t: "13 diet presets", d: "Balanced, Whole-Food, Mediterranean, High Protein, Low Carb, Keto, Halal, Flexitarian, Pescatarian, Vegetarian, Vegan, Dairy-Free and Gluten-Free."}
+      - {t: "Calorie rollover", d: "Roll over up to 200 unused calories to the next day for weekends or special dinners."}
+      - {t: "Burned calories", d: "Sync active energy from Google Health Connect."}
+      - {t: "Copy yesterday", d: "Repeat yesterday's meals in one tap."}
+  - type: prose
+    id: purpose
+    h2: "Application purpose"
+    paras:
+      - "AvoLens is a personal health and nutrition tracking application. Its primary purpose is to help users manage their dietary habits, fitness, and health goals by logging meals, counting calories, tracking macronutrients, and monitoring weight trends. AvoLens optionally integrates with health services to read activity data and provide a comprehensive view of the user's daily energy balance."
+  - type: box
+    id: avo-ai
+    title: "Avo AI knows your diary"
+    paras:
+      - "Unlike a generic chatbot, Avo AI reads your real food log, calorie adherence and GLP-1 milestones. It also makes 1-day, 3-day or full-week meal plans across 13 diet presets and 5 cooking styles, with step-by-step recipes you can log in one tap."
+    items:
+      - "“How am I doing on protein and calories today?”"
+      - "“I have 420 calories and 35 g of protein left. What should I eat next?”"
+      - "“Make a 3-day high-volume meal plan that fits my diet and remaining macros.”"
+  - type: box
+    id: privacy
+    title: "Your health data belongs to you."
+    paras:
+      - "Your logs and diary are stored on your device, and the core app works without an account."
+    link: {href: "/privacy/", label: "Read the privacy policy"}
+    items:
+      - "<strong>Offline first.</strong> Your diary lives on your phone."
+      - "<strong>No mandatory account.</strong> Log food and sync health data without signing up."
+      - "<strong>One-tap export.</strong> Export your diary, weight trend and medication history to CSV at any time."
+      - "<strong>Instant deletion.</strong> Delete your account and all cloud data from Settings in one tap."
+  - type: table
+    id: pro
+    h2: "Start with a 3-day free trial"
+    head: ["Feature", "AvoLens Pro"]
+    rows:
+      - ["AI photo scans", "Unlimited"]
+      - ["Visual meal photo diary", "Included"]
+      - ["Manual logging and food search", "Unlimited"]
+      - ["GLP-1 medication companion", "Full access"]
+      - ["Weight and BMI trends", "Included"]
+      - ["Home and lock screen widgets", "Included"]
+      - ["Health Connect sync", "Full sync"]
+      - ["Barcode scanning", "Unlimited"]
+      - ["Nutrition label scanning", "Unlimited"]
+      - ["Voice meal logging", "Unlimited"]
+      - ["AI ingredient lookup", "Unlimited"]
+      - ["Avo AI coach, meal plans and recipes", "Full access"]
+    after:
+      - "Auto-renewing subscriptions (annual with a 3-day free trial, monthly or weekly), billed through Google Play. Cancel any time in your Google Play subscriptions."
+  - type: faq
+    id: faq
+    h2: "Questions"
+    items:
+      - q: "Does AvoLens work offline?"
+        a: ["Yes. AvoLens runs offline with your data stored on your device. An account is optional and only adds cloud sync and the AI coach. AI photo, label and voice logging need a connection, because the analysis runs on a server."]
+      - q: "Are my meal photos stored anywhere?"
+        a: ["No. A meal photo is sent to the AI provider, analysed, and the result comes back. AvoLens does not save that photo to any server or database. Progress photos are different: those are yours to keep, stored in a private bucket only you can read while signed in. Full detail is in the <a href=\"/privacy/\">privacy policy</a>."]
+      - q: "Does AvoLens track me or show ads?"
+        a: ["No. There is no analytics SDK, no advertising SDK and no attribution SDK in the app. Nothing about your usage is sold or shared with third parties for marketing."]
+      - q: "Is AvoLens a medical device?"
+        a: ["No. AvoLens is a tracking tool. Nutrition estimates, medication levels and coach replies are informational and can be wrong. They are not medical advice and are no substitute for your doctor or pharmacist. Never start, stop or change a dose based on this app."]
+      - q: "How do I delete my account and data?"
+        a: ["In the app: Settings, then Data & privacy, then Delete account. That removes your account and its data, and wipes local state. You can also <a href=\"/delete-account/\">request deletion on the web</a> without opening the app."]
+      - q: "What does AvoLens Pro include?"
+        a: ["AvoLens Pro unlocks unlimited AI photo scans, barcode scanning, nutrition label scanning, voice logging, AI ingredient lookup, the GLP-1 companion and full access to Avo AI. It's an auto-renewing subscription billed through Google Play. Cancel any time in your store subscription settings."]
+cta:
+  h2: "Snap it. AvoLens tracks it."
+  p: "Start your 3-day free trial on Google Play."
+notes:
+  - "AvoLens is an independent app and is not affiliated with, endorsed by, or sponsored by any pharmaceutical manufacturer."

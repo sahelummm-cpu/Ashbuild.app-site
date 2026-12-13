@@ -1,0 +1,119 @@
+slug: pouched
+name: Pouched
+short: Pouched
+category: health
+schema_category: HealthApplication
+title: "Pouched — Quit Nicotine Pouches Without Going Cold Turkey"
+desc: "Pouched is a nicotine pouch tracker and tapering plan. Lower your daily limit step by step, ride out cravings with guided tools and an AI coach, and watch your savings grow."
+blurb: "Quit nicotine pouches gradually. A taper plan, craving tools, an AI coach and a savings tracker."
+keywords: "quit nicotine pouches zyn velo snus dip taper tracker cravings"
+store: "https://play.google.com/store/apps/details?id=app.pouched.mobile"
+status: live
+scheme: light
+colors:
+  bg: "#f6f9fc"
+  ink: "#0b1626"
+  muted: "#4f5d70"
+  card: "#ffffff"
+  card2: "#eaf4fd"
+  line: "#e2e8f0"
+  hero: "#075985"
+  hero_ink: "#ffffff"
+  accent: "#0369a1"
+  accent_ink: "#ffffff"
+  link: "#0369a1"
+icon: assets/icon-512.png
+og: assets/og-image.jpg
+foot_blurb: "A tapering plan and tracker for quitting nicotine pouches, snus and dip."
+nav:
+  - {label: "How it works", href: "#how"}
+  - {label: Features, href: "#features"}
+  - {label: Savings, href: "#savings"}
+  - {label: FAQ, href: "#faq"}
+hero:
+  h1: "Quit pouches without the cold-turkey crash."
+  lead: "Pouched lowers your daily pouch limit a little at a time, helps you ride out cravings when they hit, and shows you exactly what you're winning back."
+  small: "For pouch, snus and dip users. Free to track, with optional Pouched Pro."
+  media:
+    type: fan
+    items:
+      - {src: assets/screen-home.webp, alt: "Pouched home screen with today's pouch gauge"}
+      - {src: assets/screen-coach.webp, alt: "Ask Pouched, the AI craving coach"}
+blocks:
+  - type: steps
+    id: how
+    h2: "Small steps down. Every day doable."
+    intro: "Stopping overnight means fighting full-strength withdrawal all at once. Pouched starts where you are and brings your daily limit down gradually."
+    items:
+      - {t: "Start from your real number", d: "Tell Pouched how many pouches you use a day, what a can costs and how strong they are. That's your baseline."}
+      - {t: "Pick your pace", d: "Taper over 14, 21, 30, 60 or 90 days, cutting back to a lower number or stopping completely. Pouched sets today's limit for you."}
+      - {t: "Log, breathe, repeat", d: "Tap once per pouch. When a craving spikes, open a guided tool or ask the coach. Slips are logged too, and your progress doesn't reset."}
+  - type: features
+    id: features
+    h2: "For the hard moments, and the good ones"
+    items:
+      - {t: "See today at a glance", d: "A live gauge shows your pouches against today's limit. Log one in a tap from the app or your home-screen widget, and see when your next one is due."}
+      - {t: "Ask Pouched", d: "A 24/7 AI craving coach that answers using your own numbers, like your hardest hour of the day or how far into your plan you are."}
+      - {t: "Watch your recovery", d: "An estimated nicotine-clearance timeline since your last pouch, recovery milestones for your gums and heart rate, and a heatmap of your hardest hours."}
+      - {t: "Your plan, your wins", d: "A countdown to the end of your taper, money saved, days within your limit, and a chart of your usage against the plan."}
+  - type: gallery
+    id: screens
+    h2: "Inside the app"
+    items:
+      - {src: assets/screen-home.webp, cap: "Today's limit"}
+      - {src: assets/screen-coach.webp, cap: "Ask Pouched"}
+      - {src: assets/screen-progress.webp, cap: "Recovery"}
+      - {src: assets/screen-plan.webp, cap: "Your plan"}
+      - {src: assets/screen-breathe.webp, cap: "Breathing"}
+  - type: features
+    id: cravings
+    h2: "A craving peaks in minutes. Then it passes."
+    intro: "Pouched gives you something to do with those minutes."
+    items:
+      - {t: "4-7-8 breathing", d: "Inhale for 4, hold for 7, exhale for 8, with haptic cues so you can close your eyes."}
+      - {t: "5-4-3-2-1 grounding", d: "Name what you see, hear and feel to break the automatic reach for a tin."}
+      - {t: "Urge surfing", d: "A short guided session that helps you notice the craving rise, peak and fade without acting on it."}
+  - type: calc
+    id: savings
+    h2: "What are pouches costing you?"
+    intro: "Move the sliders to match your habit."
+    formula: "perDay*365/perCan*canPrice"
+    fields:
+      - {id: perDay, label: "Pouches per day", min: 1, max: 40, step: 1, value: 12}
+      - {id: canPrice, label: "Price per can", min: 3, max: 15, step: 0.25, value: 6.5, prefix: "$"}
+      - {id: perCan, label: "Pouches per can", min: 10, max: 30, step: 1, value: 20}
+    result_label: "You spend about this every year"
+    note: "Estimate only, based on the numbers you entered. Pouched tracks your real savings as you cut back."
+  - type: box
+    id: privacy
+    title: "Your habit is your business."
+    paras:
+      - "Your logs, plan, check-ins and notes live on your device. There's no account to create."
+    link: {href: "/privacy/", label: "Read the privacy policy"}
+    items:
+      - "<strong>No ads, no trackers.</strong> No advertising SDKs and no analytics tracking. We don't sell or share your data."
+      - "<strong>Lock it.</strong> Protect the app with your phone's fingerprint or face unlock."
+      - "<strong>Clear about the AI coach.</strong> Ask Pouched sends your message and a short progress summary to an AI provider to write a reply. We don't store your chats."
+  - type: faq
+    id: faq
+    h2: "Questions, answered"
+    items:
+      - q: "Is Pouched free?"
+        a: ["Yes. Tracking, your taper plan, savings and the craving tools are free. Pouched Pro is an optional upgrade that unlocks the AI coach, the craving heatmap, plan changes, SOS reminders, the full set of daily missions and the shareable progress report. It's available as a weekly or yearly subscription or a one-time lifetime purchase, and you can cancel subscriptions any time in your store account."]
+      - q: "Does it work with my brand?"
+        a: ["Yes. Pouched works with any nicotine pouch, snus or dip. You set your own can price, pouches per can and strength, so the numbers match what you actually use."]
+      - q: "Do I have to quit completely?"
+        a: ["No. When you set up your plan you can aim to stop completely or to cut back to a lower daily number. With Pouched Pro you can change your goal and pace at any time."]
+      - q: "What happens if I slip?"
+        a: ["Log it. A slip doesn't wipe out your progress. Pouched records what triggered it so you can plan for that moment next time, and your plan keeps going."]
+      - q: "Is my data private?"
+        a: ["Your tracking data is stored on your device, and there's no account. The only things that leave your phone are purchase records handled by Google Play and RevenueCat, and, if you use Ask Pouched, your message and a short progress summary. Read the <a href=\"/privacy/\">privacy policy</a> for the full list."]
+      - q: "Is Pouched medical advice?"
+        a: ["No. Pouched is a wellness and habit-tracking tool. Health timelines in the app are general estimates. If you have questions about nicotine dependence or withdrawal, talk to a doctor or pharmacist. Many people find nicotine replacement or other support helps alongside a plan."]
+      - q: "When is the iPhone version coming?"
+        a: ["Pouched is available on Android now, and the iPhone version is on its way. Check back here or email <a href=\"mailto:contact@ashbuild.app\">contact@ashbuild.app</a>."]
+cta:
+  h2: "Your last can could be closer than you think."
+  p: "Start with today's limit. Pouched will handle the rest of the plan."
+notes:
+  - "Pouched is a wellness tool, not a medical device, and does not provide medical advice, diagnosis or treatment. In the US, free quit support is available at 1-800-QUIT-NOW (1-800-784-8669)."

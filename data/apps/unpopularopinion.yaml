@@ -1,0 +1,45 @@
+slug: unpopularopinion
+name: Unpopular Opinion
+short: Unpopular
+category: games
+schema_category: GameApplication
+title: "Unpopular Opinion — the party game for spicy takes"
+desc: "Unpopular Opinion is the party debate game. Vote on spicy, controversial hot takes, compare percentage answers with your opponents, and spark discussions."
+blurb: "The party debate game. Vote on spicy hot takes and see how your answers compare."
+keywords: "unpopular opinion party game hot takes debate friends trivia"
+store: null
+status: none
+scheme: dark
+colors:
+  bg: "#0d061f"
+  ink: "#fbf7ff"
+  muted: "#b4aad8"
+  card: "#1a0f38"
+  card2: "#24164a"
+  line: "rgba(255,255,255,.10)"
+  hero: "#1b0e2e"
+  hero_ink: "#fbf7ff"
+  accent: "#c6ff3d"
+  accent_ink: "#0d061f"
+  link: "#c6ff3d"
+  doc_link: "#5b3fc4"
+  wall: "#2a0f45"
+icon: icon.png
+og: /assets/unpopular-banner.png
+support_page: true
+support_purchases: false
+foot_blurb: "The party game for spicy takes and endless debate."
+hero:
+  h1: "Got a hot take? Prove it."
+  lead: "The party game for spicy takes and endless debate. Vote on controversial opinions, then see how your answers compare with your opponents'."
+  buttons:
+    - {label: "Privacy policy", href: "/privacy/"}
+  media: {type: graphic, src: /assets/unpopular-banner.png, alt: "Unpopular Opinion title art"}
+blocks:
+  - type: features
+    id: how
+    h2: "How it plays"
+    items:
+      - {t: "Vote on hot takes", d: "Vote on spicy, controversial opinions."}
+      - {t: "Compare the percentages", d: "See how your answers stack up against your opponents'."}
+      - {t: "Start the debate", d: "Every round gives your group something to argue about."}

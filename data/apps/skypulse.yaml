@@ -1,0 +1,59 @@
+slug: skypulse
+name: SkyPulse
+short: SkyPulse
+category: tools
+schema_category: TravelApplication
+title: "SkyPulse: Live Flight Radar"
+desc: "Live flight radar and flight tracker for Android: live planes, flight status, airport boards, 3D view and gate alerts."
+blurb: "Live flight radar. Planes on a map, flight status, airport boards and gate alerts."
+keywords: "flight radar tracker plane airport aviation adsb status gate"
+store: "https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker"
+status: live
+scheme: dark
+colors:
+  bg: "#09090b"
+  ink: "#fafafa"
+  muted: "#a1a1aa"
+  card: "#18181b"
+  card2: "#27272a"
+  line: "#27272a"
+  hero: "#132430"
+  hero_ink: "#f4f8fa"
+  accent: "#9cc3d5"
+  accent_ink: "#09090b"
+  link: "#9cc3d5"
+  doc_link: "#2f6f8c"
+icon: assets/skypulse-icon-512.png
+og: assets/skypulse-icon-512.png
+foot_blurb: "Live flight radar and flight tracker for Android."
+nav:
+  - {label: Features, href: "#features"}
+  - {label: Pro, href: "#pro"}
+hero:
+  h1: "See the planes in the sky right now."
+  lead: "Check any flight's gate and times, see what's flying over you, and follow your flight in 3D."
+  small: "Free to download. Coverage depends on community receivers in each region."
+blocks:
+  - type: features
+    id: features
+    h2: "Everything a flight tracker should do"
+    items:
+      - {t: "Live flight radar", d: "Planes on a live map with altitude, speed and heading, from a community ADS-B receiver network."}
+      - {t: "Flight status", d: "Search a flight number for scheduled and estimated times, terminal, gate, baggage belt and status, when the airport publishes them."}
+      - {t: "Airport boards", d: "Departures and arrivals for the next few hours at airports around the world."}
+      - {t: "Nearby", d: "The planes closest to you right now, with direction and how high to look."}
+      - {t: "Flight Passport", d: "Save the flights you take and see your kilometres and countries. Stored on your phone, no account."}
+  - type: features
+    id: pro
+    h2: "More with Pro"
+    items:
+      - {t: "3D view and Cockpit", pro: true, d: "Follow a plane in 3D with a chase camera, or sit in the cockpit with a flight display and window views."}
+      - {t: "Gate and delay alerts", pro: true, d: "Notifications when the gate, time or status of a flight you follow changes."}
+      - {t: "Turbulence and weather", pro: true, d: "Official SIGMET areas for severe turbulence, thunderstorms and icing, plus rain radar, on the map."}
+      - {t: "Home-screen widget", pro: true, d: "Pin a flight and see its status, gate and times without opening the app."}
+cta:
+  h2: "Your next flight, tracked."
+  p: "SkyPulse is free to download on Google Play."
+notes:
+  - "SkyPulse is for information only. Positions and times come from third parties and can be late or wrong. Don't use it for navigation or safety decisions."
+  - "Live aircraft data: adsb.lol (ODbL). Flight schedules: AeroDataBox. Weather radar: RainViewer. Turbulence: NOAA Aviation Weather Center. Maps: Mapbox. SkyPulse is not affiliated with any airline, airport or data provider."

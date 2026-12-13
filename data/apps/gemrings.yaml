@@ -1,0 +1,92 @@
+slug: gemrings
+name: Gem Rings
+short: Gem Rings
+category: games
+schema_category: GameApplication
+title: "Gem Rings: Rotate Ring Puzzle — Untangle Rings & Unlock 6 Themes"
+desc: "Rotate and untangle colorful interlocked rings in this relaxing offline brain puzzle. 1,000+ levels, 6 unlockable themes, no timer, and Momo the red panda!"
+blurb: "Rotate ring puzzle. Untangle and pop interlocked rings across 1,000+ relaxing offline levels."
+keywords: "puzzle rings rotate untangle brain momo red panda offline"
+store: "https://play.google.com/store/apps/details?id=com.ashbuild.rings"
+status: live
+scheme: light
+colors:
+  bg: "#fff6e8"
+  ink: "#3d2321"
+  muted: "#6e4f4b"
+  card: "#ffffff"
+  card2: "#fbeedd"
+  line: "rgba(74,44,42,.14)"
+  hero: "#2d1e9b"
+  hero_ink: "#ffffff"
+  accent: "#ff7a2f"
+  accent_ink: "#2a1405"
+  link: "#a3401a"
+  wall: "#2d1e9b"
+icon: static/img/icon-512.png
+og: static/img/og.jpg
+foot_blurb: "Rotate Ring Puzzle. Untangle, pop and collect gems with Momo the red panda."
+nav:
+  - {label: "How to play", href: "#how"}
+  - {label: Themes, href: "#themes"}
+  - {label: FAQ, href: "#faq"}
+hero:
+  h1: "Rotate. Untangle. Pop."
+  lead: "1,000+ relaxing offline puzzles, 6 themes to unlock and Momo the red panda cheering you on."
+  small: "Free to play. Plays offline. No timers. Ads only between levels."
+  media: {type: art, src: static/img/hero-momo-rings.webp, alt: "Momo the red panda inside colorful interlocked rings"}
+blocks:
+  - type: steps
+    id: how
+    h2: "Simple to learn, deep to master"
+    intro: "One finger is all it takes, with crisp tactile ticks, sliding bars and big chain reactions."
+    items:
+      - {t: "Rotate with one finger", d: "Spin any free ring to line up its opening with its clip. Lift your finger to pop it cleanly free."}
+      - {t: "Slide bars and use boosters", d: "Slide straight, L-shaped and U-shaped bars out of silver sleeves, or tap Hint and Hammer when stuck."}
+      - {t: "Chain pops and fill the jar", d: "Freeing one ring triggers cascading combos and flies hidden gems straight into Momo's Treasure Jar."}
+  - type: show
+    id: themes
+    h2: "Six themes, all free to unlock"
+    intro: "Every theme changes the rings, background, charms, pop sounds and particles. Switch any time, even mid-level."
+    items:
+      - {img: static/img/theme-classic.webp, t: "Classic", d: "Crisp matte rings with clean depth on warm cream paper.", tags: ["From the start"]}
+      - {img: static/img/theme-jelly.webp, t: "Glossy Jelly", d: "Juicy, luminous candy-gloss rings with bouncy pop cubes.", tags: ["Level 20"]}
+      - {img: static/img/theme-jewelry.webp, t: "Gold Jewelry", d: "Polished gold, silver and bronze with sparkling rubies and diamonds.", tags: ["Level 50"]}
+      - {img: static/img/theme-candy.webp, t: "Candy", d: "Sweet candy-cane stripes, frosted cupcakes and sugar bursts.", tags: ["Level 100"]}
+      - {img: static/img/theme-neon.webp, t: "Neon", d: "Electric glowing tubes and vibrant dark-mode bloom.", tags: ["Level 175"]}
+      - {img: static/img/theme-ice.webp, t: "Ice", d: "Frosty translucent crystal rings that shatter into icy shards.", tags: ["Level 250"]}
+  - type: gallery
+    id: screens
+    h2: "Crafted for pure flow"
+    intro: "Smooth 60 fps rotation, gentle haptics and zero clutter."
+    items:
+      - {src: static/img/shot-jelly.webp, cap: "Chain pops"}
+      - {src: static/img/shot-themes.webp, cap: "6 themes"}
+      - {src: static/img/shot-neon.webp, cap: "Neon glow"}
+      - {src: static/img/shot-candy.webp, cap: "Boosters"}
+      - {src: static/img/shot-jewelry.webp, cap: "Gem hunt"}
+      - {src: static/img/shot-ice.webp, cap: "Ice theme"}
+  - type: features
+    id: fair
+    h2: "No gimmicks. Just puzzles."
+    intro: "Built to be the ring puzzle we wanted on our own phones."
+    items:
+      - {t: "100% offline", d: "Play all 1,000+ levels on planes, trains or anywhere, with no Wi-Fi needed."}
+      - {t: "No timers", d: "Take your time, think ahead and unwind without countdown clocks."}
+      - {t: "Fair ads only", d: "Never mid-level. Optional videos double rewards, and every theme can be unlocked free by playing."}
+      - {t: "No fake rivals", d: "No bot leaderboards. Just real progress, gifts every 5 levels and Momo's Treasure Jar."}
+  - type: faq
+    id: faq
+    h2: "Questions"
+    items:
+      - q: "Can I unlock all 6 themes for free?"
+        a: ["Yes. Every theme unlocks just by playing: Glossy Jelly at level 20, Gold Jewelry at level 50, Candy at level 100, Neon at level 175 and Ice at level 250. If you don't want to wait, you can unlock single themes or the All Themes pack on the Themes screen."]
+      - q: "Does Gem Rings work without internet?"
+        a: ["Yes. Every level, theme, sound and booster works offline. Video reward buttons hide when you're offline, so nothing gets in your way."]
+      - q: "Do I need an account to play?"
+        a: ["No. Your progress is saved on your phone, and Google Play theme purchases restore automatically if you reinstall."]
+      - q: "Need help with a bug or purchase?"
+        a: ["Visit the <a href=\"/support/\">support page</a> or email <a href=\"mailto:contact@ashbuild.app\">contact@ashbuild.app</a>."]
+cta:
+  h2: "Ready to untangle?"
+  p: "Download Gem Rings free on Android and start popping rings with Momo."

@@ -1,0 +1,115 @@
+slug: squishybun
+name: Squishy Bun
+short: Squishy Bun
+category: games
+schema_category: GameApplication
+title: "Squishy Bun: Unbox ASMR — open blind bags, squeeze cute squishies"
+desc: "Unbox blind bags, squeeze cute squishies and collect every rare one! Four series, 40 squishy buns, cozy rooms to fill. Boxes are always free."
+blurb: "Unbox ASMR. Open blind bags, squeeze cute squishies and collect all 40 buns."
+keywords: "squishy bun unbox asmr blind bag collect cute squishies kawaii game"
+store: null
+status: soon
+scheme: light
+colors:
+  bg: "#fff6e8"
+  ink: "#3e2331"
+  muted: "#6e5160"
+  card: "#ffffff"
+  card2: "#ffeef3"
+  line: "#f4d6c0"
+  hero: "#ff9cc0"
+  hero_ink: "#3e1a2c"
+  accent: "#ff5c8f"
+  accent_ink: "#3e0f22"
+  link: "#b02a5b"
+  wall: "#ff9cc0"
+icon: static/img/icon-512.png
+og: static/img/og.jpg
+foot_blurb: "Unbox ASMR. Made with love, and lots of squeezing, by Ash Build."
+nav:
+  - {label: "How it works", href: "#how"}
+  - {label: Series, href: "#series"}
+  - {label: Odds, href: "#odds"}
+hero:
+  h1: "Tear. Open. Squeeze."
+  lead: "Unbox blind bags, squeeze cute squishies and collect every rare one."
+  small: "Free to play. Boxes are always free."
+  buttons:
+    - {label: "See how it works", href: "#how"}
+  media: {type: squish, src: static/img/bun-milk.webp, src2: static/img/bun-milk-squish.webp, max_w: 520, alt: "Milk Bun, a round white squishy bun with a happy face", label: "Squeeze the bun", hint: "Press and hold to squeeze"}
+blocks:
+  - type: steps
+    id: how
+    h2: "Every box is a little surprise"
+    intro: "Which bun is waiting inside?"
+    items:
+      - {t: "Tear the pack", d: "Pick a blind bag and swipe along the seam. Crinkly, satisfying, a tiny bit noisy."}
+      - {t: "Open the box", d: "Tap, tap, pop! The lid flies off, the light spills out, and the reveal begins."}
+      - {t: "Squeeze it", d: "Every bun squishes under your finger with its own sound and a soft buzz. Then it moves into its room."}
+  - type: show
+    id: series
+    h2: "Collect every flavour"
+    intro: "Each series has its own pack, its own room and ten buns to find, from Common all the way to Secret."
+    tall: true
+    cols: 4
+    items:
+      - {img: static/img/pack-bakery.webp, t: "Bakery Buns", d: "Melon pan, matcha, a golden crown…"}
+      - {img: static/img/pack-galaxy.webp, t: "Galaxy Jelly", d: "Wobbly jelly moons and a supernova."}
+      - {img: static/img/pack-fruit.webp, t: "Fruit Sherbet", d: "Peachy, zesty, and one pineapple king."}
+      - {img: static/img/pack-halloween.webp, t: "Halloween", d: "Spooky-cute, only around Halloween."}
+  - type: gallery
+    id: screens
+    h2: "Every reveal is a moment"
+    intro: "Light rays, confetti, a glow in the rarity's colour. The rarer the bun, the bigger the show."
+    items:
+      - {src: static/img/shot-home.webp, cap: "Pick a series"}
+      - {src: static/img/shot-legendary.webp, cap: "Legendary!"}
+      - {src: static/img/shot-secret.webp, cap: "A Secret find"}
+      - {src: static/img/shot-room.webp, cap: "Fill the room"}
+      - {src: static/img/shot-collection.webp, cap: "Your collection"}
+  - type: ticks
+    id: rooms
+    h2: "Give every bun a home"
+    intro: "Each new bun flies into its spot in the series room. Fill all ten and the whole room glows gold."
+    items:
+      - "Empty spots show a soft silhouette, so you know who's missing."
+      - "Find a bun again and it earns a star. Three stars and it turns Shiny."
+      - "Tap anyone in the room to give them a squeeze."
+  - type: table
+    id: odds
+    h2: "The odds, right here"
+    intro: "Every pack shows its odds in the game too (tap the “i”). No hidden numbers."
+    head: ["Rarity", "Chance in a normal pack"]
+    rows:
+      - ["Common", "62%"]
+      - ["Rare", "25%"]
+      - ["Epic", "9%"]
+      - ["Legendary", "3%"]
+      - ["Secret", "1%"]
+    after:
+      - "A Lucky Pack (from the daily gift or an optional video) is always Rare or better. If ten boxes in a row have no Epic or better, the next one is guaranteed Epic or better. You always get a bun you don't own yet, until you own every bun of that rarity."
+  - type: features
+    id: fair
+    h2: "Play without the pressure"
+    items:
+      - {t: "Boxes are free", d: "Open as many as you like. Boxes are never sold for real money."}
+      - {t: "A gift every day", d: "A free Lucky Pack once a day, no video needed."}
+      - {t: "Kid-safe ads", d: "Younger players only see child-friendly ads, never personalised."}
+      - {t: "Remove ads, once", d: "One small purchase turns off banners and breaks for good."}
+  - type: faq
+    id: faq
+    h2: "Good to know"
+    items:
+      - q: "Is Squishy Bun free?"
+        a: ["Yes. The game is free and every box is free. The only purchase is the optional “Remove Ads”, which turns off the banner and the short ads between boxes. Lucky Pack videos stay available because they are always your choice."]
+      - q: "When can I play?"
+        a: ["Squishy Bun is coming soon to Google Play for Android. Want a heads-up? Email <a href=\"mailto:contact@ashbuild.app\">contact@ashbuild.app</a>."]
+      - q: "Do I need an account?"
+        a: ["No. There's no sign-up and no login. Your collection is saved on your phone."]
+      - q: "Is it OK for children?"
+        a: ["The game asks for a birth year when it first starts. Younger players get child-directed ads only, rated for all ages and never personalised. See the <a href=\"/privacy/\">privacy policy</a> for details."]
+      - q: "What are Shiny buns?"
+        a: ["Find the same bun again and it earns a star. At three stars it becomes Shiny, with a glittery coat and a golden name in your collection."]
+cta:
+  h2: "Your first box is waiting."
+  p: "Squishy Bun is coming soon to Google Play. Questions, ideas or a bun you'd love to see? Email contact@ashbuild.app."

@@ -1,0 +1,96 @@
+slug: eggthief
+name: Egg Thief
+short: Egg Thief
+category: games
+schema_category: GameApplication
+title: "Egg Thief: Steal Eggs & Pets — sneak in, grab the egg, outrun the guardian"
+desc: "Steal eggs from angry guardians, hatch rare pets and build the richest farm! Six biomes, 40 pets, rival thieves and Star Eggs. Plays offline."
+blurb: "Sneak in, grab the egg, outrun the guardian. Hatch 40 pets across six biomes."
+keywords: "egg thief steal eggs pets farm hatch guardian game offline kids"
+store: null
+status: soon
+scheme: light
+colors:
+  bg: "#fff6ec"
+  ink: "#2a1a16"
+  muted: "#6a5650"
+  card: "#ffffff"
+  card2: "#fdebd9"
+  line: "#f1dccb"
+  hero: "#b8301c"
+  hero_ink: "#ffffff"
+  accent: "#ffc83d"
+  accent_ink: "#2a1a16"
+  link: "#a52a17"
+  wall: "#b8301c"
+icon: static/img/icon-512.png
+og: static/img/og.jpg
+foot_blurb: "Steal Eggs & Pets. A sneaky little game by Ash Build."
+nav:
+  - {label: "How to play", href: "#how"}
+  - {label: Guardians, href: "#guardians"}
+  - {label: FAQ, href: "#faq"}
+hero:
+  h1: "Sneak in. Grab the egg. Run."
+  lead: "Outrun the guardian, hatch rare pets, earn cash and build the richest farm."
+  small: "Free to play. Plays offline."
+  buttons:
+    - {label: "How to play", href: "#how"}
+  media: {type: graphic, src: static/img/hero.webp, alt: "A chicken guardian chasing a masked egg thief", max_w: 720}
+blocks:
+  - type: steps
+    id: how
+    h2: "Train. Steal. Hatch."
+    intro: "Every egg you bring home hatches into a pet that earns cash for you, even while you're away."
+    items:
+      - {t: "Get fast", d: "Run on your treadmill to build Speed. Better treadmills, trails and a bigger base make you faster still."}
+      - {t: "Steal an egg", d: "Tiptoe up to a nest, grab the egg and sprint home before the guardian wakes up and catches you."}
+      - {t: "Hatch and earn", d: "Place it in your pen, watch it crack and meet your new pet. Big, Huge and Golden eggs earn even more."}
+  - type: show
+    id: guardians
+    h2: "Meet the guardians"
+    intro: "Every biome has its own nests, its own pets and one very grumpy guardian. Get fast enough to pass each gate."
+    cover: true
+    cols: 6
+    items:
+      - {img: static/img/guardian-big-hen.webp, t: "Big Hen", d: "Don't wake her. Seriously."}
+      - {img: static/img/guardian-giant-goose.webp, t: "Giant Goose", d: "Honks first, chases second."}
+      - {img: static/img/guardian-scorpion-king.webp, t: "Scorpion King", d: "Snapping claws and a royal temper."}
+      - {img: static/img/guardian-giant-gorilla.webp, t: "Giant Gorilla", d: "Beats his chest, then beats your time."}
+      - {img: static/img/guardian-yeti.webp, t: "Yeti", d: "Fluffy. Fast. Not friendly."}
+      - {img: static/img/guardian-lava-golem.webp, t: "Lava Golem", d: "The hottest eggs, the hottest chase."}
+  - type: gallery
+    id: farm
+    h2: "Your farm, your rules"
+    intro: "Build Speed, fill your pen, complete the Pet Index and come back every day for a bigger gift."
+    land: true
+    items:
+      - {src: static/img/shot-base.webp, cap: "Your base"}
+      - {src: static/img/shot-treadmill.webp, cap: "Train on the treadmill"}
+      - {src: static/img/shot-index.webp, cap: "Find every pet"}
+      - {src: static/img/shot-gift.webp, cap: "A gift every day"}
+  - type: features
+    id: extras
+    h2: "Watch your back"
+    items:
+      - {t: "Rival thieves", d: "Bandit Bo, Sneaky Sal and Ninja Kit raid your pen. Bonk them with your bat, or raid them right back."}
+      - {t: "Star Eggs", d: "Every few minutes a Star Egg falls from the sky. Grab it first for a Legendary or Mythic pet."}
+      - {t: "Lucky Rush", d: "Double cash for a few wild minutes. Everything glows gold."}
+      - {t: "Plays offline", d: "No account, no sign-up. Your farm is saved on your phone and keeps earning while you're away."}
+  - type: faq
+    id: faq
+    h2: "Good to know"
+    items:
+      - q: "Is Egg Thief free?"
+        a: ["Yes. The game is free. Optional videos give boosts like Turbo x3 or double cash, and you never have to watch them. The only purchase is “Remove Ads”, which turns off the short ads that sometimes play after you place an egg."]
+      - q: "Do I need the internet?"
+        a: ["No. Egg Thief plays offline. The rival thieves are computer players inside the game. Videos and ads only show when your phone is online."]
+      - q: "Do I need an account?"
+        a: ["No. There's no sign-up and no login. Your farm is saved on your phone."]
+      - q: "Is it OK for children?"
+        a: ["Yes. Every player gets child-directed ads rated for all ages that are never personalised, and the game doesn't read your phone's advertising ID. See the <a href=\"/privacy/\">privacy policy</a> for details."]
+      - q: "When can I play?"
+        a: ["Egg Thief is coming soon to Google Play for Android. Want a heads-up? Email <a href=\"mailto:contact@ashbuild.app\">contact@ashbuild.app</a>."]
+cta:
+  h2: "The Big Hen is sleeping…"
+  p: "Now's your chance. Egg Thief is coming soon to Google Play."

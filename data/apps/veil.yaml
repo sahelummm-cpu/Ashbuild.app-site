@@ -1,0 +1,56 @@
+slug: veil
+name: Veil
+short: Veil
+category: tools
+schema_category: UtilitiesApplication
+title: "Veil — Privacy Screen for Android"
+desc: "Veil dims your screen and covers it when your phone tilts, you look away, or someone else looks in. Harder to read for people beside you. For adults (18+)."
+blurb: "Privacy screen. Dims and covers your screen when your phone tilts, you look away or someone else looks in."
+keywords: "privacy screen filter dim tilt peek guard"
+store: null
+status: soon
+scheme: light
+colors:
+  bg: "#f2f2f7"
+  ink: "#111114"
+  muted: "#55555c"
+  card: "#ffffff"
+  card2: "#e9e8fb"
+  line: "rgba(60,60,67,.16)"
+  hero: "#5856d6"
+  hero_ink: "#ffffff"
+  accent: "#5856d6"
+  accent_ink: "#ffffff"
+  link: "#4b49c4"
+icon: static/img/icon-512.png
+og: static/img/og.png
+foot_blurb: "A dim filter, tilt guard and look-away cover that make your screen harder to read for people beside you."
+nav:
+  - {label: Features, href: "#features"}
+  - {label: Privacy, href: "#privacy"}
+hero:
+  h1: "Keep your screen to yourself"
+  lead: "Veil dims your screen and covers it the moment your phone tilts, you look away, or someone else looks in."
+  small: "For adults aged 18 and over. Android 8.0 or newer."
+  buttons:
+    - {label: "See how it works", href: "#features"}
+blocks:
+  - type: features
+    id: features
+    h2: "Five ways to keep your screen private"
+    intro: "Turn on the ones you need. Core protection never shows an ad."
+    items:
+      - {t: "Dim Filter", d: "A darkening layer over any app, with tints and a fine pattern. Your touches still go straight through."}
+      - {t: "Tilt Guard", d: "Covers the screen when your phone tips past the angle you choose, and uncovers it when you level it again."}
+      - {t: "Instant Cover", d: "One tap to black out the screen. Tap twice to bring it back."}
+      - {t: "Look-Away", pro: true, d: "Uses the front camera to cover the screen when you look away from it."}
+      - {t: "Peek Alert", pro: true, d: "Covers the screen when a second face looks at it, and counts the glances blocked."}
+  - type: box
+    id: privacy
+    title: "Private by design"
+    paras:
+      - "Camera pictures are checked in memory and thrown away. Nothing is saved or uploaded."
+    link: {href: "/privacy/", label: "Read the privacy policy"}
+cta:
+  h2: "Your screen, your business."
+  p: "Veil is coming soon to Google Play."
