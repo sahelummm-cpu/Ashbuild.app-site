@@ -1,51 +1,146 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SkyPulse: Live Flight Radar</title>
 <meta name="description" content="Live flight radar and flight tracker for Android: live planes, flight status, airport boards, 3D view and gate alerts.">
-<link rel="canonical" href="https://ashbuild.app/apps/skypulse/">
-<link rel="icon" type="image/png" href="assets/skypulse-icon-96.png">
-<link rel="apple-touch-icon" href="assets/skypulse-icon-192.png">
-<link rel="stylesheet" href="assets/skypulse.css?v=1">
-<meta name="theme-color" content="#09090B">
+<link rel="canonical" href="https://skypulse.ashbuild.app/">
+<meta name="theme-color" content="#09090b">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="SkyPulse: Live Flight Radar">
+<meta property="og:site_name" content="SkyPulse">
 <meta property="og:title" content="SkyPulse: Live Flight Radar">
 <meta property="og:description" content="Live flight radar and flight tracker for Android: live planes, flight status, airport boards, 3D view and gate alerts.">
-<meta property="og:image" content="https://ashbuild.app/apps/skypulse/assets/skypulse-icon-512.png">
-<meta property="og:url" content="https://ashbuild.app/apps/skypulse/">
+<meta property="og:url" content="https://skypulse.ashbuild.app/">
+<meta property="og:image" content="https://skypulse.ashbuild.app/assets/skypulse-icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#09090b;--ink:#fafafa;--muted:#a1a1aa;--card:#18181b;--card-2:#27272a;--line:#27272a;--hero:#132430;--hero-2:#132430;--hero-ink:#f4f8fa;--hero-muted:#bac1c5;--accent:#9cc3d5;--accent-ink:#09090b;--link:#9cc3d5;--focus:#9cc3d5 }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SkyPulse", "operatingSystem": "ANDROID", "applicationCategory": "TravelApplication", "url": "https://skypulse.ashbuild.app/", "description": "Live flight radar and flight tracker for Android: live planes, flight status, airport boards, 3D view and gate alerts.", "publisher": {"@type": "Organization", "name": "Ash Build", "url": "https://ashbuild.app/"}, "downloadUrl": "https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker", "installUrl": "https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker"}</script>
 </head>
-<body>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="./"><img src="assets/skypulse-icon-96.png" alt="" width="36" height="36"><span>Sky<b>Pulse</b></span></a>
-<nav class="site-nav"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav>
-</div></header>
-<main class="wrap">
-<section class="hero">
-<img src="assets/skypulse-icon-192.png" alt="SkyPulse icon" width="112" height="112">
-<h1>SkyPulse: Live Flight Radar</h1>
-<p>See the planes in the sky right now, check any flight's gate and times, and follow your flight in 3D.</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker">Get it on Google Play</a>
+<body class="app dark">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>SkyPulse</span></a>
+    <nav class="nav-links collapse" aria-label="SkyPulse">
+      <a href="#features">Features</a>
+      <a href="#pro">Pro</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <a class="btn btn-sm nav-cta" href="https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="panel hero has-bigicon" aria-labelledby="app-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <img class="hero-icon" src="/media/icon-256.webp" alt="" width="104" height="104">
+      <h1 id="app-title" class="display h1">See the planes in the sky right now.</h1>
+      <p class="lead">Check any flight&#39;s gate and times, see what&#39;s flying over you, and follow your flight in 3D.</p>
+      <div class="hero-cta">
+        <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker" rel="noopener">Get it on Google Play</a>
+      </div>
+      <p class="hero-small">Free to download. Coverage depends on community receivers in each region.</p>
+    </div>
+    <div class="hero-media bigicon" aria-hidden="true"><img class="" src="/media/icon-256.webp" alt="" width="330" height="330"></div>
+  </div>
 </section>
-<section class="features">
-<div class="card"><h3>Live flight radar</h3><p>Planes on a live map with altitude, speed and heading, from a community ADS-B receiver network. Coverage depends on receivers in each region.</p></div>
-<div class="card"><h3>Flight status</h3><p>Search a flight number for scheduled and estimated times, terminal, gate, baggage belt and status, when the airport publishes them.</p></div>
-<div class="card"><h3>Airport boards</h3><p>Departures and arrivals for the next few hours at airports around the world.</p></div>
-<div class="card"><h3>Nearby</h3><p>The planes closest to you right now, with direction and how high to look.</p></div>
-<div class="card"><h3>Flight Passport</h3><p>Save the flights you take and see your kilometres and countries. Stored on your phone, no account.</p></div>
-<div class="card"><h3>3D view and Cockpit<span class=pro>PRO</span></h3><p>Follow a plane in 3D with a chase camera, or sit in the cockpit with a flight display and window views.</p></div>
-<div class="card"><h3>Gate and delay alerts<span class=pro>PRO</span></h3><p>Notifications when the gate, time or status of a flight you follow changes.</p></div>
-<div class="card"><h3>Turbulence and weather<span class=pro>PRO</span></h3><p>Official SIGMET areas for severe turbulence, thunderstorms and icing, plus rain radar, on the map.</p></div>
-<div class="card"><h3>Home-screen widget<span class=pro>PRO</span></h3><p>Pin a flight and see its status, gate and times without opening the app.</p></div>
+
+<div class="wrap">
+  <section class="sec" id="features" aria-labelledby="h-1">
+    <div class="sec-head">
+      <h2 id="h-1" class="display h2">Everything a flight tracker should do</h2>
+    </div>
+    <div class="feats c3">
+      <div class="feat">
+        <h3>Live flight radar</h3>
+        <p>Planes on a live map with altitude, speed and heading, from a community ADS-B receiver network.</p>
+      </div>
+      <div class="feat">
+        <h3>Flight status</h3>
+        <p>Search a flight number for scheduled and estimated times, terminal, gate, baggage belt and status, when the airport publishes them.</p>
+      </div>
+      <div class="feat">
+        <h3>Airport boards</h3>
+        <p>Departures and arrivals for the next few hours at airports around the world.</p>
+      </div>
+      <div class="feat">
+        <h3>Nearby</h3>
+        <p>The planes closest to you right now, with direction and how high to look.</p>
+      </div>
+      <div class="feat">
+        <h3>Flight Passport</h3>
+        <p>Save the flights you take and see your kilometres and countries. Stored on your phone, no account.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="pro" aria-labelledby="h-2">
+    <div class="sec-head">
+      <h2 id="h-2" class="display h2">More with Pro</h2>
+    </div>
+    <div class="feats c4">
+      <div class="feat">
+        <h3>3D view and Cockpit<span class="pro">Pro</span></h3>
+        <p>Follow a plane in 3D with a chase camera, or sit in the cockpit with a flight display and window views.</p>
+      </div>
+      <div class="feat">
+        <h3>Gate and delay alerts<span class="pro">Pro</span></h3>
+        <p>Notifications when the gate, time or status of a flight you follow changes.</p>
+      </div>
+      <div class="feat">
+        <h3>Turbulence and weather<span class="pro">Pro</span></h3>
+        <p>Official SIGMET areas for severe turbulence, thunderstorms and icing, plus rain radar, on the map.</p>
+      </div>
+      <div class="feat">
+        <h3>Home-screen widget<span class="pro">Pro</span></h3>
+        <p>Pin a flight and see its status, gate and times without opening the app.</p>
+      </div>
+    </div>
+  </section>
+</div>
+<section class="panel cta" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
+    <div>
+      <h2 id="cta-title" class="display h2">Your next flight, tracked.</h2><p>SkyPulse is free to download on Google Play.</p>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker" rel="noopener">Get it on Google Play</a>
+    </div>
+  </div>
 </section>
-<p class="note">SkyPulse is for information only. Positions and times come from third parties and can be late or wrong. Don't use it for navigation or safety decisions.</p>
-<p style="color:var(--muted);font-size:14px;margin:18px 0 48px">Live aircraft data: adsb.lol (ODbL). Flight schedules: AeroDataBox. Weather radar: RainViewer. Turbulence: NOAA Aviation Weather Center. Maps: Mapbox. SkyPulse is not affiliated with any airline, airport or data provider.</p>
+<div class="wrap notes"><p>SkyPulse is for information only. Positions and times come from third parties and can be late or wrong. Don't use it for navigation or safety decisions.</p><p>Live aircraft data: adsb.lol (ODbL). Flight schedules: AeroDataBox. Weather radar: RainViewer. Turbulence: NOAA Aviation Weather Center. Maps: Mapbox. SkyPulse is not affiliated with any airline, airport or data provider.</p>
+</div>
+
 </main>
-<footer class="site-footer"><div class="wrap">
-<nav><a href="./">Home</a><a href="privacy/">Privacy Policy</a><a href="terms/">Terms of Use</a><a href="support/">Support</a><a href="delete-data/">Delete your data</a></nav>
-<p>© 2026 Ash Build · <a href="https://ashbuild.app/">ashbuild.app</a> · <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></p>
-</div></footer>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>SkyPulse</span></a>
+        <p>Live flight radar and flight tracker for Android.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/delete-data/">Delete your data</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

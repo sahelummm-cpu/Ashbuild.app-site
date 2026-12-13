@@ -1,24 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Support — AvoLens</title>
 <meta name="description" content="Help with the AvoLens calorie counter: scanning problems, subscriptions and restoring purchases, Health Connect and Apple Health sync, widgets, data export and account deletion.">
 <link rel="canonical" href="https://avolens.ashbuild.app/support/">
-<link rel="icon" href="../assets/favicon.png" type="image/png">
-<link rel="stylesheet" href="../assets/style.css?v=2">
-
-<meta property="og:type" content="article">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="AvoLens">
 <meta property="og:title" content="Support — AvoLens">
-<meta property="og:description" content="Help with the AvoLens calorie counter — scanning, subscriptions, health sync, widgets and your data.">
+<meta property="og:description" content="Help with the AvoLens calorie counter: scanning problems, subscriptions and restoring purchases, Health Connect and Apple Health sync, widgets, data export and account deletion.">
 <meta property="og:url" content="https://avolens.ashbuild.app/support/">
 <meta property="og:image" content="https://avolens.ashbuild.app/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-
-<script type="application/ld+json">
-{
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#ffffff;--ink:#0e0e12;--muted:#5a5a60;--card:#f5f5f6;--card-2:#ececee;--line:#e6e6e9;--hero:#0e0e12;--hero-2:#0e0e12;--hero-ink:#ffffff;--hero-muted:#c0c0c1;--accent:#0e0e12;--accent-ink:#ffffff;--link:#0e0e12;--focus:#0e0e12 }
+</style>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -55,159 +59,182 @@
       }
     }
   ]
-}
-</script>
+}</script>
 </head>
-<body>
+<body class="doc-page light">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>AvoLens</span></a>
+    <nav class="nav-links collapse" aria-label="AvoLens">
+    </nav>
+    <a class="btn btn-sm nav-cta" href="https://play.google.com/store/apps/details?id=app.avolens.mobile" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
 
-<header class="site-header">
+<header class="panel doc-head">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28">AvoLens</a>
-    <nav class="site-nav">
-      <a href="../privacy/">Privacy</a>
-      <a href="../terms/">Terms</a>
-      <a href="../support/">Support</a>
-      <a href="../delete-account/">Delete data</a>
+    <a class="crumb" href="/"><img class="" src="/media/icon-256.webp" alt="" width="30" height="30"><span>AvoLens</span></a>
+    <h1 class="display">Support</h1>
+    <nav class="doc-tabs" aria-label="AvoLens documents">
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/terms/">Terms of use</a>
+      <a href="/support/" aria-current="page">Support</a>
+      <a href="/delete-account/">Delete your data</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-
-<h1>Support</h1>
+<div class="wrap doc">
+  <aside class="toc" aria-label="On this page">
+    <div class="toc-in toc-desk">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#scanning-and-logging">Scanning and logging</a></li>
+        <li><a href="#subscriptions">Subscriptions</a></li>
+        <li><a href="#health-sync-and-widgets">Health sync and widgets</a></li>
+        <li><a href="#your-data">Your data</a></li>
+      </ol>
+    </div>
+    <details class="toc-mob">
+      <summary>On this page</summary>
+      <ol>
+        <li><a href="#scanning-and-logging">Scanning and logging</a></li>
+        <li><a href="#subscriptions">Subscriptions</a></li>
+        <li><a href="#health-sync-and-widgets">Health sync and widgets</a></li>
+        <li><a href="#your-data">Your data</a></li>
+      </ol>
+    </details>
+  </aside>
+  <article class="prose">
 <p class="lede">Most things are answered below. If yours is not, email us — a real person
 reads it.</p>
-
-<div class="card">
-  <h3>Contact</h3>
-  <p><a href="mailto:avolens@ashbuild.app">avolens@ashbuild.app</a></p>
-  <p class="small muted">We reply within 2 business days. To help us help you faster,
+<div class="note">
+<h3>Contact</h3>
+<p><a href="mailto:avolens@ashbuild.app">avolens@ashbuild.app</a></p>
+<p class="small muted">We reply within 2 business days. To help us help you faster,
   include your device model, OS version, the AvoLens version from
   <strong>Settings → About</strong>, and what you were doing when it went wrong.</p>
 </div>
-
-<h2>Scanning and logging</h2>
-
+<h2 id="scanning-and-logging">Scanning and logging</h2>
 <details>
-  <summary>The scanner says it cannot reach the server</summary>
-  <p>AI photo, label and voice logging need an internet connection — the analysis runs on a
+<summary>The scanner says it cannot reach the server</summary>
+<p>AI photo, label and voice logging need an internet connection — the analysis runs on a
   server, not on your phone. Check your connection and try again. Manual entry, food database
   search and barcode scanning keep working either way.</p>
 </details>
-
 <details>
-  <summary>The calorie estimate looks wrong</summary>
-  <p>It can be. AI estimates portion size and hidden ingredients from a photo, and both are
+<summary>The calorie estimate looks wrong</summary>
+<p>It can be. AI estimates portion size and hidden ingredients from a photo, and both are
   genuinely hard. Every estimate is editable before you log it — adjust the numbers, or use
   barcode or manual entry when precision matters. Do not rely on AvoLens where a wrong value
   could harm you, such as carbohydrate counting for insulin dosing.</p>
 </details>
-
 <details>
-  <summary>A barcode is not found</summary>
-  <p>Barcode lookups use Open Food Facts, a community-maintained database. Regional and
+<summary>A barcode is not found</summary>
+<p>Barcode lookups use Open Food Facts, a community-maintained database. Regional and
   store-brand products are often missing. Use nutrition-label scanning or manual entry
   instead — and you can contribute the product to Open Food Facts so the next person
   finds it.</p>
 </details>
-
 <details>
-  <summary>How do I log a meal I forgot yesterday?</summary>
-  <p>The entry screen has a day selector — Today, Yesterday, or any of the last 7 days. You
+<summary>How do I log a meal I forgot yesterday?</summary>
+<p>The entry screen has a day selector — Today, Yesterday, or any of the last 7 days. You
   can also tap a past day on the Home date strip and add to it directly.</p>
 </details>
-
-<h2>Subscriptions</h2>
-
+<h2 id="subscriptions">Subscriptions</h2>
 <details>
-  <summary>I paid but Pro is not unlocked</summary>
-  <p>Open the paywall and tap <strong>Restore purchases</strong>. Make sure you are signed in
+<summary>I paid but Pro is not unlocked</summary>
+<p>Open the paywall and tap <strong>Restore purchases</strong>. Make sure you are signed in
   to the same Google Play or Apple account you bought with. If it still does not unlock,
   email us with your store order ID.</p>
 </details>
-
 <details>
-  <summary>How do I cancel?</summary>
-  <p><strong>Google Play → Subscriptions</strong> or <strong>Apple ID → Subscriptions</strong>.
+<summary>How do I cancel?</summary>
+<p><strong>Google Play → Subscriptions</strong> or <strong>Apple ID → Subscriptions</strong>.
   Deleting the app does not cancel a subscription, and neither does deleting your AvoLens
   account.</p>
 </details>
-
 <details>
-  <summary>Can I get a refund?</summary>
-  <p>Refunds are handled by the store you bought from, not by us — request one through Google
+<summary>Can I get a refund?</summary>
+<p>Refunds are handled by the store you bought from, not by us — request one through Google
   Play or Apple. See the <a href="../terms/#refunds">Terms</a>.</p>
 </details>
-
-<h2>Health sync and widgets</h2>
-
+<h2 id="health-sync-and-widgets">Health sync and widgets</h2>
 <details>
-  <summary>My steps and workouts are not showing</summary>
-  <p><strong>Android:</strong> install Health Connect from the Play Store, then grant AvoLens
+<summary>My steps and workouts are not showing</summary>
+<p><strong>Android:</strong> install Health Connect from the Play Store, then grant AvoLens
   read access to steps, exercise and active calories.
   <strong>iOS:</strong> check Settings → Privacy &amp; Security → Health → AvoLens. Then
   re-enable the connection in AvoLens under Settings.</p>
 </details>
-
 <details>
-  <summary>Does AvoLens write anything back to Health Connect or Apple Health?</summary>
-  <p>No. Access is read-only. AvoLens never writes to either.</p>
+<summary>Does AvoLens write anything back to Health Connect or Apple Health?</summary>
+<p>No. Access is read-only. AvoLens never writes to either.</p>
 </details>
-
 <details>
-  <summary>The widget is not updating</summary>
-  <p>Widgets refresh when the app updates your log. Open AvoLens once to push a fresh
+<summary>The widget is not updating</summary>
+<p>Widgets refresh when the app updates your log. Open AvoLens once to push a fresh
   snapshot. On Android, also check that battery optimisation is not restricting the app.</p>
 </details>
-
-<h2>Your data</h2>
-
+<h2 id="your-data">Your data</h2>
 <details>
-  <summary>How do I export my data?</summary>
-  <p><strong>Settings → Data &amp; privacy → Export CSV</strong> gives you your food log,
+<summary>How do I export my data?</summary>
+<p><strong>Settings → Data &amp; privacy → Export CSV</strong> gives you your food log,
   weights and measurements as a CSV file you can share or save anywhere.</p>
 </details>
-
 <details>
-  <summary>Do I need an account?</summary>
-  <p>No. AvoLens works fully offline without one. An account adds cloud sync across devices
+<summary>Do I need an account?</summary>
+<p>No. AvoLens works fully offline without one. An account adds cloud sync across devices
   and the AI Coach.</p>
 </details>
-
 <details>
-  <summary>How do I delete my account and data?</summary>
-  <p><strong>Settings → Data &amp; privacy → Delete account</strong>, or use the
+<summary>How do I delete my account and data?</summary>
+<p><strong>Settings → Data &amp; privacy → Delete account</strong>, or use the
   <a href="../delete-account/">web deletion request</a> if you no longer have the app. Full
   detail of what is erased is on that page.</p>
 </details>
-
 <details>
-  <summary>What happens to my meal photos?</summary>
-  <p>They are analysed and discarded — not stored on any server. Progress photos are
+<summary>What happens to my meal photos?</summary>
+<p>They are analysed and discarded — not stored on any server. Progress photos are
   different: those are saved to a private space only your account can read, and you can
   delete them individually. See the <a href="../privacy/">Privacy Policy</a>.</p>
 </details>
-
-<div class="callout">
-  <strong>AvoLens is not a medical service</strong>
+<div class="note">
+<strong>AvoLens is not a medical service</strong>
   We cannot answer medical questions, advise on medication or dosing, or comment on whether a
   target is right for you. Please speak to your doctor, pharmacist or a registered dietitian.
 </div>
+    <div class="doc-contact">
+      <h2>Questions?</h2>
+      <p>Email <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a> and include the app name, AvoLens.</p>
+    </div>
+  </article>
+</div>
 
 </main>
-
-<footer class="site-footer">
+<footer class="foot">
   <div class="wrap">
-    <nav>
-      <a href="../">Home</a>
-      <a href="../privacy/">Privacy Policy</a>
-      <a href="../terms/">Terms of Service</a>
-      <a href="../support/">Support</a>
-      <a href="../delete-account/">Delete my data</a>
-    </nav>
-    <p>© 2026 AvoLens.</p>
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>AvoLens</span></a>
+        <p>Snap it. AvoLens tracks it. An AI calorie counter and macro tracker for Android.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/delete-account/">Delete your data</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=app.avolens.mobile" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
   </div>
 </footer>
-
 </body>
 </html>

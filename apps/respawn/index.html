@@ -1,384 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Respawn Maps — Real-Time Mini-Map GPS Navigation &amp; HUD Driving</title>
-  <meta name="description" content="Turn your daily drive into an open-world navigation experience. Real-time mini-map GPS navigation, high-contrast vector HUD themes, spoken voice guidance, Android Auto, and zero ads." />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <meta property="og:title" content="Respawn Maps — Real-Time Mini-Map GPS Navigation" />
-  <meta property="og:description" content="Turn your drive into an open-world navigation experience with real-time mini-map GPS, custom vector HUD themes, and Android Auto dashboard support. 100% ad-free." />
-  <meta property="og:image" content="icon.png" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Respawn Maps — Real-Time Mini-Map GPS Navigation &amp; HUD Driving</title>
+<meta name="description" content="Turn your daily drive into an open-world navigation experience. Real-time mini-map GPS navigation, high-contrast vector HUD themes, spoken voice guidance, Android Auto, and zero ads.">
+<link rel="canonical" href="https://respawn.ashbuild.app/">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Respawn Maps">
+<meta property="og:title" content="Respawn Maps — Real-Time Mini-Map GPS Navigation &amp; HUD Driving">
+<meta property="og:description" content="Turn your daily drive into an open-world navigation experience. Real-time mini-map GPS navigation, high-contrast vector HUD themes, spoken voice guidance, Android Auto, and zero ads.">
+<meta property="og:url" content="https://respawn.ashbuild.app/">
+<meta property="og:image" content="https://respawn.ashbuild.app/feature-graphic.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#000000;--ink:#f5f5f7;--muted:#a1a1a6;--card:#101014;--card-2:#1b1b21;--line:rgba(255,255,255,.10);--hero:#0b131a;--hero-2:#0b131a;--hero-ink:#f5f5f7;--hero-muted:#b8babe;--accent:#29d8ff;--accent-ink:#001a22;--link:#29d8ff;--focus:#29d8ff }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Respawn Maps", "operatingSystem": "ANDROID", "applicationCategory": "TravelApplication", "url": "https://respawn.ashbuild.app/", "description": "Turn your daily drive into an open-world navigation experience. Real-time mini-map GPS navigation, high-contrast vector HUD themes, spoken voice guidance, Android Auto, and zero ads.", "publisher": {"@type": "Organization", "name": "Ash Build", "url": "https://ashbuild.app/"}, "downloadUrl": "https://play.google.com/store/apps/details?id=app.Respawn.mobile", "installUrl": "https://play.google.com/store/apps/details?id=app.Respawn.mobile"}</script>
 </head>
-<body>
-
-<!-- ── Navigation ────────────────────────────────────────── -->
-<nav>
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand">
-      <img src="icon.png" alt="Respawn Maps Logo" class="nav-logo-img" />
-      <span class="nav-title">Respawn Maps</span>
-    </a>
-    <div class="nav-links">
+<body class="app dark">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>Respawn Maps</span></a>
+    <nav class="nav-links collapse" aria-label="Respawn Maps">
       <a href="#features">Features</a>
-      <a href="#styles">Map Themes</a>
-      <a href="#incar">In-Car HUD</a>
+      <a href="#styles">Map themes</a>
       <a href="#pro">Pro</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" class="btn-nav" target="_blank" rel="noopener">Get on Play ↗</a>
-    </div>
+      <a href="/support/">Support</a>
+    </nav>
+    <a class="btn btn-sm nav-cta" href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" rel="noopener">Get the app</a>
   </div>
-</nav>
+</header>
+<main id="main">
 
-<!-- ── Hero ─────────────────────────────────────────────── -->
-<section class="hero">
-  <div class="hero-pill">
-    <span class="pulse-dot"></span>
-    Real-Time Mini-Map GPS Navigation
-  </div>
-
-  <div class="hero-logo-wrapper">
-    <div class="hero-logo-glow"></div>
-    <img src="icon.png" alt="Respawn Maps App Icon" class="hero-app-icon" />
-  </div>
-
-  <h1 class="gradient-text">
-    Turn your drive into an<br>
-    open-world experience.
-  </h1>
-
-  <p class="lead">
-    Stop staring at generic blue navigation lines. Respawn Maps delivers turn-by-turn GPS driving with custom vector HUD themes, real-time mini-map radar, spoken voice guidance, and car dashboard support. 100% ad-free.
-  </p>
-
-  <div class="hero-actions">
-    <a href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" class="btn-primary" target="_blank" rel="noopener">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M3.18 23.76c.36.21.78.24 1.14.09L17.1 12 4.32.15C3.96.01 3.54.04 3.18.26 2.49.7 2.49 1.84 2.49 2.2v19.6c0 .36 0 1.5.69 1.96z"/>
-        <path d="M20.82 10.38l-3.12-1.78L14.52 12l3.18 3.4 3.12-1.78c.9-.52.9-1.7 0-2.24z" opacity=".7"/>
-        <path d="M4.32 23.85 17.7 13.22 14.52 12 4.32 23.85z" opacity=".5"/>
-        <path d="M4.32.15 14.52 12 17.7 10.78 4.32.15z" opacity=".5"/>
-      </svg>
-      Download Free on Google Play
-    </a>
-    <a href="#features" class="btn-secondary">
-      Explore Features ↓
-    </a>
-  </div>
-</section>
-
-<!-- ── Features Bento Grid ──────────────────────────────── -->
-<section class="section" id="features">
-  <div class="section-tag">Capabilities</div>
-  <h2 class="section-title gradient-text">Engineered for the road.<br>Designed for the driver.</h2>
-  <p class="section-desc">
-    Every street is precise. Every maneuver is clear. Respawn Maps blends production-grade satellite navigation with an immersive heads-up display.
-  </p>
-
-  <div class="bento-grid">
-    <!-- Card 1: Turn by turn (Col 8) -->
-    <div class="bento-card col-8">
-      <div>
-        <div class="card-tag">Core GPS Engine</div>
-        <h3 class="card-title">Turn-by-turn spoken guidance.</h3>
-        <p class="card-desc">
-          High-accuracy routing powered by global vector maps with real-time audio voice prompts, smart maneuver banners, distance counters, and instant automatic recalculation whenever you take an alternate turn.
-        </p>
-      </div>
-      <div class="feature-pill-row">
-        <span class="feature-tag-pill">🎙️ Voice Speech Engine</span>
-        <span class="feature-tag-pill">⏱️ Accurate Live ETA</span>
-        <span class="feature-tag-pill">⚡ Auto Rerouting</span>
+<section class="panel hero" aria-labelledby="app-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <img class="hero-icon" src="/media/icon-256.webp" alt="" width="104" height="104">
+      <h1 id="app-title" class="display h1">Turn your drive into an open world.</h1>
+      <p class="lead">Turn-by-turn GPS driving with custom vector HUD themes, a real-time mini-map radar, spoken voice guidance and Android Auto support. No ads.</p>
+      <div class="hero-cta">
+        <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" rel="noopener">Get it on Google Play</a>
+        <a class="btn btn-ghost" href="#features">Explore features</a>
       </div>
     </div>
-
-    <!-- Card 2: Privacy (Col 4) -->
-    <div class="bento-card col-4">
-      <div>
-        <div class="card-tag">Privacy by Design</div>
-        <h3 class="card-title">Zero tracking.<br>Zero ads.</h3>
-        <p class="card-desc">
-          No sign-ups, no passwords, no trackers, and no ad interruptions. Your location data stays strictly on your device to guide your drive.
-        </p>
-      </div>
-      <div class="card-badge">100% On-Device GPS</div>
-    </div>
-
-    <!-- Card 3: In-Car (Col 4) -->
-    <div class="bento-card col-4" id="incar">
-      <div>
-        <div class="card-tag">Vehicle Dashboard</div>
-        <h3 class="card-title">Android Auto &amp;<br>CarPlay Ready.</h3>
-        <p class="card-desc">
-          Take your custom HUD navigation directly onto your car’s dashboard touchscreen for safe, distraction-free driving.
-        </p>
-      </div>
-      <div class="card-badge">In-Dash Ready</div>
-    </div>
-
-    <!-- Card 4: Vector Rendering (Col 4) -->
-    <div class="bento-card col-4">
-      <div>
-        <div class="card-tag">Smooth Performance</div>
-        <h3 class="card-title">Optimized vector maps.</h3>
-        <p class="card-desc">
-          High-performance vector tiles render cleanly at 60 FPS. Experience buttery smooth rotation, pitch control, and fast map caching.
-        </p>
-      </div>
-      <div class="card-badge">Fast Vector Cache</div>
-    </div>
-
-    <!-- Card 5: Weather HUD (Col 4) -->
-    <div class="bento-card col-4">
-      <div>
-        <div class="card-tag">Real-Time Telemetry</div>
-        <h3 class="card-title">Live destination weather.</h3>
-        <p class="card-desc">
-          A sleek telemetry badge displays live ambient weather conditions and temperatures at your destination directly on your route summary.
-        </p>
-      </div>
-      <div class="card-badge">Live Forecast</div>
-    </div>
-
-    <!-- Card 6: Custom POI Icons (Col 6) -->
-    <div class="bento-card col-6">
-      <div>
-        <div class="card-tag">Iconography</div>
-        <h3 class="card-title">High-contrast HUD navigation markers.</h3>
-        <p class="card-desc">
-          Every landmark is customized for clarity. Gas stations, charging spots, parking, diners, hospitals, and ATMs are rendered in high-contrast styles for instant visual recognition.
-        </p>
-      </div>
-      <div class="feature-pill-row">
-        <span class="feature-tag-pill">⛽ Fuel Stations</span>
-        <span class="feature-tag-pill">🏥 Hospitals</span>
-        <span class="feature-tag-pill">☕ Coffee &amp; Dining</span>
-        <span class="feature-tag-pill">🅿️ Parking &amp; ATM</span>
-      </div>
-    </div>
-
-    <!-- Card 7: Pucks & Compasses (Col 6) -->
-    <div class="bento-card col-6">
-      <div>
-        <div class="card-tag">HUD Elements</div>
-        <h3 class="card-title">Dynamic mini-map radar &amp; speedometer.</h3>
-        <p class="card-desc">
-          Drive with an auto-orienting radar compass, glowing directional vehicle puck, and live speedometer with dynamic zoom that adjusts smoothly with your vehicle speed.
-        </p>
-      </div>
-      <div class="feature-pill-row">
-        <span class="feature-tag-pill">🧭 Gyro Heading</span>
-        <span class="feature-tag-pill">🎯 Mini-Map Radar</span>
-        <span class="feature-tag-pill">⚡ Speed-Adaptive Zoom</span>
-      </div>
+    <div class="hero-media">
+      <div class="graphic"><img src="/media/feature-graphic-1024.webp" alt="Respawn Maps mini-map navigation HUD" width="1024" height="500"></div>
     </div>
   </div>
 </section>
 
-<!-- ── Map Styles Showcase ──────────────────────────────── -->
-<section class="section" id="styles">
-  <div class="section-tag">Vector Styles</div>
-  <h2 class="section-title gradient-text">Handcrafted vector map themes.</h2>
-  <p class="section-desc">
-    High-contrast color palettes, glare-free dark modes, and crisp day/night visibility engineered for safe, stylish driving.
-  </p>
-
-  <div class="skins-grid">
-    <!-- Skin 1 -->
-    <div class="skin-card">
-      <div class="skin-header">
-        <div class="skin-indicator" style="background:#f5c53f; color:#f5c53f"></div>
-        <span class="card-badge">Free Forever</span>
+<div class="wrap">
+  <section class="sec" id="features" aria-labelledby="h-1">
+    <div class="sec-head">
+      <h2 id="h-1" class="display h2">Made for the road, designed for the driver</h2><p>Precise streets, clear manoeuvres, and an immersive heads-up display.</p>
+    </div>
+    <div class="feats c4">
+      <div class="feat">
+        <h3>Turn-by-turn voice guidance</h3>
+        <p>Global vector maps with spoken prompts, manoeuvre banners, distance counters and automatic rerouting when you take another turn.</p>
       </div>
-      <h3 class="skin-name">Urban Night Radar</h3>
-      <p class="skin-flavor">
-        Dark-mode high-contrast navigation with amber arterial highways, midnight building blocks, and vibrant radar badges.
-      </p>
-      <div class="skin-chips">
-        <span class="skin-chip">Urban Night</span>
-        <span class="skin-chip">High Contrast</span>
-        <span class="skin-chip">Radar HUD</span>
+      <div class="feat">
+        <h3>Zero tracking, zero ads</h3>
+        <p>No sign-ups, no passwords, no trackers and no ads. Your location stays on your device to guide your drive.</p>
+      </div>
+      <div class="feat">
+        <h3>Android Auto</h3>
+        <p>Put your HUD navigation on your car&#39;s dashboard screen.</p>
+      </div>
+      <div class="feat">
+        <h3>Fast vector maps</h3>
+        <p>Vector tiles render smoothly at 60 fps, with rotation, pitch control and quick map caching.</p>
+      </div>
+      <div class="feat">
+        <h3>Destination weather</h3>
+        <p>A small badge shows live weather and temperature at your destination on the route summary.</p>
+      </div>
+      <div class="feat">
+        <h3>High-contrast markers</h3>
+        <p>Fuel, charging, parking, food, hospitals and ATMs drawn in high-contrast styles you can read at a glance.</p>
+      </div>
+      <div class="feat">
+        <h3>Mini-map radar and speedometer</h3>
+        <p>An auto-orienting radar compass, a glowing vehicle puck and a live speedometer, with zoom that adjusts to your speed.</p>
       </div>
     </div>
-
-    <!-- Skin 2 -->
-    <div class="skin-card">
-      <div class="skin-header">
-        <div class="skin-indicator" style="background:#5bb8f5; color:#5bb8f5"></div>
-        <span class="card-badge">Retro Arcade</span>
+  </section>
+  <section class="sec" id="styles" aria-labelledby="h-2">
+    <div class="sec-head">
+      <h2 id="h-2" class="display h2">Handcrafted map themes</h2><p>High-contrast palettes, glare-free dark modes, and crisp visibility day and night.</p>
+    </div>
+    <div class="show c4">
+      <div class="show-item"><div class="swatch" style="background:linear-gradient(135deg,#0d1117 0 55%,#ffb340 55% 62%,#1f2937 62%)" aria-hidden="true"></div>
+        <h3>Urban Night Radar</h3><p>Dark mode with amber highways, midnight blocks and bright radar badges.</p>
       </div>
-      <h3 class="skin-name">Golden Coast '95</h3>
-      <p class="skin-flavor">
-        Sun-drenched golden coastal freeways, nostalgic California coastline vibes, and warm retro arcade highway styling.
-      </p>
-      <div class="skin-chips">
-        <span class="skin-chip">West Coast</span>
-        <span class="skin-chip">Golden Highways</span>
-        <span class="skin-chip">Retro Drive</span>
+      <div class="show-item"><div class="swatch" style="background:linear-gradient(135deg,#f6c453 0 45%,#1fa4a8 45% 70%,#ef6f45 70%)" aria-hidden="true"></div>
+        <h3>Golden Coast &#39;95</h3><p>Sun-drenched golden freeways and warm retro highway styling.</p>
+      </div>
+      <div class="show-item"><div class="swatch" style="background:linear-gradient(135deg,#07070f 0 50%,#29d8ff 50% 60%,#ff3db2 60% 68%,#07070f 68%)" aria-hidden="true"></div>
+        <h3>Cyberneon Grid</h3><p>Electric cyan avenues and neon magenta interchanges for night drives.</p>
+      </div>
+      <div class="show-item"><div class="swatch" style="background:linear-gradient(135deg,#5cae3e 0 40%,#7a5230 40% 60%,#9fd86b 60%)" aria-hidden="true"></div>
+        <h3>Blockworld Voxel</h3><p>Pixel-crafted terrain, green block pathways and isometric geometry.</p>
+      </div>
+      <div class="show-item"><div class="swatch" style="background:linear-gradient(135deg,#e9d8b4 0 55%,#8b5e34 55% 62%,#d4bf93 62%)" aria-hidden="true"></div>
+        <h3>Frontier Parchment</h3><p>Aged 1899 parchment, sepia ridges and frontier trail contours.</p>
+      </div>
+      <div class="show-item"><div class="swatch" style="background:linear-gradient(135deg,#3a3d2c 0 50%,#c8b273 50% 60%,#8dc63f 60% 65%,#3a3d2c 65%)" aria-hidden="true"></div>
+        <h3>Wasteland Radar</h3><p>Tactical khaki plains, hazard contours and terminal-style text.</p>
+      </div>
+      <div class="show-item"><div class="swatch" style="background:linear-gradient(135deg,#ff9ec4 0 40%,#ffd38a 40% 60%,#3fd0d4 60%)" aria-hidden="true"></div>
+        <h3>Sunset Pastel Coast</h3><p>Turquoise currents, pastel boulevards and a sunset glow.</p>
       </div>
     </div>
-
-    <!-- Skin 3 -->
-    <div class="skin-card">
-      <div class="skin-header">
-        <div class="skin-indicator" style="background:#00f0ff; color:#00f0ff"></div>
-        <span class="card-badge">Futuristic HUD</span>
+  </section>
+  <section class="sec" id="pro" aria-labelledby="h-3">
+    <div class="box box-grid">
+      <div>
+        <h2 id="h-3" class="display h3">The full drive, unlocked</h2><p class="muted">The complete Respawn Maps collection adds every map theme, in-car dashboard sync and unlimited saved destinations.</p>
       </div>
-      <h3 class="skin-name">Cyberneon Grid</h3>
-      <p class="skin-flavor">
-        Electric cyan avenues, luminous neon magenta interchanges, and ultra-sharp angular typography designed for night cruising.
-      </p>
-      <div class="skin-chips">
-        <span class="skin-chip">Neon Grid</span>
-        <span class="skin-chip">Futuristic HUD</span>
-        <span class="skin-chip">Dark Obsidian</span>
-      </div>
+      <ul class="ticks dark-tick" style="grid-template-columns:1fr"><li><strong>Navigation.</strong> Precise routing, spoken prompts and a live ETA.</li><li><strong>Search.</strong> Find any street address, landmark, restaurant or business.</li><li><strong>Android Auto.</strong> Full-screen navigation on your car's dashboard.</li><li><strong>Favourites.</strong> Save the places you go and unlock every map style.</li>
+      </ul>
     </div>
-
-    <!-- Skin 4 -->
-    <div class="skin-card">
-      <div class="skin-header">
-        <div class="skin-indicator" style="background:#70b840; color:#70b840"></div>
-        <span class="card-badge">8-Bit Voxel</span>
-      </div>
-      <h3 class="skin-name">Blockworld Voxel</h3>
-      <p class="skin-flavor">
-        Pixel-crafted overland terrain, vibrant green block pathways, isometric geometry, and retro arcade typography.
-      </p>
-      <div class="skin-chips">
-        <span class="skin-chip">Voxel Terrain</span>
-        <span class="skin-chip">Pixel Pathways</span>
-        <span class="skin-chip">Isometric Grid</span>
-      </div>
-    </div>
-
-    <!-- Skin 5 -->
-    <div class="skin-card">
-      <div class="skin-header">
-        <div class="skin-indicator" style="background:#d4a373; color:#d4a373"></div>
-        <span class="card-badge">Vintage Topographic</span>
-      </div>
-      <h3 class="skin-name">Frontier Parchment</h3>
-      <p class="skin-flavor">
-        Aged 1899 topographical parchment, sepia mountain ridges, frontier trail contours, and vintage wood-type lettering.
-      </p>
-      <div class="skin-chips">
-        <span class="skin-chip">Parchment Map</span>
-        <span class="skin-chip">Frontier Trails</span>
-        <span class="skin-chip">Topographic</span>
-      </div>
-    </div>
-
-    <!-- Skin 6 -->
-    <div class="skin-card">
-      <div class="skin-header">
-        <div class="skin-indicator" style="background:#90be6d; color:#90be6d"></div>
-        <span class="card-badge">Tactical Radar</span>
-      </div>
-      <h3 class="skin-name">Wasteland Radar</h3>
-      <p class="skin-flavor">
-        High-alert tactical aesthetic with radioactive hazard contours, dusty khaki plains, and terminal monospace text.
-      </p>
-      <div class="skin-chips">
-        <span class="skin-chip">Wasteland Radar</span>
-        <span class="skin-chip">Tactical HUD</span>
-        <span class="skin-chip">High-Visibility</span>
-      </div>
-    </div>
-
-    <!-- Skin 7 -->
-    <div class="skin-card">
-      <div class="skin-header">
-        <div class="skin-indicator" style="background:#ff70a6; color:#ff70a6"></div>
-        <span class="card-badge">Pastel Sunset</span>
-      </div>
-      <h3 class="skin-name">Sunset Pastel Coast</h3>
-      <p class="skin-flavor">
-        Tropical neon coastline with turquoise ocean currents, pastel boulevard markings, and vibrant sunset drive atmosphere.
-      </p>
-      <div class="skin-chips">
-        <span class="skin-chip">Ocean Currents</span>
-        <span class="skin-chip">Pastel Neon</span>
-        <span class="skin-chip">Sunset Boulevard</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Pro Experience Section ───────────────────────────── -->
-<section class="section" id="pro">
-  <div class="pro-banner">
-    <div class="card-tag">Pro Experience</div>
-    <h2 class="gradient-text">The Ultimate Drive. Unlocked.</h2>
-    <p>
-      Elevate every journey with the complete Respawn Maps collection — all custom vector themes, in-car dashboard sync, and unlimited saved destinations.
-    </p>
-
-    <div class="pro-features-list">
-      <div class="pro-feature-item">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="20 6 9 17 4 12"></polyline>
-        </svg>
-        <div>
-          <strong>Turn-by-Turn GPS Navigation &amp; Voice Guidance</strong>
-          <span>High-precision routing, spoken voice prompts, and real-time live ETA.</span>
-        </div>
-      </div>
-
-      <div class="pro-feature-item">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="20 6 9 17 4 12"></polyline>
-        </svg>
-        <div>
-          <strong>Worldwide Address &amp; Place Search</strong>
-          <span>Instant lookup for any street address, landmark, restaurant, or business.</span>
-        </div>
-      </div>
-
-      <div class="pro-feature-item">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="20 6 9 17 4 12"></polyline>
-        </svg>
-        <div>
-          <strong>In-Car Dashboard Sync (Android Auto)</strong>
-          <span>Full-screen navigation mirrored directly on your vehicle dashboard.</span>
-        </div>
-      </div>
-
-      <div class="pro-feature-item">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="20 6 9 17 4 12"></polyline>
-        </svg>
-        <div>
-          <strong>Unlimited Saved Places &amp; All HUD Themes</strong>
-          <span>Bookmark your frequent destinations and unlock all vector styles.</span>
-        </div>
-      </div>
-    </div>
-
-    <a href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" class="btn-primary" target="_blank" rel="noopener">
-      Get Respawn on Google Play
-    </a>
-  </div>
-</section>
-
-<!-- ── Footer ────────────────────────────────────────────── -->
-<footer>
-  <div class="footer-inner">
+  </section>
+</div>
+<section class="panel cta" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
     <div>
-      © 2026 Respawn Maps. Published by <strong>VOLTGENIX LLC</strong> (operating as <strong>Ash Build</strong>).
-      <br>
-      <span style="color:var(--text-tertiary)">Map engine &amp; routing data © Mapbox, OpenStreetMap contributors. Weather data powered by Open-Meteo.</span>
+      <h2 id="cta-title" class="display h2">Respawn your daily drive.</h2><p>Download Respawn Maps free on Google Play.</p>
     </div>
-    <div class="footer-links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-      <a href="mailto:Contact@ashbuild.app">Support &amp; Contact</a>
+    <div class="hero-cta">
+      <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" rel="noopener">Get it on Google Play</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>Respawn Maps</span></a>
+        <p>Turn-by-turn GPS navigation with game-style mini-map HUD themes.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
     </div>
   </div>
 </footer>
-
 </body>
 </html>

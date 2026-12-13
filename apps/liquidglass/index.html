@@ -1,122 +1,208 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Liquid Glass Widgets: OS 26 for Android</title>
 <meta name="description" content="350+ frosted Liquid Glass widgets for your Android home screen: clocks, weather, battery, notes, quotes, steps, crypto, games, prayer times and more. Pin in one tap, no extra setup apps.">
 <link rel="canonical" href="https://liquidglass.ashbuild.app/">
-<link rel="icon" type="image/png" href="assets/liquidglass-icon-96.png">
-<link rel="apple-touch-icon" href="assets/liquidglass-icon-192.png">
-<link rel="stylesheet" href="assets/liquidglass.css?v=2">
 <meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Liquid Glass Widgets: OS 26">
+<meta property="og:site_name" content="Liquid Glass Widgets">
 <meta property="og:title" content="Liquid Glass Widgets: OS 26 for Android">
-<meta property="og:description" content="350+ frosted Liquid Glass widgets for your Android home screen. Pin in one tap, no extra setup apps.">
-<meta property="og:image" content="https://liquidglass.ashbuild.app/assets/liquidglass-feature.jpg">
+<meta property="og:description" content="350+ frosted Liquid Glass widgets for your Android home screen: clocks, weather, battery, notes, quotes, steps, crypto, games, prayer times and more. Pin in one tap, no extra setup apps.">
 <meta property="og:url" content="https://liquidglass.ashbuild.app/">
+<meta property="og:image" content="https://liquidglass.ashbuild.app/assets/liquidglass-feature.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#000000;--ink:#ffffff;--muted:#a1a1a8;--card:#0e0e10;--card-2:#1a1a1d;--line:rgba(255,255,255,.12);--hero:#0e0e10;--hero-2:#0e0e10;--hero-ink:#ffffff;--hero-muted:#c0c0c1;--accent:#0a84ff;--accent-ink:#000000;--link:#4da3ff;--focus:#4da3ff }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Liquid Glass Widgets", "operatingSystem": "ANDROID", "applicationCategory": "PersonalizationApplication", "url": "https://liquidglass.ashbuild.app/", "description": "350+ frosted Liquid Glass widgets for your Android home screen: clocks, weather, battery, notes, quotes, steps, crypto, games, prayer times and more. Pin in one tap, no extra setup apps.", "publisher": {"@type": "Organization", "name": "Ash Build", "url": "https://ashbuild.app/"}, "downloadUrl": "https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets", "installUrl": "https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets"}</script>
 </head>
-<body>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="./"><img src="assets/liquidglass-icon-96.png" alt="" width="32" height="32">Liquid Glass <span>Widgets</span></a>
-<nav class="site-nav" aria-label="Main"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav>
-</div></header>
+<body class="app dark">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>Liquid Glass Widgets</span></a>
+    <nav class="nav-links collapse" aria-label="Liquid Glass Widgets">
+      <a href="#screens">Screens</a>
+      <a href="#widgets">Widgets</a>
+      <a href="#pricing">Pricing</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <a class="btn btn-sm nav-cta" href="https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
 
-<main class="wrap">
-<div class="hero">
-  <div>
-    <span class="eyebrow"><i></i>OS 26 style · Android</span>
-    <h1>Liquid Glass for your <em>home screen.</em></h1>
-    <p class="lede">350+ frosted glass widgets with crisp, bright edges: clocks, weather, battery, notes, steps, crypto, games, prayer times and more. Pick one, make it yours, pin it in one tap.</p>
-    <div class="cta">
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l9.3-9.7-9.3-9.7Zm10.4 10.8 2.9 3-11 6.2c-.4.2-.8.3-1.1.2l9.2-9.4Zm0-2.2L5.8 1.5c.3-.1.7 0 1.1.2l11 6.2-2.9 3Zm4.1-2.1 3.3 1.9c1 .6 1 1.9 0 2.5L19.1 16l-3.1-3.2 3.1-3.3Z"/></svg>Get it on Google Play</a>
-      <a class="textlink" href="support/">Help &amp; FAQ →</a>
+<section class="panel hero" aria-labelledby="app-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <img class="hero-icon" src="/media/icon-256.webp" alt="" width="104" height="104">
+      <h1 id="app-title" class="display h1">Liquid Glass for your home screen.</h1>
+      <p class="lead">352 frosted glass widgets with crisp, bright edges: clocks, weather, battery, notes, steps, crypto, games, prayer times and more. Pick one, make it yours, pin it in one tap.</p>
+      <div class="hero-cta">
+        <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets" rel="noopener">Get it on Google Play</a>
+      </div>
+      <p class="hero-small">Free download. 123 widgets free forever. Contains ads and in-app purchases.</p>
     </div>
-    <p class="fineprint">Free download · 123 widgets free forever · Contains ads · In-app purchases</p>
+    <div class="hero-media">
+      <div class="graphic"><img src="/media/liquidglass-feature-1024.webp" alt="Liquid Glass Widgets on a phone home screen" width="1024" height="500"></div>
+    </div>
   </div>
-  <div class="stack" aria-hidden="true">
-    <div class="w w-clock glass"><div class="t">10:08</div><div class="d"><b>Monday</b><span>Dec 7</span></div></div>
-    <div class="w w-temp glass"><span class="label">Lisbon</span><div class="big">21°</div><div class="cond">Sunny · H 23° L 14°</div></div>
-    <div class="w w-batt glass"><span class="label">Battery</span><div class="big">78%</div><div class="cap" style="--p:78%"><i></i></div></div>
-    <div class="w w-year glass"><div><span class="label">Year</span><div class="big">94%</div></div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="now"></i><i></i><i></i><i></i></div></div>
-  </div>
+</section>
+
+<div class="wrap">
+  <section class="sec" id="numbers" aria-labelledby="h-1">
+    <div class="sec-head">
+      <h2 id="h-1" class="display h2">Made to be yours</h2>
+    </div>
+    <ul class="list">
+      <li><b>Liquid Glass widgets</b><em>352</em></li>
+      <li><b>Free forever</b><em>123</em></li>
+      <li><b>Glass styles</b><em>36</em></li>
+      <li><b>Extra battery used by clocks</b><em>0%</em><span>Clocks use Android&#39;s own clock text, which updates each minute with no app running in the background.</span></li>
+    </ul>
+  </section>
+  <section class="sec" id="screens" aria-labelledby="h-2">
+    <div class="sec-head">
+      <h2 id="h-2" class="display h2">See it on a real home screen</h2><p>Every widget is drawn on your phone, so it stays sharp at any size and in any colour.</p>
+    </div>
+    <div class="shots" tabindex="0" role="region" aria-label="Screenshots">
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-1.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-2.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-3.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-4.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-5.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-6.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-7.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/liquidglass-shot-8.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+    </div>
+  </section>
+  <section class="sec" id="features" aria-labelledby="h-3">
+    <div class="sec-head">
+      <h2 id="h-3" class="display h2">What makes it different</h2>
+    </div>
+    <div class="feats c3">
+      <div class="feat">
+        <h3>Pin straight from the app</h3>
+        <p>No extra launcher or widget-maker app. Pick a widget and Android asks where to put it.</p>
+      </div>
+      <div class="feat">
+        <h3>Make the glass yours</h3>
+        <p>Smoked, clear, frost, tinted or neon edge. Change opacity, edge shine, corners, colours and 20+ fonts with a live preview.</p>
+      </div>
+      <div class="feat">
+        <h3>Real frosted blur</h3>
+        <p>Set a wallpaper from the app and every widget frosts exactly what is behind it.</p>
+      </div>
+      <div class="feat">
+        <h3>Clocks that sip power</h3>
+        <p>Clocks use Android&#39;s own clock text, which updates each minute with no app running in the background.</p>
+      </div>
+      <div class="feat">
+        <h3>Tap to do things</h3>
+        <p>Toggles, sliders, music controls, calculator keys, checklists, games, and Call or Message on contact widgets.</p>
+      </div>
+      <div class="feat">
+        <h3>No account, no snooping</h3>
+        <p>No accessibility service and no access to all your files. Your photos and settings stay on your phone.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="widgets" aria-labelledby="h-4">
+    <div class="sec-head">
+      <h2 id="h-4" class="display h2">17 kinds of widget</h2><p>Square, wide and tall sizes. Most can be resized after you place them.</p>
+    </div>
+    <ul class="list">
+      <li><b>Notes and quotes</b><em>35</em><span>Sticky notes, reminders, big text, QR codes, daily quotes and verses</span></li>
+      <li><b>Clocks</b><em>34</em><span>Digital, analog, flip, dot-matrix, world clocks, huge bold numerals</span></li>
+      <li><b>Quick toggles</b><em>34</em><span>Wi-Fi, Bluetooth, flashlight, volume and brightness sliders</span></li>
+      <li><b>Photo frames</b><em>23</em><span>Your photos in squircle, flower, star and other shapes</span></li>
+      <li><b>Battery and device</b><em>23</em><span>Charge rings, solid capsules, storage and memory dots</span></li>
+      <li><b>Weather and air quality</b><em>21</em><span>Big temperature, hourly bars, sunset arc, UV and AQI</span></li>
+      <li><b>Productivity</b><em>18</em><span>Countdowns, Pomodoro, checklists, year in dots</span></li>
+      <li><b>Health</b><em>18</em><span>Steps and water with tap-to-add cups</span></li>
+      <li><b>Folders and contacts</b><em>17</em><span>App folders, a floating dock, one-tap Call and Message</span></li>
+      <li><b>Calendar</b><em>16</em><span>Month grid, giant date, week capsules, month progress</span></li>
+      <li><b>Finance</b><em>15</em><span>Crypto, gold and silver, exchange rates and travel money</span></li>
+      <li><b>Search and AI</b><em>10</em><span>Search bars and one-tap docks for your AI chat apps</span></li>
+      <li><b>Games</b><em>10</em><span>Tic-tac-toe, 2048, snake, slide puzzle, dice and coin flip</span></li>
+      <li><b>Music</b><em>9</em><span>Now playing with play, pause and skip</span></li>
+      <li><b>Prayer times</b><em>8</em><span>Offline times with 10 calculation methods</span></li>
+      <li><b>Calculator</b><em>5</em><span>A working keypad right on your home screen</span></li>
+      <li><b>Compass</b><em>5</em><span>Glass dial, big heading and heading capsule</span></li>
+    </ul>
+  </section>
+  <section class="sec" id="pricing" aria-labelledby="h-5">
+    <div class="sec-head">
+      <h2 id="h-5" class="display h2">Free, or Pro</h2>
+    </div>
+    <div class="feats c2">
+      <div class="feat">
+        <h3>Free: 123 widgets, forever</h3>
+        <p>Customise and pin them with no time limit. Want a Pro widget? Watch one short video to unlock it for 7 days.</p>
+      </div>
+      <div class="feat">
+        <h3>Liquid Glass Pro: every widget, no ads</h3>
+        <p>Every widget and every glass style, with no ads. Weekly, yearly with a 3-day free trial, or a one-time lifetime purchase. Cancel a subscription any time in Google Play.</p>
+      </div>
+    </div>
+  </section>
 </div>
-
-<ul class="stats" aria-label="At a glance">
-  <li class="glass"><b>352</b><span>Liquid Glass widgets</span></li>
-  <li class="glass"><b>123</b><span>Free forever</span></li>
-  <li class="glass"><b>36</b><span>Glass styles</span></li>
-  <li class="glass"><b>0%</b><span>Clock battery drain</span></li>
-</ul>
-
-<section>
-  <div class="section-head"><h2>See it on a real home screen.</h2><p>Every widget is drawn on your phone, so it stays sharp at any size and in any color.</p></div>
-  <div class="shots" role="list" aria-label="App screenshots">
-    <img role="listitem" src="assets/liquidglass-shot-1.webp" width="540" height="960" alt="Liquid Glass clock, weather and battery widgets on an Android phone">
-    <img role="listitem" src="assets/liquidglass-shot-2.webp" width="540" height="960" alt="Gallery of 350+ Liquid Glass widgets across 17 categories" loading="lazy">
-    <img role="listitem" src="assets/liquidglass-shot-3.webp" width="540" height="960" alt="Liquid Glass clock widgets: hybrid watch face, bold digits and world clock" loading="lazy">
-    <img role="listitem" src="assets/liquidglass-shot-4.webp" width="540" height="960" alt="Liquid Glass weather widgets with forecast, feels-like and daylight" loading="lazy">
-    <img role="listitem" src="assets/liquidglass-shot-5.webp" width="540" height="960" alt="Crystal, smoked and neon Liquid Glass styles side by side" loading="lazy">
-    <img role="listitem" src="assets/liquidglass-shot-6.webp" width="540" height="960" alt="Live Glass Studio editor: glass material, accent colors and text colors" loading="lazy">
-    <img role="listitem" src="assets/liquidglass-shot-7.webp" width="540" height="960" alt="Liquid Glass sound mode, music player and calendar widgets" loading="lazy">
-    <img role="listitem" src="assets/liquidglass-shot-8.webp" width="540" height="960" alt="Liquid Glass steps, crypto, games and prayer time widgets" loading="lazy">
+<section class="panel cta" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
+    <div>
+      <h2 id="cta-title" class="display h2">Make your home screen glass.</h2><p>Free on Google Play for Android 8 and up.</p>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets" rel="noopener">Get it on Google Play</a>
+    </div>
   </div>
 </section>
 
-<section>
-  <div class="section-head"><h2>Why people like it.</h2></div>
-  <div class="grid">
-    <div class="card glass"><span class="k">One tap</span><h3>Pin straight from the app</h3><p>No extra launcher or widget-maker app. Pick a widget and Android asks where to put it.</p></div>
-    <div class="card glass"><span class="k">36 styles</span><h3>Make the glass yours</h3><p>Smoked, clear, frost, tinted or neon edge. Change opacity, edge shine, corners, colors and 20+ fonts with a live preview.</p></div>
-    <div class="card glass"><span class="k">Glass wallpaper</span><h3>Real frosted blur</h3><p>Set a wallpaper from the app and every widget frosts exactly what is behind it.</p></div>
-    <div class="card glass"><span class="k">Battery friendly</span><h3>Clocks that sip power</h3><p>Clocks use Android’s own clock text, which updates each minute with no app running in the background.</p></div>
-    <div class="card glass"><span class="k">Interactive</span><h3>Tap to do things</h3><p>Toggles, sliders, music controls, calculator keys, checklists, games, and Call or Message on contact widgets.</p></div>
-    <div class="card glass"><span class="k">Private</span><h3>No account, no snooping</h3><p>No accessibility service and no access to all your files. Your photos and settings stay on your phone.</p></div>
-  </div>
-</section>
-
-<section>
-  <div class="section-head"><h2>17 kinds of widget.</h2><p>Square, wide and tall sizes. Most can be resized after you place them.</p></div>
-  <ul class="cats">
-    <li class="glass"><div><b>Notes &amp; quotes</b><br><span>Sticky notes, reminders, big text, QR codes, daily quotes and verses</span></div><em>35</em></li>
-    <li class="glass"><div><b>Clocks</b><br><span>Digital, analog, flip, dot-matrix, world clocks, huge bold numerals</span></div><em>34</em></li>
-    <li class="glass"><div><b>Quick toggles</b><br><span>Wi-Fi, Bluetooth, flashlight, volume and brightness sliders</span></div><em>34</em></li>
-    <li class="glass"><div><b>Photo frames</b><br><span>Your photos in squircle, flower, star and other shapes</span></div><em>23</em></li>
-    <li class="glass"><div><b>Battery &amp; device</b><br><span>Charge rings, solid capsules, storage and memory dots</span></div><em>23</em></li>
-    <li class="glass"><div><b>Weather &amp; air quality</b><br><span>Big temperature, hourly bars, sunset arc, UV and AQI</span></div><em>21</em></li>
-    <li class="glass"><div><b>Productivity</b><br><span>Countdowns, Pomodoro, checklists, year in dots</span></div><em>18</em></li>
-    <li class="glass"><div><b>Health</b><br><span>Steps and water with tap-to-add cups</span></div><em>18</em></li>
-    <li class="glass"><div><b>Folders &amp; contacts</b><br><span>App folders, a floating dock, one-tap Call &amp; Message</span></div><em>17</em></li>
-    <li class="glass"><div><b>Calendar</b><br><span>Month grid, giant date, week capsules, month progress</span></div><em>16</em></li>
-    <li class="glass"><div><b>Finance</b><br><span>Crypto, gold and silver, exchange rates and travel money</span></div><em>15</em></li>
-    <li class="glass"><div><b>Search &amp; AI</b><br><span>Search bars and one-tap docks for your AI chat apps</span></div><em>10</em></li>
-    <li class="glass"><div><b>Games</b><br><span>Tic-tac-toe, 2048, snake, slide puzzle, dice and coin flip</span></div><em>10</em></li>
-    <li class="glass"><div><b>Music</b><br><span>Now playing with play, pause and skip</span></div><em>9</em></li>
-    <li class="glass"><div><b>Prayer times</b><br><span>Offline times with 10 calculation methods</span></div><em>8</em></li>
-    <li class="glass"><div><b>Calculator</b><br><span>A working keypad right on your home screen</span></div><em>5</em></li>
-    <li class="glass"><div><b>Compass</b><br><span>Glass dial, big heading and heading capsule</span></div><em>5</em></li>
-  </ul>
-</section>
-
-<section>
-  <div class="split">
-    <div class="card glass"><span class="label">Free</span><div class="price">123 <small>widgets, forever</small></div><p>Customize and pin them with no time limit. Want a Pro widget? Watch one short video to unlock it for 7 days.</p></div>
-    <div class="card glass pro"><span class="label">Liquid Glass Pro</span><div class="price">352 <small>widgets, no ads</small></div><p>Every widget and every glass style, with no ads. Weekly, yearly with a 3-day free trial, or a one-time lifetime purchase. Cancel a subscription anytime in Google Play.</p></div>
-  </div>
-</section>
-
-<section class="closing">
-  <h2>Make your home screen glass.</h2>
-  <p class="lede">Free on Google Play for Android 8 and up.</p>
-  <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l9.3-9.7-9.3-9.7Zm10.4 10.8 2.9 3-11 6.2c-.4.2-.8.3-1.1.2l9.2-9.4Zm0-2.2L5.8 1.5c.3-.1.7 0 1.1.2l11 6.2-2.9 3Zm4.1-2.1 3.3 1.9c1 .6 1 1.9 0 2.5L19.1 16l-3.1-3.2 3.1-3.3Z"/></svg>Get it on Google Play</a></div>
-</section>
 </main>
-
-<footer class="site-footer"><div class="wrap">
-<nav aria-label="Footer"><a href="./">Home</a><a href="privacy/">Privacy Policy</a><a href="terms/">Terms of Use</a><a href="support/">Support</a></nav>
-<p>© 2026 Ash Build · <a href="https://ashbuild.app/">ashbuild.app</a> · <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></p>
-</div></footer>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>Liquid Glass Widgets</span></a>
+        <p>Frosted Liquid Glass widgets for your Android home screen.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

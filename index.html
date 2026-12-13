@@ -1,768 +1,338 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ash Build — Independent Mobile Studio</title>
-  <meta name="description" content="Independent studio creating focused, privacy-first mobile applications for Android.">
-  <link rel="icon" type="image/png" href="/assets/avolens.png">
-
-  <!-- Apple-inspired Typography: Inter & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    /* ── Apple Design System Tokens ────────────────────────────── */
-    :root {
-      --bg: #fbfbfd;
-      --surface: #ffffff;
-      --surface-subtle: #f5f5f7;
-      --border: rgba(0, 0, 0, 0.08);
-      --border-strong: rgba(0, 0, 0, 0.14);
-      --text: #1d1d1f;
-      --text-secondary: #6e6e73;
-      --text-tertiary: #86868b;
-      --apple-blue: #0071e3;
-      --apple-blue-hover: #0077ed;
-      --apple-blue-subtle: rgba(0, 113, 227, 0.08);
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 24px;
-      --radius-full: 9999px;
-      --shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
-      --shadow-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.1), 0 4px 12px -2px rgba(0, 0, 0, 0.04);
-      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
-      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      scroll-behavior: smooth;
-      background-color: var(--bg);
-    }
-
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: var(--font-body);
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* ── Apple-style Frosted Navbar ───────────────────────────── */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(251, 251, 253, 0.82);
-      backdrop-filter: saturate(180%) blur(20px);
-      -webkit-backdrop-filter: saturate(180%) blur(20px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .navbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 52px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      text-decoration: none;
-      color: var(--text);
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-icon {
-      width: 20px;
-      height: 20px;
-      border-radius: 6px;
-      background: var(--text);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      font-weight: 800;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    nav a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    nav a:hover {
-      color: var(--text);
-    }
-
-    .btn-contact-pill {
-      background: var(--text);
-      color: #ffffff;
-      padding: 6px 14px;
-      border-radius: var(--radius-full);
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-
-    .btn-contact-pill:hover {
-      background: #333336;
-      transform: scale(1.02);
-    }
-
-    /* ── Hero Section ─────────────────────────────────────────── */
-    .hero {
-      padding: 80px 0 60px;
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto;
-    }
-
-    .eyebrow {
-      font-family: var(--font-display);
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--apple-blue);
-      margin-bottom: 12px;
-    }
-
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2.5rem, 5.5vw, 4rem);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1.08;
-      color: var(--text);
-      margin-bottom: 16px;
-    }
-
-    .hero p {
-      font-size: clamp(1.1rem, 2vw, 1.28rem);
-      color: var(--text-secondary);
-      line-height: 1.5;
-      font-weight: 400;
-    }
-
-    /* ── Section Title ────────────────────────────────────────── */
-    .section-head {
-      margin-bottom: 28px;
-    }
-
-    .section-head h2 {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      font-weight: 700;
-      letter-spacing: -0.025em;
-      color: var(--text);
-    }
-
-    .section-head p {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      margin-top: 4px;
-    }
-
-    /* ── Apple-style Cards Grid ───────────────────────────────── */
-    .apps-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
-      margin-bottom: 72px;
-    }
-
-    .app-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow-card);
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .app-card:hover {
-      border-color: var(--border-strong);
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-hover);
-    }
-
-    .app-card-featured {
-      grid-column: span 2;
-    }
-
-    /* Card Banner Frame */
-    .card-media {
-      width: 100%;
-      height: 220px;
-      overflow: hidden;
-      position: relative;
-      background: var(--surface-subtle);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .app-card-featured .card-media {
-      height: 280px;
-    }
-
-    .card-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      transition: transform 0.4s ease;
-    }
-
-    .app-card:hover .card-media img {
-      transform: scale(1.025);
-    }
-
-    /* Card Content */
-    .card-content {
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      justify-content: space-between;
-    }
-
-    .card-header {
-      display: flex;
-      gap: 16px;
-      align-items: flex-start;
-      margin-bottom: 14px;
-    }
-
-    .app-squircle-icon {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      object-fit: cover;
-      flex-shrink: 0;
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
-    }
-
-    .app-info h3 {
-      font-family: var(--font-display);
-      font-size: 1.3rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
-
-    .app-pill {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--apple-blue);
-      background: var(--apple-blue-subtle);
-      padding: 2px 10px;
-      border-radius: var(--radius-full);
-    }
-
-    .card-body p {
-      color: var(--text-secondary);
-      font-size: 0.95rem;
-      line-height: 1.55;
-      margin-bottom: 16px;
-    }
-
-    .pkg-label {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.76rem;
-      color: var(--text-tertiary);
-      margin-bottom: 22px;
-    }
-
-    /* Card Footer & Actions */
-    .card-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      flex-wrap: wrap;
-    }
-
-    .btn-apple {
-      background: var(--apple-blue);
-      color: #ffffff;
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 8px 18px;
-      border-radius: var(--radius-full);
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease;
-    }
-
-    .btn-apple:hover {
-      background: var(--apple-blue-hover);
-      transform: translateY(-1px);
-    }
-
-    .legal-links {
-      display: flex;
-      gap: 14px;
-    }
-
-    .legal-links a {
-      color: var(--apple-blue);
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 500;
-      transition: opacity 0.15s ease;
-    }
-
-    .legal-links a:hover {
-      text-decoration: underline;
-      opacity: 0.85;
-    }
-
-    /* ── Apple-style Support Banner ───────────────────────────── */
-    .support-box {
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 48px 32px;
-      text-align: center;
-      margin-bottom: 80px;
-    }
-
-    .support-box h2 {
-      font-family: var(--font-display);
-      font-size: 1.8rem;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      color: var(--text);
-      margin-bottom: 10px;
-    }
-
-    .support-box p {
-      color: var(--text-secondary);
-      font-size: 1.05rem;
-      max-width: 520px;
-      margin: 0 auto 28px;
-      line-height: 1.5;
-    }
-
-    .mail-link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 12px 28px;
-      border-radius: var(--radius-full);
-      font-size: 1rem;
-      font-weight: 600;
-      font-family: var(--font-display);
-      text-decoration: none;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-      transition: all 0.2s ease;
-    }
-
-    .mail-link-btn:hover {
-      background: var(--text);
-      color: #ffffff;
-      border-color: var(--text);
-      transform: translateY(-1px);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
-    }
-
-    /* ── Apple-style Minimalist Footer ────────────────────────── */
-    footer {
-      background: var(--surface-subtle);
-      border-top: 1px solid var(--border);
-      padding: 32px 0 40px;
-      color: var(--text-tertiary);
-      font-size: 0.82rem;
-      margin-top: auto;
-    }
-
-    .footer-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .footer-content a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .footer-content a:hover {
-      color: var(--text);
-      text-decoration: underline;
-    }
-
-    @media (max-width: 768px) {
-      .apps-grid { grid-template-columns: 1fr; }
-      .app-card-featured { grid-column: span 1; }
-      .card-media, .app-card-featured .card-media { height: 190px; }
-      .hero { padding: 56px 0 40px; }
-      .navbar { height: auto; padding: 14px 0; flex-direction: column; gap: 12px; }
-      .card-footer { flex-direction: column; align-items: flex-start; gap: 14px; }
-      .footer-content { flex-direction: column; text-align: center; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ash Build — Android apps and games</title>
+<meta name="description" content="Ash Build is an independent studio making Android apps and games. Find each app&#39;s website, Google Play page, privacy policy, terms and support here.">
+<link rel="canonical" href="https://ashbuild.app/">
+<meta name="theme-color" content="#e8ece9">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ash Build">
+<meta property="og:title" content="Ash Build — Android apps and games">
+<meta property="og:description" content="Ash Build is an independent studio making Android apps and games. Find each app&#39;s website, Google Play page, privacy policy, terms and support here.">
+<meta property="og:url" content="https://ashbuild.app/">
+<meta property="og:image" content="https://ashbuild.app/assets/brand/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ color-scheme:light }
+.home:has([data-app="avolens"]:hover),.home:has([data-app="avolens"]:focus-visible){--wall:#0e0e12;--wall-ink:#ffffff}
+.home:has([data-app="dino"]:hover),.home:has([data-app="dino"]:focus-visible){--wall:#1d6b3a;--wall-ink:#f1f7f3}
+.home:has([data-app="duoclash"]:hover),.home:has([data-app="duoclash"]:focus-visible){--wall:#c42b2b;--wall-ink:#ffffff}
+.home:has([data-app="eggthief"]:hover),.home:has([data-app="eggthief"]:focus-visible){--wall:#b8301c;--wall-ink:#ffffff}
+.home:has([data-app="freed"]:hover),.home:has([data-app="freed"]:focus-visible){--wall:#2563eb;--wall-ink:#ffffff}
+.home:has([data-app="gemrings"]:hover),.home:has([data-app="gemrings"]:focus-visible){--wall:#2d1e9b;--wall-ink:#ffffff}
+.home:has([data-app="liquidglass"]:hover),.home:has([data-app="liquidglass"]:focus-visible){--wall:#111827;--wall-ink:#ffffff}
+.home:has([data-app="posebuddy"]:hover),.home:has([data-app="posebuddy"]:focus-visible){--wall:#cfeffc;--wall-ink:#0a1a28}
+.home:has([data-app="pouched"]:hover),.home:has([data-app="pouched"]:focus-visible){--wall:#075985;--wall-ink:#ffffff}
+.home:has([data-app="respawn"]:hover),.home:has([data-app="respawn"]:focus-visible){--wall:#0b131a;--wall-ink:#f5f5f7}
+.home:has([data-app="salahfirst"]:hover),.home:has([data-app="salahfirst"]:focus-visible){--wall:#26336e;--wall-ink:#fbf7f0}
+.home:has([data-app="skypulse"]:hover),.home:has([data-app="skypulse"]:focus-visible){--wall:#132430;--wall-ink:#f4f8fa}
+.home:has([data-app="squishybun"]:hover),.home:has([data-app="squishybun"]:focus-visible){--wall:#ff9cc0;--wall-ink:#3e1a2c}
+.home:has([data-app="trycut"]:hover),.home:has([data-app="trycut"]:focus-visible){--wall:#1c1713;--wall-ink:#f7f4ef}
+.home:has([data-app="unpopularopinion"]:hover),.home:has([data-app="unpopularopinion"]:focus-visible){--wall:#2a0f45;--wall-ink:#fbf7ff}
+.home:has([data-app="veil"]:hover),.home:has([data-app="veil"]:focus-visible){--wall:#5856d6;--wall-ink:#ffffff}
+.home:has([data-app="zakat"]:hover),.home:has([data-app="zakat"]:focus-visible){--wall:#d9a441;--wall-ink:#1c1713}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Ash Build", "url": "https://ashbuild.app/", "email": "contact@ashbuild.app", "logo": "https://ashbuild.app/assets/brand/ash-build-512.png", "parentOrganization": {"@type": "Organization", "name": "VOLTGENIX LLC"}}</script>
 </head>
-<body>
+<body class="studio">
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- Apple Frosted Navbar -->
-  <header>
-    <div class="container navbar">
-      <a href="/" class="brand">
-        <div class="brand-icon">⚡</div>
-        <span>Ash Build</span>
-      </a>
-      <nav>
-        <a href="#apps">Apps</a>
-        <a href="#support">Support</a>
-        <a href="mailto:contact@ashbuild.app" class="btn-contact-pill">
-          contact@ashbuild.app
-        </a>
-      </nav>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">a</span><span>Ash Build</span></a>
+    <nav class="nav-links" aria-label="Site">
+      <a href="#apps">Apps</a>
+      <a href="#support">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="panel home" aria-labelledby="home-title">
+  <div class="wrap home-in">
+    <div class="home-copy">
+      <h1 id="home-title" class="display h1">Small apps that do one job well.</h1>
+      <p class="lead">Ash Build is an independent studio making Android apps and games. Every app here has its own website, privacy policy and support page.</p>
+      <p class="home-meta">Questions about an app? <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></p>
     </div>
-  </header>
-
-  <main class="container">
-
-    <!-- Hero -->
-    <section class="hero">
-      <div class="eyebrow">Independent Mobile Studio</div>
-      <h1>Apps crafted with intention.</h1>
-      <p>Focused daily utilities, mindful habit trackers, and games engineered for Android with privacy at the core.</p>
-    </section>
-
-    <!-- App Showcase -->
-    <section id="apps">
-      <div class="section-head">
-        <h2>Published Applications</h2>
-        <p>Official product portals, store links, and documentation.</p>
-      </div>
-
-      <div class="apps-grid">
-
-        <!-- 1. FREED (FEATURED) -->
-        <article class="app-card app-card-featured">
-          <div class="card-media">
-            <img src="/assets/freed-banner.png" alt="Freed Feature Graphic">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/freed.png" alt="Freed Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>Freed: Quit Vaping Tracker</h3>
-                  <span class="app-pill">Lifestyle & Habits</span>
-                </div>
-              </div>
-              <p>Break free from vaping progressively without the misery of cold turkey. Features adaptive daily limits, real-time nicotine detox simulation, craving breathwork, and clinical report export.</p>
-              <div class="pkg-label">Package: app.freed.mobile</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://freed.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://freed.ashbuild.app/policy/">Privacy Policy</a>
-                <a href="https://freed.ashbuild.app/terms/">Terms</a>
-                <a href="https://freed.ashbuild.app/delete-account/">Data Deletion</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 2. AVOLENS -->
-        <article class="app-card">
-          <div class="card-media">
-            <img src="/assets/avolens-banner.png" alt="AvoLens Banner">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/avolens.png" alt="AvoLens Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>AvoLens: AI Calorie Counter</h3>
-                  <span class="app-pill">Health & AI</span>
-                </div>
-              </div>
-              <p>Snap a photo of any meal for instant, accurate macronutrient and calorie breakdown. Fast, frictionless nutrition tracking powered by computer vision.</p>
-              <div class="pkg-label">Package: app.avolens.mobile</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://avolens.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://avolens.ashbuild.app/policy/">Privacy Policy</a>
-                <a href="https://avolens.ashbuild.app/terms/">Terms</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 3. POUCHED -->
-        <article class="app-card">
-          <div class="card-media">
-            <img src="/assets/pouched-banner.jpg" alt="Pouched Banner">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/pouched.png" alt="Pouched Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>Pouched: Quit Nicotine Pouches</h3>
-                  <span class="app-pill">Health & Recovery</span>
-                </div>
-              </div>
-              <p>Dedicated cessation companion built specifically for quitting nicotine pouches (ZYN, Velo). Daily taper schedules, relapse tracking, and craving breathwork.</p>
-              <div class="pkg-label">Package: app.pouched.mobile</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://pouched.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://pouched.ashbuild.app/policy/">Privacy Policy</a>
-                <a href="https://pouched.ashbuild.app/terms/">Terms</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 4. RESPAWN -->
-        <article class="app-card">
-          <div class="card-media">
-            <img src="/assets/respawn-banner.jpg" alt="Respawn Banner">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/respawn.png" alt="Respawn Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>Respawn: Game Map IRL</h3>
-                  <span class="app-pill">Navigation & Games</span>
-                </div>
-              </div>
-              <p>Transforms real-world navigation into an open-world video game mini-map. Features retro, GTA, and fantasy styled HUDs with zero background tracking.</p>
-              <div class="pkg-label">Package: app.Respawn.mobile</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://respawn.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://respawn.ashbuild.app/privacy.html">Privacy Policy</a>
-                <a href="https://respawn.ashbuild.app/terms.html">Terms</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 5. UNPOPULAR OPINION -->
-        <article class="app-card">
-          <div class="card-media">
-            <img src="/assets/unpopular-banner.png" alt="Unpopular Opinion Banner">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/unpopularopinion.png" alt="Unpopular Opinion Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>Unpopular Opinion: Party Game</h3>
-                  <span class="app-pill">Social & Trivia</span>
-                </div>
-              </div>
-              <p>The provocative party debate game. Vote on spicy, controversial hot takes, compare percentage answers with opponents, and spark discussions.</p>
-              <div class="pkg-label">Package: mobile.UnpopularOpinion.game</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://unpopularopinion.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://unpopularopinion.ashbuild.app/policy/">Privacy Policy</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-
-        <!-- 6. DUOCLASH -->
-        <article class="app-card">
-          <div class="card-media">
-            <img src="/assets/duoclash-banner.jpg" alt="DuoClash Banner">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/duoclash.png" alt="DuoClash Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>DuoClash: 2 Player Games 1v1</h3>
-                  <span class="app-pill">Party & Local Multiplayer</span>
-                </div>
-              </div>
-              <p>Ten fast face-to-face duels on one phone: air hockey, tug of war, ricochet tanks, sumo and more. Split-screen multi-touch, a best-of-5 Tournament Cup, and a bot when you play alone. Plays offline.</p>
-              <div class="pkg-label">Package: game.duoclash.mobile</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://duoclash.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://duoclash.ashbuild.app/privacy/">Privacy Policy</a>
-                <a href="https://duoclash.ashbuild.app/terms/">Terms</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 7. GEM RINGS -->
-        <article class="app-card">
-          <div class="card-media">
-            <img src="/assets/gemrings-banner.jpg" alt="Gem Rings Feature Graphic">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/gemrings.png" alt="Gem Rings Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>Gem Rings: Rotate Ring Puzzle</h3>
-                  <span class="app-pill">Puzzle &amp; Brain Game</span>
-                </div>
-              </div>
-              <p>Rotate, untangle, and pop colorful interlocked rings with one finger. 1,000+ relaxing offline levels, zero timers, 6 unlockable themes (Classic, Glossy Jelly, Gold Jewelry, Candy, Neon, Ice), and Momo the red panda.</p>
-              <div class="pkg-label">Package: com.ashbuild.rings</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://gemrings.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://gemrings.ashbuild.app/privacy/">Privacy Policy</a>
-                <a href="https://gemrings.ashbuild.app/terms/">Terms</a>
-                <a href="https://gemrings.ashbuild.app/support/">Support</a>
-                <a href="https://gemrings.ashbuild.app/delete-account/">Data Deletion</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 8. SALAHFIRST (FEATURED) -->
-        <article class="app-card app-card-featured">
-          <div class="card-media">
-            <img src="/assets/salahfirst-banner.png" alt="SalahFirst Feature Graphic">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/salahfirst.png" alt="SalahFirst Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>SalahFirst: Prayer &amp; App Lock</h3>
-                  <span class="app-pill">Lifestyle &amp; Worship</span>
-                </div>
-              </div>
-              <p>Pray first, scroll later. Pause distracting apps at prayer time until you pray, paired with accurate offline prayer times, full Quran with audio, authentic Hisnul Muslim duas, haptic tasbih, Qibla compass, and home-screen widgets.</p>
-              <div class="pkg-label">Package: com.ashbuild.salahfirst</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://salahfirst.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://salahfirst.ashbuild.app/privacy/">Privacy Policy</a>
-                <a href="https://salahfirst.ashbuild.app/terms/">Terms</a>
-                <a href="https://salahfirst.ashbuild.app/support/">Support</a>
-                <a href="https://salahfirst.ashbuild.app/delete-account/">Data Deletion</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 9. DINO PARK PRANKSTER 3D -->
-        <article class="app-card">
-          <div class="card-media">
-            <img src="/assets/dino-banner.png" alt="Dino Park Prankster 3D Feature Graphic">
-          </div>
-          <div class="card-content">
-            <div class="card-body">
-              <div class="card-header">
-                <img src="/assets/dino.png" alt="Dino Park Prankster 3D Icon" class="app-squircle-icon">
-                <div class="app-info">
-                  <h3>Dino Park Prankster 3D</h3>
-                  <span class="app-pill">Simulation &amp; Action</span>
-                </div>
-              </div>
-              <p>Prank tourists, outrun security guards, ride Blue Raptors, trigger dinosaur stampedes, and morph into a T-Rex inside a sunny 3D Jurassic Waterpark sandbox.</p>
-              <div class="pkg-label">Package: com.dinoprank.jurassicchaos</div>
-            </div>
-            <div class="card-footer">
-              <a href="https://dino.ashbuild.app/" class="btn-apple">Visit Site ↗</a>
-              <div class="legal-links">
-                <a href="https://dino.ashbuild.app/privacy/">Privacy Policy</a>
-                <a href="https://dino.ashbuild.app/terms/">Terms</a>
-                <a href="https://dino.ashbuild.app/support/">Support</a>
-                <a href="https://dino.ashbuild.app/delete-account/">Data Deletion</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Support Section -->
-    <section id="support" class="support-box">
-      <h2>Studio Support</h2>
-      <p>Have inquiries, need support with an active purchase, want to request account or data deletion, or report a bug? We are here to help.</p>
-      <a href="mailto:contact@ashbuild.app" class="mail-link-btn">
-        ✉️ contact@ashbuild.app
-      </a>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-content">
-      <div>
-        <p>&copy; 2026 <strong>Ash Build</strong>. All rights reserved.</p>
-      </div>
-      <div>
-        <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a>
-      </div>
+    <div class="launcher">
+      <ul class="grid" id="grid" aria-label="Ash Build apps">
+        <li data-k="avolens avolens calorie counter macro tracker nutrition diet food photo ai glp-1 weight protein ai calorie counter. snap a meal, scan a label or speak it for calories and macros, with optional glp-1 tracking."><a class="tile" data-app="avolens" href="https://avolens.ashbuild.app/"><img class="" src="/assets/icons/avolens.webp" alt="" width="78" height="78"><span class="tile-label">AvoLens</span></a></li>
+        <li data-k="dino park prankster 3d dino prank dinosaur dino prank 3d sandbox t-rex raptor jurassic park game 3d prank sandbox. prank tourists, ride raptors, trigger stampedes and turn into a t-rex."><a class="tile" data-app="dino" href="https://dino.ashbuild.app/"><img class="" src="/assets/icons/dino.webp" alt="" width="78" height="78"><span class="tile-label">Dino Prank</span></a></li>
+        <li data-k="duoclash duoclash 2 player two player games 1v1 duel local multiplayer air hockey tanks offline party 2 player games on one phone. ten fast 1v1 duels, split screen, with a bot when you play alone."><a class="tile" data-app="duoclash" href="https://duoclash.ashbuild.app/"><img class="" src="/assets/icons/duoclash.webp" alt="" width="78" height="78"><span class="tile-label">DuoClash</span></a></li>
+        <li data-k="egg thief egg thief egg thief steal eggs pets farm hatch guardian game offline kids sneak in, grab the egg, outrun the guardian. hatch 40 pets across six biomes."><a class="tile" data-app="eggthief" href="https://eggthief.ashbuild.app/"><img class="" src="/assets/icons/eggthief.webp" alt="" width="78" height="78"><span class="tile-label">Egg Thief</span></a></li>
+        <li data-k="freed freed quit vaping vape puff tracker nicotine taper e-cigarette cravings quit vaping gradually. a daily puff limit that steps down, craving tools, an ai coach and a savings tracker."><a class="tile" data-app="freed" href="https://freed.ashbuild.app/"><img class="" src="/assets/icons/freed.webp" alt="" width="78" height="78"><span class="tile-label">Freed</span></a></li>
+        <li data-k="gem rings gem rings puzzle rings rotate untangle brain momo red panda offline rotate ring puzzle. untangle and pop interlocked rings across 1,000+ relaxing offline levels."><a class="tile" data-app="gemrings" href="https://gemrings.ashbuild.app/"><img class="" src="/assets/icons/gemrings.webp" alt="" width="78" height="78"><span class="tile-label">Gem Rings</span></a></li>
+        <li data-k="liquid glass widgets liquid glass widgets home screen glass liquid os 26 clock weather battery customize ios style 350+ frosted glass widgets for your home screen: clocks, weather, notes, battery, games and more."><a class="tile" data-app="liquidglass" href="https://liquidglass.ashbuild.app/"><img class="" src="/assets/icons/liquidglass.webp" alt="" width="78" height="78"><span class="tile-label">Liquid Glass</span></a></li>
+        <li data-k="posebuddy posebuddy pose camera photo selfie guide poses couples group photography pose guide camera. a faded pose over your live camera, so you can line up and shoot."><a class="tile" data-app="posebuddy" href="https://posebuddy.ashbuild.app/"><img class="" src="/assets/icons/posebuddy.webp" alt="" width="78" height="78"><span class="tile-label">PoseBuddy</span></a></li>
+        <li data-k="pouched pouched quit nicotine pouches zyn velo snus dip taper tracker cravings quit nicotine pouches gradually. a taper plan, craving tools, an ai coach and a savings tracker."><a class="tile" data-app="pouched" href="https://pouched.ashbuild.app/"><img class="" src="/assets/icons/pouched.webp" alt="" width="78" height="78"><span class="tile-label">Pouched</span></a></li>
+        <li data-k="respawn maps respawn gps navigation maps driving hud mini-map game theme android auto game-style gps navigation. turn-by-turn driving with a mini-map radar, hud themes and voice guidance."><a class="tile" data-app="respawn" href="https://respawn.ashbuild.app/"><img class="" src="/assets/icons/respawn.webp" alt="" width="78" height="78"><span class="tile-label">Respawn</span></a></li>
+        <li data-k="salahfirst salahfirst salah prayer namaz quran islam muslim app lock adhan qibla tasbih dua pray first, scroll later. app lock at prayer time, offline prayer times, quran with audio, duas, tasbih and qibla."><a class="tile" data-app="salahfirst" href="https://salahfirst.ashbuild.app/"><img class="" src="/assets/icons/salahfirst.webp" alt="" width="78" height="78"><span class="tile-label">SalahFirst</span></a></li>
+        <li data-k="skypulse skypulse flight radar tracker plane airport aviation adsb status gate live flight radar. planes on a map, flight status, airport boards and gate alerts."><a class="tile" data-app="skypulse" href="https://skypulse.ashbuild.app/"><img class="" src="/assets/icons/skypulse.webp" alt="" width="78" height="78"><span class="tile-label">SkyPulse</span></a></li>
+        <li data-k="squishy bun squishy bun squishy bun unbox asmr blind bag collect cute squishies kawaii game unbox asmr. open blind bags, squeeze cute squishies and collect all 40 buns."><a class="tile" data-app="squishybun" href="https://squishybun.ashbuild.app/"><img class="" src="/assets/icons/squishybun.webp" alt="" width="78" height="78"><span class="tile-label">Squishy Bun</span></a></li>
+        <li data-k="trycut trycut hair hairstyle haircut beard color colour ai try on barber salon ai hairstyle try-on. see cuts, colours and beards on your own photo before you sit in the chair."><a class="tile" data-app="trycut" href="https://trycut.ashbuild.app/"><img class="" src="/assets/icons/trycut.webp" alt="" width="78" height="78"><span class="tile-label">Trycut</span></a></li>
+        <li data-k="unpopular opinion unpopular unpopular opinion party game hot takes debate friends trivia the party debate game. vote on spicy hot takes and see how your answers compare."><a class="tile" data-app="unpopularopinion" href="https://unpopularopinion.ashbuild.app/"><img class="" src="/assets/icons/unpopularopinion.webp" alt="" width="78" height="78"><span class="tile-label">Unpopular</span></a></li>
+        <li data-k="veil veil privacy screen filter dim tilt peek guard privacy screen. dims and covers your screen when your phone tilts, you look away or someone else looks in."><a class="tile" data-app="veil" href="https://veil.ashbuild.app/"><img class="" src="/assets/icons/veil.webp" alt="" width="78" height="78"><span class="tile-label">Veil</span></a></li>
+        <li data-k="zakat calculator zakat zakat nisab islam muslim gold silver charity sadaqah calculator zakat on gold, silver, cash, savings and business assets, with today&#39;s nisab in your currency."><a class="tile" data-app="zakat" href="https://zakat.ashbuild.app/"><span class="ph " style="background:#1c1713;color:#d9a441" aria-hidden="true">Z</span><span class="tile-label">Zakat</span></a></li>
+      </ul>
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg>
+        <span class="visually-hidden">Search apps</span>
+        <input id="q" type="search" placeholder="Search apps" autocomplete="off" enterkeyhint="go" spellcheck="false">
+      </label>
+      <p class="empty" id="empty" role="status" hidden>No app matches that. Try another word, or email contact@ashbuild.app.</p>
     </div>
-  </footer>
+  </div>
+</section>
 
+<section class="section" id="apps" aria-labelledby="apps-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="apps-title" class="display h2">All apps</h2>
+      <p>Each app&rsquo;s website, Google Play page, privacy policy, terms and support, in one list.</p>
+    </div>
+    <div class="group" data-group>
+      <h3>Health and habits</h3>
+      <ul class="rows">
+        <li class="row" id="app-avolens" data-k="avolens avolens calorie counter macro tracker nutrition diet food photo ai glp-1 weight protein ai calorie counter. snap a meal, scan a label or speak it for calories and macros, with optional glp-1 tracking.">
+          <img class="row-icon" src="/assets/icons/avolens.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://avolens.ashbuild.app/">AvoLens</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>AI calorie counter. Snap a meal, scan a label or speak it for calories and macros, with optional GLP-1 tracking.</p>
+          <div class="row-links">
+            <a href="https://avolens.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=app.avolens.mobile" rel="noopener">Google Play</a><a href="https://avolens.ashbuild.app/privacy/">Privacy</a><a href="https://avolens.ashbuild.app/terms/">Terms</a><a href="https://avolens.ashbuild.app/support/">Support</a><a href="https://avolens.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-pouched" data-k="pouched pouched quit nicotine pouches zyn velo snus dip taper tracker cravings quit nicotine pouches gradually. a taper plan, craving tools, an ai coach and a savings tracker.">
+          <img class="row-icon" src="/assets/icons/pouched.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://pouched.ashbuild.app/">Pouched</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>Quit nicotine pouches gradually. A taper plan, craving tools, an AI coach and a savings tracker.</p>
+          <div class="row-links">
+            <a href="https://pouched.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=app.pouched.mobile" rel="noopener">Google Play</a><a href="https://pouched.ashbuild.app/privacy/">Privacy</a><a href="https://pouched.ashbuild.app/terms/">Terms</a><a href="https://pouched.ashbuild.app/support/">Support</a><a href="https://pouched.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-freed" data-k="freed freed quit vaping vape puff tracker nicotine taper e-cigarette cravings quit vaping gradually. a daily puff limit that steps down, craving tools, an ai coach and a savings tracker.">
+          <img class="row-icon" src="/assets/icons/freed.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://freed.ashbuild.app/">Freed</a></h4>
+          </div>
+          <p>Quit vaping gradually. A daily puff limit that steps down, craving tools, an AI coach and a savings tracker.</p>
+          <div class="row-links">
+            <a href="https://freed.ashbuild.app/">Website</a><a href="https://freed.ashbuild.app/privacy/">Privacy</a><a href="https://freed.ashbuild.app/terms/">Terms</a><a href="https://freed.ashbuild.app/support/">Support</a><a href="https://freed.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="group" data-group>
+      <h3>Faith</h3>
+      <ul class="rows">
+        <li class="row" id="app-salahfirst" data-k="salahfirst salahfirst salah prayer namaz quran islam muslim app lock adhan qibla tasbih dua pray first, scroll later. app lock at prayer time, offline prayer times, quran with audio, duas, tasbih and qibla.">
+          <img class="row-icon" src="/assets/icons/salahfirst.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://salahfirst.ashbuild.app/">SalahFirst</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>Pray first, scroll later. App Lock at prayer time, offline prayer times, Quran with audio, duas, tasbih and Qibla.</p>
+          <div class="row-links">
+            <a href="https://salahfirst.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=com.ashbuild.salahfirst" rel="noopener">Google Play</a><a href="https://salahfirst.ashbuild.app/privacy/">Privacy</a><a href="https://salahfirst.ashbuild.app/terms/">Terms</a><a href="https://salahfirst.ashbuild.app/support/">Support</a><a href="https://salahfirst.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-zakat" data-k="zakat calculator zakat zakat nisab islam muslim gold silver charity sadaqah calculator zakat on gold, silver, cash, savings and business assets, with today&#39;s nisab in your currency.">
+          <span class="ph row-icon" style="background:#1c1713;color:#d9a441" aria-hidden="true">Z</span>
+          <div class="row-title">
+            <h4><a href="https://zakat.ashbuild.app/">Zakat Calculator</a></h4>
+          </div>
+          <p>Zakat on gold, silver, cash, savings and business assets, with today&#39;s Nisab in your currency.</p>
+          <div class="row-links">
+            <a href="https://zakat.ashbuild.app/">Website</a><a href="https://zakat.ashbuild.app/privacy/">Privacy</a><a href="https://zakat.ashbuild.app/terms/">Terms</a><a href="https://zakat.ashbuild.app/support/">Support</a><a href="https://zakat.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="group" data-group>
+      <h3>Tools</h3>
+      <ul class="rows">
+        <li class="row" id="app-skypulse" data-k="skypulse skypulse flight radar tracker plane airport aviation adsb status gate live flight radar. planes on a map, flight status, airport boards and gate alerts.">
+          <img class="row-icon" src="/assets/icons/skypulse.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://skypulse.ashbuild.app/">SkyPulse</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>Live flight radar. Planes on a map, flight status, airport boards and gate alerts.</p>
+          <div class="row-links">
+            <a href="https://skypulse.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=app.skypulse.flightradar.tracker" rel="noopener">Google Play</a><a href="https://skypulse.ashbuild.app/privacy/">Privacy</a><a href="https://skypulse.ashbuild.app/terms/">Terms</a><a href="https://skypulse.ashbuild.app/support/">Support</a><a href="https://skypulse.ashbuild.app/delete-data/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-liquidglass" data-k="liquid glass widgets liquid glass widgets home screen glass liquid os 26 clock weather battery customize ios style 350+ frosted glass widgets for your home screen: clocks, weather, notes, battery, games and more.">
+          <img class="row-icon" src="/assets/icons/liquidglass.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://liquidglass.ashbuild.app/">Liquid Glass Widgets</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>350+ frosted glass widgets for your home screen: clocks, weather, notes, battery, games and more.</p>
+          <div class="row-links">
+            <a href="https://liquidglass.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=com.glassui.liquidwidgets" rel="noopener">Google Play</a><a href="https://liquidglass.ashbuild.app/privacy/">Privacy</a><a href="https://liquidglass.ashbuild.app/terms/">Terms</a><a href="https://liquidglass.ashbuild.app/support/">Support</a>
+          </div>
+        </li>
+        <li class="row" id="app-veil" data-k="veil veil privacy screen filter dim tilt peek guard privacy screen. dims and covers your screen when your phone tilts, you look away or someone else looks in.">
+          <img class="row-icon" src="/assets/icons/veil.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://veil.ashbuild.app/">Veil</a></h4><span class="status">Coming soon</span>
+          </div>
+          <p>Privacy screen. Dims and covers your screen when your phone tilts, you look away or someone else looks in.</p>
+          <div class="row-links">
+            <a href="https://veil.ashbuild.app/">Website</a><a href="https://veil.ashbuild.app/privacy/">Privacy</a><a href="https://veil.ashbuild.app/terms/">Terms</a><a href="https://veil.ashbuild.app/support/">Support</a><a href="https://veil.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-posebuddy" data-k="posebuddy posebuddy pose camera photo selfie guide poses couples group photography pose guide camera. a faded pose over your live camera, so you can line up and shoot.">
+          <img class="row-icon" src="/assets/icons/posebuddy.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://posebuddy.ashbuild.app/">PoseBuddy</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>Pose guide camera. A faded pose over your live camera, so you can line up and shoot.</p>
+          <div class="row-links">
+            <a href="https://posebuddy.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy" rel="noopener">Google Play</a><a href="https://posebuddy.ashbuild.app/privacy/">Privacy</a><a href="https://posebuddy.ashbuild.app/terms/">Terms</a><a href="https://posebuddy.ashbuild.app/support/">Support</a><a href="https://posebuddy.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-trycut" data-k="trycut trycut hair hairstyle haircut beard color colour ai try on barber salon ai hairstyle try-on. see cuts, colours and beards on your own photo before you sit in the chair.">
+          <img class="row-icon" src="/assets/icons/trycut.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://trycut.ashbuild.app/">Trycut</a></h4><span class="status">Coming soon</span>
+          </div>
+          <p>AI hairstyle try-on. See cuts, colours and beards on your own photo before you sit in the chair.</p>
+          <div class="row-links">
+            <a href="https://trycut.ashbuild.app/">Website</a><a href="https://trycut.ashbuild.app/privacy/">Privacy</a><a href="https://trycut.ashbuild.app/terms/">Terms</a><a href="https://trycut.ashbuild.app/support/">Support</a><a href="https://trycut.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-respawn" data-k="respawn maps respawn gps navigation maps driving hud mini-map game theme android auto game-style gps navigation. turn-by-turn driving with a mini-map radar, hud themes and voice guidance.">
+          <img class="row-icon" src="/assets/icons/respawn.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://respawn.ashbuild.app/">Respawn Maps</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>Game-style GPS navigation. Turn-by-turn driving with a mini-map radar, HUD themes and voice guidance.</p>
+          <div class="row-links">
+            <a href="https://respawn.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=app.Respawn.mobile" rel="noopener">Google Play</a><a href="https://respawn.ashbuild.app/privacy/">Privacy</a><a href="https://respawn.ashbuild.app/terms/">Terms</a><a href="https://respawn.ashbuild.app/support/">Support</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="group" data-group>
+      <h3>Games</h3>
+      <ul class="rows">
+        <li class="row" id="app-gemrings" data-k="gem rings gem rings puzzle rings rotate untangle brain momo red panda offline rotate ring puzzle. untangle and pop interlocked rings across 1,000+ relaxing offline levels.">
+          <img class="row-icon" src="/assets/icons/gemrings.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://gemrings.ashbuild.app/">Gem Rings</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>Rotate ring puzzle. Untangle and pop interlocked rings across 1,000+ relaxing offline levels.</p>
+          <div class="row-links">
+            <a href="https://gemrings.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=com.ashbuild.rings" rel="noopener">Google Play</a><a href="https://gemrings.ashbuild.app/privacy/">Privacy</a><a href="https://gemrings.ashbuild.app/terms/">Terms</a><a href="https://gemrings.ashbuild.app/support/">Support</a><a href="https://gemrings.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-duoclash" data-k="duoclash duoclash 2 player two player games 1v1 duel local multiplayer air hockey tanks offline party 2 player games on one phone. ten fast 1v1 duels, split screen, with a bot when you play alone.">
+          <img class="row-icon" src="/assets/icons/duoclash.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://duoclash.ashbuild.app/">DuoClash</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>2 player games on one phone. Ten fast 1v1 duels, split screen, with a bot when you play alone.</p>
+          <div class="row-links">
+            <a href="https://duoclash.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=game.duoclash.mobile" rel="noopener">Google Play</a><a href="https://duoclash.ashbuild.app/privacy/">Privacy</a><a href="https://duoclash.ashbuild.app/terms/">Terms</a><a href="https://duoclash.ashbuild.app/support/">Support</a>
+          </div>
+        </li>
+        <li class="row" id="app-squishybun" data-k="squishy bun squishy bun squishy bun unbox asmr blind bag collect cute squishies kawaii game unbox asmr. open blind bags, squeeze cute squishies and collect all 40 buns.">
+          <img class="row-icon" src="/assets/icons/squishybun.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://squishybun.ashbuild.app/">Squishy Bun</a></h4><span class="status">Coming soon</span>
+          </div>
+          <p>Unbox ASMR. Open blind bags, squeeze cute squishies and collect all 40 buns.</p>
+          <div class="row-links">
+            <a href="https://squishybun.ashbuild.app/">Website</a><a href="https://squishybun.ashbuild.app/privacy/">Privacy</a><a href="https://squishybun.ashbuild.app/terms/">Terms</a><a href="https://squishybun.ashbuild.app/support/">Support</a><a href="https://squishybun.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-eggthief" data-k="egg thief egg thief egg thief steal eggs pets farm hatch guardian game offline kids sneak in, grab the egg, outrun the guardian. hatch 40 pets across six biomes.">
+          <img class="row-icon" src="/assets/icons/eggthief.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://eggthief.ashbuild.app/">Egg Thief</a></h4><span class="status">Coming soon</span>
+          </div>
+          <p>Sneak in, grab the egg, outrun the guardian. Hatch 40 pets across six biomes.</p>
+          <div class="row-links">
+            <a href="https://eggthief.ashbuild.app/">Website</a><a href="https://eggthief.ashbuild.app/privacy/">Privacy</a><a href="https://eggthief.ashbuild.app/terms/">Terms</a><a href="https://eggthief.ashbuild.app/support/">Support</a><a href="https://eggthief.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-dino" data-k="dino park prankster 3d dino prank dinosaur dino prank 3d sandbox t-rex raptor jurassic park game 3d prank sandbox. prank tourists, ride raptors, trigger stampedes and turn into a t-rex.">
+          <img class="row-icon" src="/assets/icons/dino.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://dino.ashbuild.app/">Dino Park Prankster 3D</a></h4><span class="status live">On Google Play</span>
+          </div>
+          <p>3D prank sandbox. Prank tourists, ride raptors, trigger stampedes and turn into a T-Rex.</p>
+          <div class="row-links">
+            <a href="https://dino.ashbuild.app/">Website</a><a href="https://play.google.com/store/apps/details?id=com.dinoprank.jurassicchaos" rel="noopener">Google Play</a><a href="https://dino.ashbuild.app/privacy/">Privacy</a><a href="https://dino.ashbuild.app/terms/">Terms</a><a href="https://dino.ashbuild.app/support/">Support</a><a href="https://dino.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+        <li class="row" id="app-unpopularopinion" data-k="unpopular opinion unpopular unpopular opinion party game hot takes debate friends trivia the party debate game. vote on spicy hot takes and see how your answers compare.">
+          <img class="row-icon" src="/assets/icons/unpopularopinion.webp" alt="" width="60" height="60">
+          <div class="row-title">
+            <h4><a href="https://unpopularopinion.ashbuild.app/">Unpopular Opinion</a></h4>
+          </div>
+          <p>The party debate game. Vote on spicy hot takes and see how your answers compare.</p>
+          <div class="row-links">
+            <a href="https://unpopularopinion.ashbuild.app/">Website</a><a href="https://unpopularopinion.ashbuild.app/privacy/">Privacy</a><a href="https://unpopularopinion.ashbuild.app/support/">Support</a><a href="https://unpopularopinion.ashbuild.app/delete-account/">Delete data</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="support" aria-labelledby="support-title">
+  <div class="wrap">
+    <div class="help">
+      <div>
+        <h2 id="support-title" class="display h2">Need help with an app?</h2>
+        <p class="muted">Email us and say which app it&rsquo;s about. Replies come from a real person at Ash Build.</p>
+        <a class="btn" href="mailto:contact@ashbuild.app">Email contact@ashbuild.app</a>
+      </div>
+      <ul class="help-list">
+        <li><strong>Purchases and refunds</strong><span>Google Play handles every payment. To cancel a subscription, open Google Play, tap your profile picture, then Payments &amp; subscriptions.</span></li>
+        <li><strong>Deleting your data</strong><span>Most apps have a Delete data page that explains how to remove everything. Find it in the list above.</span></li>
+        <li><strong>Privacy</strong><span>Each app&rsquo;s privacy policy lists what it collects, why, and who it&rsquo;s shared with.</span></li>
+        <li><strong>Reporting a bug</strong><span>Tell us the app, your phone model and Android version, and what happened just before the problem.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><span class="mark" aria-hidden="true">a</span><span>Ash Build</span></a>
+        <p>Ash Build is a studio of VOLTGENIX LLC, Houston, Texas.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="#apps">Apps</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></li>
+        <li><a href="/app-ads.txt">app-ads.txt</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Ash Build</span>
+    </div>
+  </div>
+</footer>
+
+<script>(function(){var q=document.getElementById('q');if(!q)return;var items=[].slice.call(document.querySelectorAll('[data-k]')),groups=[].slice.call(document.querySelectorAll('[data-group]')),empty=document.getElementById('empty');function run(){var v=q.value.trim().toLowerCase(),hits=0;items.forEach(function(el){var ok=!v||el.getAttribute('data-k').indexOf(v)>-1;el.hidden=!ok;if(ok&&el.parentNode.id==='grid')hits++});groups.forEach(function(g){g.hidden=!g.querySelector('.row:not([hidden])')});empty.hidden=hits>0}q.addEventListener('input',run);q.addEventListener('keydown',function(e){if(e.key==='Enter'&&q.value.trim()){var a=document.querySelector('#grid li:not([hidden]) a');if(a)location.href=a.href}})})();</script>
 </body>
 </html>

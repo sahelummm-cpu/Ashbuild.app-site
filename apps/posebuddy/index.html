@@ -1,55 +1,162 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PoseBuddy: pose guide camera</title>
 <meta name="description" content="A faded pose photo over your live camera. Line up, shoot, full-quality photo with no overlay. Saved poses and your photos work offline.">
 <link rel="canonical" href="https://posebuddy.ashbuild.app/">
-<link rel="icon" type="image/png" href="assets/posebuddy-icon-96.png">
-<link rel="apple-touch-icon" href="assets/posebuddy-icon-192.png">
-<link rel="stylesheet" href="assets/posebuddy.css?v=3">
-<meta name="theme-color" content="#0B0F14">
+<meta name="theme-color" content="#0b0f14">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PoseBuddy">
 <meta property="og:title" content="PoseBuddy: pose guide camera">
 <meta property="og:description" content="A faded pose photo over your live camera. Line up, shoot, full-quality photo with no overlay. Saved poses and your photos work offline.">
+<meta property="og:url" content="https://posebuddy.ashbuild.app/">
 <meta property="og:image" content="https://posebuddy.ashbuild.app/assets/posebuddy-feature.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:url" content="https://posebuddy.ashbuild.app/">
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#0b0f14;--ink:#f2f8fc;--muted:#a3b3c0;--card:#151a21;--card-2:#1e252e;--line:#2a323d;--hero:#cfeffc;--hero-2:#cfeffc;--hero-ink:#0a1a28;--hero-muted:#3d515f;--accent:#6fc4f5;--accent-ink:#0a1a28;--link:#6fc4f5;--focus:#6fc4f5 }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "PoseBuddy", "operatingSystem": "ANDROID", "applicationCategory": "PhotographyApplication", "url": "https://posebuddy.ashbuild.app/", "description": "A faded pose photo over your live camera. Line up, shoot, full-quality photo with no overlay. Saved poses and your photos work offline.", "publisher": {"@type": "Organization", "name": "Ash Build", "url": "https://ashbuild.app/"}, "downloadUrl": "https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy", "installUrl": "https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy"}</script>
 </head>
-<body>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="./"><img src="assets/posebuddy-icon-96.png" alt="" width="36" height="36">Pose<b>Buddy</b></a>
-<nav class="site-nav"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav>
-</div></header>
-<main class="wrap">
-<h1>Pose<b>Buddy</b></h1>
-<p class="lede">Pick a pose, see it faded over your live camera, line yourself up and shoot. The photo you keep is the camera’s full-quality frame: no overlay, no watermark.</p>
-<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy" rel="noopener">Get it on Google Play</a><a class="btn secondary" href="support/">Help &amp; FAQ</a></p>
-<div class="shots" role="list" aria-label="App screenshots">
-<img role="listitem" src="assets/posebuddy-shot-1.webp" width="540" height="960" alt="Nail any pose: a faded pose over the live camera, with a fade slider and flip button">
-<img role="listitem" src="assets/posebuddy-shot-2.webp" width="540" height="960" alt="14,000+ poses: the pose library with street, cafe and beach filters" loading="lazy">
-<img role="listitem" src="assets/posebuddy-shot-3.webp" width="540" height="960" alt="Your own photos: any gallery photo can be a pose" loading="lazy">
-<img role="listitem" src="assets/posebuddy-shot-4.webp" width="540" height="960" alt="Poses for couples and friends" loading="lazy">
-<img role="listitem" src="assets/posebuddy-shot-5.webp" width="540" height="960" alt="Level guide that turns green when the phone is straight" loading="lazy">
-<img role="listitem" src="assets/posebuddy-shot-6.webp" width="540" height="960" alt="Works with no internet: saved poses open offline" loading="lazy">
-<img role="listitem" src="assets/posebuddy-shot-7.webp" width="540" height="960" alt="Full quality, no watermark: photos saved clean to your gallery" loading="lazy">
+<body class="app dark">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>PoseBuddy</span></a>
+    <nav class="nav-links collapse" aria-label="PoseBuddy">
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#pricing">Pricing</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <a class="btn btn-sm nav-cta" href="https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="panel hero" aria-labelledby="app-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <img class="hero-icon" src="/media/icon-256.webp" alt="" width="104" height="104">
+      <h1 id="app-title" class="display h1">Nail any pose, every time.</h1>
+      <p class="lead">Pick a pose, see it faded over your live camera, line yourself up and shoot. The photo you keep is the camera&#39;s full-quality frame: no overlay, no watermark.</p>
+      <div class="hero-cta">
+        <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy" rel="noopener">Get it on Google Play</a>
+      </div>
+      <p class="hero-small">5 free poses, no sign-up.</p>
+    </div>
+    <div class="hero-media">
+      <div class="fan two">
+        <img src="/assets/posebuddy-shot-1.webp" alt="A pose faded over the live camera" width="540" height="960">
+        <img src="/assets/posebuddy-shot-2.webp" alt="PoseBuddy pose library" width="540" height="960" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="sec" id="features" aria-labelledby="h-1">
+    <div class="sec-head">
+      <h2 id="h-1" class="display h2">What you get</h2>
+    </div>
+    <div class="feats c3">
+      <div class="feat">
+        <h3>14,000+ real poses</h3>
+        <p>Solo, couples and groups. Search and filter, then flip, fade and line it up.</p>
+      </div>
+      <div class="feat">
+        <h3>Use your own photos as poses</h3>
+        <p>Any picture from your gallery can be the guide.</p>
+      </div>
+      <div class="feat">
+        <h3>Works with no internet</h3>
+        <p>Poses you save and your own photos stay on your phone and open offline.</p>
+      </div>
+      <div class="feat">
+        <h3>Grid and level guides</h3>
+        <p>Keep every shot straight. Front and back camera, zoom, tap to shoot.</p>
+      </div>
+      <div class="feat">
+        <h3>Private by design</h3>
+        <p>No account. Camera frames and your photos never leave your phone.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="screens" aria-labelledby="h-2">
+    <div class="sec-head">
+      <h2 id="h-2" class="display h2">How it looks</h2>
+    </div>
+    <div class="shots" tabindex="0" role="region" aria-label="Screenshots">
+      <figure class="shot">
+        <img src="/assets/posebuddy-shot-1.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/posebuddy-shot-2.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/posebuddy-shot-3.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/posebuddy-shot-4.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/posebuddy-shot-5.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/posebuddy-shot-6.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/assets/posebuddy-shot-7.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+    </div>
+  </section>
+  <section class="sec" id="pricing" aria-labelledby="h-3">
+    <div class="sec-head">
+      <h2 id="h-3" class="display h2">Free to try</h2>
+    </div>
+    <div class="prose-block"><p>You get 5 free poses with no sign-up. After that, PoseBuddy Pro unlocks unlimited poses, the full library and your own gallery as poses.</p><p>Plans: weekly (with a 3-day free trial), yearly or lifetime. Cancel any time in Google Play.</p>
+    </div>
+  </section>
 </div>
-<h2>What you get</h2>
-<ul class="features">
-<li><b>14,000+ real poses</b><span>Solo, couples and groups. Search and filter, then flip, fade and line it up.</span></li>
-<li><b>Use your own photos as poses</b><span>Any picture from your gallery can be the guide.</span></li>
-<li><b>Works with no internet</b><span>Poses you save and your own photos stay on your phone and open offline.</span></li>
-<li><b>Grid and level guides</b><span>Keep every shot straight. Front and back camera, zoom, tap to shoot.</span></li>
-<li><b>Private by design</b><span>No account. Camera frames and your photos never leave your phone.</span></li>
-</ul>
-<h2>Free to try</h2>
-<p>You get 5 free poses with no sign-up. After that PoseBuddy Pro unlocks unlimited poses, the full library and your own gallery as poses. Plans: weekly (with a 3-day free trial), yearly or lifetime. Cancel anytime in Google Play.</p>
+<section class="panel cta" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
+    <div>
+      <h2 id="cta-title" class="display h2">Line it up. Shoot.</h2><p>Try PoseBuddy free on Google Play.</p>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy" rel="noopener">Get it on Google Play</a>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer class="site-footer"><div class="wrap">
-<nav><a href="./">Home</a><a href="privacy/">Privacy Policy</a><a href="terms/">Terms of Use</a><a href="support/">Support</a></nav>
-<p>© 2026 Ash Build · <a href="https://ashbuild.app/">ashbuild.app</a> · <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></p>
-</div></footer>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>PoseBuddy</span></a>
+        <p>A pose guide camera: a faded pose over your live camera, so you can line up and shoot.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/delete-account/">Delete your data</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.ashbuild.posebuddy" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

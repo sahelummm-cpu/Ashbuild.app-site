@@ -1,24 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Delete Your Account and Data — AvoLens</title>
 <meta name="description" content="How to delete your AvoLens account and all associated data — in the app in one tap, or by web request if you no longer have the app installed. Includes exactly what is erased and what is retained.">
 <link rel="canonical" href="https://avolens.ashbuild.app/delete-account/">
-<link rel="icon" href="../assets/favicon.png" type="image/png">
-<link rel="stylesheet" href="../assets/style.css?v=2">
-
-<meta property="og:type" content="article">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="AvoLens">
 <meta property="og:title" content="Delete Your Account and Data — AvoLens">
-<meta property="og:description" content="Delete your AvoLens account and all associated data — in the app, or by web request.">
+<meta property="og:description" content="How to delete your AvoLens account and all associated data — in the app in one tap, or by web request if you no longer have the app installed. Includes exactly what is erased and what is retained.">
 <meta property="og:url" content="https://avolens.ashbuild.app/delete-account/">
 <meta property="og:image" content="https://avolens.ashbuild.app/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-
-<script type="application/ld+json">
-{
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#ffffff;--ink:#0e0e12;--muted:#5a5a60;--card:#f5f5f6;--card-2:#ececee;--line:#e6e6e9;--hero:#0e0e12;--hero-2:#0e0e12;--hero-ink:#ffffff;--hero-muted:#c0c0c1;--accent:#0e0e12;--accent-ink:#ffffff;--link:#0e0e12;--focus:#0e0e12 }
+</style>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Delete your AvoLens account and data",
@@ -36,137 +40,167 @@
       "text": "Send an email from the address registered to your AvoLens account with the subject 'Delete my AvoLens account'. Deletion is completed within 30 days and confirmed by reply."
     }
   ]
-}
-</script>
+}</script>
 </head>
-<body>
+<body class="doc-page light">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>AvoLens</span></a>
+    <nav class="nav-links collapse" aria-label="AvoLens">
+    </nav>
+    <a class="btn btn-sm nav-cta" href="https://play.google.com/store/apps/details?id=app.avolens.mobile" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
 
-<header class="site-header">
+<header class="panel doc-head">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28">AvoLens</a>
-    <nav class="site-nav">
-      <a href="../privacy/">Privacy</a>
-      <a href="../terms/">Terms</a>
-      <a href="../support/">Support</a>
-      <a href="../delete-account/">Delete data</a>
+    <a class="crumb" href="/"><img class="" src="/media/icon-256.webp" alt="" width="30" height="30"><span>AvoLens</span></a>
+    <h1 class="display">Delete your account and data</h1>
+    <p class="doc-meta">Applies to the AvoLens app, app.avolens.mobile · Last updated 27 August 2026</p>
+    <nav class="doc-tabs" aria-label="AvoLens documents">
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/terms/">Terms of use</a>
+      <a href="/support/">Support</a>
+      <a href="/delete-account/" aria-current="page">Delete your data</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-
-<h1>Delete your account and data</h1>
-<p class="meta">Applies to the AvoLens app, <code>app.avolens.mobile</code> · Last updated 27 August 2026</p>
-
+<div class="wrap doc">
+  <aside class="toc" aria-label="On this page">
+    <div class="toc-in toc-desk">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#in-app">Option 1 — In the app (immediate)</a></li>
+        <li><a href="#web">Option 2 — Request deletion by web</a></li>
+        <li><a href="#what">What gets deleted</a></li>
+        <li><a href="#partial">Deleting only some data</a></li>
+      </ol>
+    </div>
+    <details class="toc-mob">
+      <summary>On this page</summary>
+      <ol>
+        <li><a href="#in-app">Option 1 — In the app (immediate)</a></li>
+        <li><a href="#web">Option 2 — Request deletion by web</a></li>
+        <li><a href="#what">What gets deleted</a></li>
+        <li><a href="#partial">Deleting only some data</a></li>
+      </ol>
+    </details>
+  </aside>
+  <article class="prose">
 <p class="lede">There are two ways to permanently delete your AvoLens account and everything
 stored with it. Both erase the same data. Neither costs anything and neither requires you to
 explain yourself.</p>
-
 <h2 id="in-app">Option 1 — In the app (immediate)</h2>
-<div class="card">
-  <ol>
-    <li>Open <strong>AvoLens</strong></li>
-    <li>Go to <strong>Settings</strong></li>
-    <li>Scroll to <strong>Data &amp; privacy</strong></li>
-    <li>Tap <strong>Delete account</strong></li>
-    <li>Confirm</li>
-  </ol>
-  <p>Deletion runs immediately. Your account, your synced data and your progress photos are
+<div class="note">
+<ol>
+<li>Open <strong>AvoLens</strong></li>
+<li>Go to <strong>Settings</strong></li>
+<li>Scroll to <strong>Data &amp; privacy</strong></li>
+<li>Tap <strong>Delete account</strong></li>
+<li>Confirm</li>
+</ol>
+<p>Deletion runs immediately. Your account, your synced data and your progress photos are
   removed from our systems, and the app wipes the data stored on your device.</p>
 </div>
 <p class="small muted">Prefer to keep a copy first? <strong>Settings → Data &amp; privacy →
 Export CSV</strong> exports your food log, weights and measurements before you delete.</p>
-
 <h2 id="web">Option 2 — Request deletion by web</h2>
 <p>Use this if you have already uninstalled the app, cannot sign in, or would simply rather
 not do it in the app.</p>
-
-<div class="card">
-  <h3>Send us a deletion request</h3>
-  <p>Email avolens@ashbuild.app <strong>from the email address
+<div class="note">
+<h3>Send us a deletion request</h3>
+<p>Email avolens@ashbuild.app <strong>from the email address
   registered to your AvoLens account</strong> — that is how we verify the request is yours.
   Copy and paste this:</p>
-<pre>To: avolens@ashbuild.app
+<pre tabindex="0">To: avolens@ashbuild.app
 Subject: Delete my AvoLens account
-
 I request deletion of my AvoLens account and all associated data.
-
 Account email: (the email you signed up with)
 App: AvoLens (app.avolens.mobile)
-
 I confirm I am the owner of this account.</pre>
-  <p class="btn-row"><a class="btn" href="mailto:avolens@ashbuild.app?subject=Delete%20my%20AvoLens%20account&amp;body=I%20request%20deletion%20of%20my%20AvoLens%20account%20and%20all%20associated%20data.%0A%0AAccount%20email%3A%20%0AApp%3A%20AvoLens%20(app.avolens.mobile)%0A%0AI%20confirm%20I%20am%20the%20owner%20of%20this%20account.">Open a pre-filled email</a></p>
-  <p class="small muted">If you cannot email from the registered address, write from any
+<p class="btn-row"><a class="btn" href="mailto:avolens@ashbuild.app?subject=Delete%20my%20AvoLens%20account&amp;body=I%20request%20deletion%20of%20my%20AvoLens%20account%20and%20all%20associated%20data.%0A%0AAccount%20email%3A%20%0AApp%3A%20AvoLens%20(app.avolens.mobile)%0A%0AI%20confirm%20I%20am%20the%20owner%20of%20this%20account.">Open a pre-filled email</a></p>
+<p class="small muted">If you cannot email from the registered address, write from any
   address and we will verify your identity another way before deleting anything — we will
   not delete an account on an unverified request.</p>
 </div>
-
 <h3>What happens next</h3>
 <ul>
-  <li>We acknowledge your request within <strong>7 days</strong>.</li>
-  <li>Deletion is completed within <strong>30 days</strong>, and usually much sooner.</li>
-  <li>You get a confirmation reply when it is done.</li>
+<li>We acknowledge your request within <strong>7 days</strong>.</li>
+<li>Deletion is completed within <strong>30 days</strong>, and usually much sooner.</li>
+<li>You get a confirmation reply when it is done.</li>
 </ul>
-
 <h2 id="what">What gets deleted</h2>
-<div class="table-scroll">
+<div class="tbl-wrap">
 <table>
-  <thead><tr><th>Data</th><th>Deleted</th><th>Retention after deletion</th></tr></thead>
-  <tbody>
-    <tr><td>Account and login credentials (email, display name)</td><td>Yes</td><td>None</td></tr>
-    <tr><td>Synced food log, weights, BMI, body measurements, water and nutrient history</td><td>Yes</td><td>None</td></tr>
-    <tr><td>Medication (GLP-1) log</td><td>Yes</td><td>None</td></tr>
-    <tr><td>Progress photos</td><td>Yes</td><td>None</td></tr>
-    <tr><td>AI usage counters</td><td>Yes</td><td>None</td></tr>
-    <tr><td>Local data on your device</td><td>Yes, when deleted from inside the app</td><td>None</td></tr>
-    <tr><td>Encrypted backups</td><td>Purged on the normal backup cycle</td><td>Up to <strong>30 days</strong></td></tr>
-  </tbody>
+<thead><tr><th>Data</th><th>Deleted</th><th>Retention after deletion</th></tr></thead>
+<tbody>
+<tr><td>Account and login credentials (email, display name)</td><td>Yes</td><td>None</td></tr>
+<tr><td>Synced food log, weights, BMI, body measurements, water and nutrient history</td><td>Yes</td><td>None</td></tr>
+<tr><td>Medication (GLP-1) log</td><td>Yes</td><td>None</td></tr>
+<tr><td>Progress photos</td><td>Yes</td><td>None</td></tr>
+<tr><td>AI usage counters</td><td>Yes</td><td>None</td></tr>
+<tr><td>Local data on your device</td><td>Yes, when deleted from inside the app</td><td>None</td></tr>
+<tr><td>Encrypted backups</td><td>Purged on the normal backup cycle</td><td>Up to <strong>30 days</strong></td></tr>
+</tbody>
 </table>
 </div>
-
 <h3>What is not deleted, and why</h3>
 <ul>
-  <li><strong>Meal photos you scanned</strong> — nothing to delete. They were never stored;
+<li><strong>Meal photos you scanned</strong> — nothing to delete. They were never stored;
   they are processed for the estimate and discarded. See the
   <a href="../privacy/#ai">Privacy Policy</a>.</li>
-  <li><strong>Purchase and subscription records</strong> held by Google Play, Apple and our
+<li><strong>Purchase and subscription records</strong> held by Google Play, Apple and our
   billing provider. These are kept as long as tax and accounting law requires, and are
   outside our control.</li>
-  <li><strong>Data on your own device</strong> if you delete the account by web request
+<li><strong>Data on your own device</strong> if you delete the account by web request
   without the app installed. Uninstalling AvoLens removes it.</li>
 </ul>
-
-<div class="callout">
-  <strong>Deleting your account does not cancel your subscription</strong>
+<div class="note">
+<strong>Deleting your account does not cancel your subscription</strong>
   Subscriptions are billed by the app store, not by us. Cancel separately in
   <strong>Google Play → Subscriptions</strong> or <strong>Apple ID → Subscriptions</strong>,
   or you will continue to be charged.
 </div>
-
 <h2 id="partial">Deleting only some data</h2>
 <p>You do not have to delete the whole account to clear your history.
 <strong>Settings → Data &amp; privacy → Clear logged data</strong> erases your logs while
 keeping the account. Individual meals, weigh-ins, measurements and progress photos can each
 be deleted from their own screens.</p>
-
 <p class="small muted">Questions about a request: <a href="../support/">contact support</a>.
 For the full picture of what we hold and why, read the
 <a href="../privacy/">Privacy Policy</a>.</p>
+    <div class="doc-contact">
+      <h2>Questions?</h2>
+      <p>Email <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a> and include the app name, AvoLens.</p>
+    </div>
+  </article>
+</div>
 
 </main>
-
-<footer class="site-footer">
+<footer class="foot">
   <div class="wrap">
-    <nav>
-      <a href="../">Home</a>
-      <a href="../privacy/">Privacy Policy</a>
-      <a href="../terms/">Terms of Service</a>
-      <a href="../support/">Support</a>
-      <a href="../delete-account/">Delete my data</a>
-    </nav>
-    <p>© 2026 AvoLens.</p>
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>AvoLens</span></a>
+        <p>Snap it. AvoLens tracks it. An AI calorie counter and macro tracker for Android.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/delete-account/">Delete your data</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=app.avolens.mobile" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
   </div>
 </footer>
-
 </body>
 </html>

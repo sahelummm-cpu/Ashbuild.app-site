@@ -256,48 +256,31 @@ http_response_code(404);
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page Not Found - Ash Build</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: #0f172a;
-            color: #f8fafc;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            margin: 0;
-            text-align: center;
-            padding: 20px;
-        }
-        .box {
-            background: #1e293b;
-            border: 1px solid #334155;
-            padding: 40px;
-            border-radius: 16px;
-            max-width: 480px;
-        }
-        h1 { margin-top: 0; font-size: 2rem; color: #38bdf8; }
-        p { color: #94a3b8; font-size: 1.05rem; }
-        a.btn {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 12px 24px;
-            background: #2563eb;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Ash Build</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e8ece9">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+<link rel="stylesheet" href="/ui/ash.css">
 </head>
-<body>
-    <div class="box">
-        <h1>404 - Page Not Found</h1>
-        <p>The requested application page could not be located.</p>
-        <a href="https://ashbuild.app" class="btn">Return to Ash Build Portfolio</a>
+<body class="studio">
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">a</span><span>Ash Build</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="panel nf" aria-labelledby="nf-title">
+    <div class="wrap">
+      <h1 id="nf-title" class="display h1">This page isn&rsquo;t here.</h1>
+      <p>The link may be old or mistyped. Every Ash Build app, with its privacy policy and support page, is listed on the home page.</p>
+      <div class="hero-cta">
+        <a class="btn btn-hero" href="/">Go to Ash Build</a>
+        <a class="btn btn-ghost" href="mailto:contact@ashbuild.app">Email us</a>
+      </div>
     </div>
+  </section>
+</main>
 </body>
 </html>

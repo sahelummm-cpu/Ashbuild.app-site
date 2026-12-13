@@ -1,15 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DuoClash: 2 Player Games 1v1</title>
 <meta name="description" content="Ten fast face-to-face duel games for two players on one phone. Air hockey, tug of war, tanks and more. Plays offline.">
 <link rel="canonical" href="https://duoclash.ashbuild.app/">
-<link rel="icon" href="assets/duoclash-favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/duoclash-apple-touch.png">
-<link rel="stylesheet" href="assets/duoclash.css?v=1">
 <meta name="theme-color" content="#12161b">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DuoClash">
 <meta property="og:title" content="DuoClash: 2 Player Games 1v1">
@@ -17,91 +17,161 @@
 <meta property="og:url" content="https://duoclash.ashbuild.app/">
 <meta property="og:image" content="https://duoclash.ashbuild.app/assets/duoclash-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#12161b;--ink:#f1f3f6;--muted:#a3abb7;--card:#1c2026;--card-2:#262b33;--line:#2f3540;--hero:#c42b2b;--hero-2:#2f5fc4;--hero-ink:#ffffff;--hero-muted:#f9eaea;--accent:#ffc23d;--accent-ink:#1a1200;--link:#ffc23d;--focus:#ffc23d }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "DuoClash", "operatingSystem": "ANDROID", "applicationCategory": "GameApplication", "url": "https://duoclash.ashbuild.app/", "description": "Ten fast face-to-face duel games for two players on one phone. Air hockey, tug of war, tanks and more. Plays offline.", "publisher": {"@type": "Organization", "name": "Ash Build", "url": "https://ashbuild.app/"}, "downloadUrl": "https://play.google.com/store/apps/details?id=game.duoclash.mobile", "installUrl": "https://play.google.com/store/apps/details?id=game.duoclash.mobile"}</script>
 </head>
-<body>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="assets/duoclash-icon.png" alt="" width="30" height="30"><span><span class="r">Duo</span><span class="b">Clash</span></span></a>
-    <nav class="site-nav">
-      <a href="privacy/">Privacy</a>
-      <a href="terms/">Terms</a>
-      <a href="support/">Support</a>
+<body class="app dark">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>DuoClash</span></a>
+    <nav class="nav-links collapse" aria-label="DuoClash">
+      <a href="#games">Games</a>
+      <a href="#screens">Screens</a>
+      <a href="#ads">Ads</a>
+      <a href="/support/">Support</a>
     </nav>
+    <a class="btn btn-sm nav-cta" href="https://play.google.com/store/apps/details?id=game.duoclash.mobile" rel="noopener">Get the app</a>
   </div>
 </header>
+<main id="main">
 
-<main class="wrap">
-
-<section class="hero">
-  <img class="icon" src="assets/duoclash-icon.png" alt="DuoClash app icon" width="120" height="120">
-  <div>
-    <h1><span class="r">Duo</span><span class="b">Clash</span></h1>
-    <p>2 player games, 1v1, face to face on one phone.</p>
+<section class="panel hero split" aria-labelledby="app-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <img class="hero-icon" src="/media/icon-256.webp" alt="" width="104" height="104">
+      <h1 id="app-title" class="display h1">Two players. One phone.</h1>
+      <p class="lead">Put one phone flat between you and clash. Each player owns half the screen, and all ten games are quick, tactile duels. No second phone, no Wi-Fi, no sign-up.</p>
+      <div class="hero-cta">
+        <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=game.duoclash.mobile" rel="noopener">Get it on Google Play</a>
+      </div>
+      <p class="hero-small">Free on Google Play. Plays offline.</p>
+    </div>
+    <div class="hero-media">
+      <div class="fan two">
+        <img src="/media/duoclash-shot-1-540.webp" alt="DuoClash game menu" width="540" height="960">
+        <img src="/media/duoclash-shot-2-540.webp" alt="Air hockey duel" width="540" height="960" loading="lazy">
+      </div>
+    </div>
   </div>
 </section>
 
-<p class="lede">Put one phone flat between you and clash. Each player owns half of the screen, and
-all ten games are quick, tactile duels. No second phone, no wifi, no sign-up.</p>
-
-<div class="btn-row">
-  <a class="btn" href="https://play.google.com/store/apps/details?id=game.duoclash.mobile" rel="noopener">Get it on Google Play</a>
-  <a class="btn secondary" href="support/">Help &amp; FAQ</a>
+<div class="wrap">
+  <section class="sec" id="games" aria-labelledby="h-1">
+    <div class="sec-head">
+      <h2 id="h-1" class="display h2">10 games, each with its own 3D board</h2>
+    </div>
+    <ul class="list">
+      <li><b>Air Hockey</b><span>Physical puck, 3D mallets and a Smash Shot.</span></li>
+      <li><b>Energy Tug of War</b><span>Tap to pull; grab orbs for 2x Turbo Pulls.</span></li>
+      <li><b>Vanishing Tic-Tac-Toe</b><span>Three pieces each, the oldest vanishes. No ties.</span></li>
+      <li><b>Cyber Flash</b><span>A Western quick-draw. Draw early and you lose.</span></li>
+      <li><b>Coin Snatch</b><span>Grab the gold, dodge the decoy bombs.</span></li>
+      <li><b>Cyber Tanks</b><span>One-touch tanks and ricochet lasers in a brick maze.</span></li>
+      <li><b>Neon Paint Splat</b><span>A 15-second war to paint the most tiles.</span></li>
+      <li><b>Sumo Push</b><span>Shove your rival off a shrinking ring.</span></li>
+      <li><b>Connect 4</b><span>Classic four in a row with clattering 3D discs.</span></li>
+      <li><b>Color Trap</b><span>The Stroop test: the word says BLUE, the ink is red.</span></li>
+    </ul>
+  </section>
+  <section class="sec" id="two" aria-labelledby="h-2">
+    <div class="sec-head">
+      <h2 id="h-2" class="display h2">Built for two people, one screen</h2>
+    </div>
+    <div class="feats c4">
+      <div class="feat">
+        <h3>True split-screen multi-touch</h3>
+        <p>Both players play at once. The top half is turned around for Player 1, and one player&#39;s fingers never block the other&#39;s.</p>
+      </div>
+      <div class="feat">
+        <h3>Tournament Cup</h3>
+        <p>A best-of-5 across random games, ending with a champion on the podium.</p>
+      </div>
+      <div class="feat">
+        <h3>Playing alone? Take on the bot</h3>
+        <p>Casual, Pro or Unbeatable, in every game.</p>
+      </div>
+      <div class="feat">
+        <h3>Plays offline</h3>
+        <p>Every game runs on your phone with no connection. Ads, if you haven&#39;t removed them, load when you&#39;re online.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="screens" aria-labelledby="h-3">
+    <div class="sec-head">
+      <h2 id="h-3" class="display h2">Every board, up close</h2>
+    </div>
+    <div class="shots" tabindex="0" role="region" aria-label="Screenshots">
+      <figure class="shot">
+        <img src="/media/duoclash-shot-1-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/media/duoclash-shot-2-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/media/duoclash-shot-3-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/media/duoclash-shot-4-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/media/duoclash-shot-5-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/media/duoclash-shot-6-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/media/duoclash-shot-7-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+      <figure class="shot">
+        <img src="/media/duoclash-shot-8-540.webp" alt="" width="540" height="960" loading="lazy">
+      </figure>
+    </div>
+  </section>
+  <section class="sec" id="ads" aria-labelledby="h-4">
+    <div class="sec-head">
+      <h2 id="h-4" class="display h2">Ads, kept out of the way</h2>
+    </div>
+    <div class="prose-block"><p>The first three sessions have no ads at all. After that there is a small banner on the main menu and, at most, one full-screen ad after a finished Tournament Cup, never more than once every 3.5 minutes and never in the middle of a game.</p><p>A one-time Remove Ads purchase turns them all off for good.</p>
+    </div>
+  </section>
 </div>
-
-<div class="shots">
-  <img src="assets/duoclash-shot-1.jpg" alt="Main menu" width="540" height="960" loading="lazy">
-  <img src="assets/duoclash-shot-2.jpg" alt="Air Hockey" width="540" height="960" loading="lazy">
-  <img src="assets/duoclash-shot-3.jpg" alt="Energy Tug of War" width="540" height="960" loading="lazy">
-  <img src="assets/duoclash-shot-4.jpg" alt="Vanishing Tic-Tac-Toe" width="540" height="960" loading="lazy">
-  <img src="assets/duoclash-shot-5.jpg" alt="Cyber Tanks" width="540" height="960" loading="lazy">
-  <img src="assets/duoclash-shot-6.jpg" alt="Neon Paint Splat" width="540" height="960" loading="lazy">
-  <img src="assets/duoclash-shot-7.jpg" alt="Sumo Push" width="540" height="960" loading="lazy">
-  <img src="assets/duoclash-shot-8.jpg" alt="Color Trap" width="540" height="960" loading="lazy">
-</div>
-
-<h2>10 games, each with its own 3D board</h2>
-<ul class="games">
-  <li><b>Air Hockey</b><span>Physical puck, 3D mallets and a Smash Shot.</span></li>
-  <li><b>Energy Tug of War</b><span>Tap to pull; grab orbs for 2x Turbo Pulls.</span></li>
-  <li><b>Vanishing Tic-Tac-Toe</b><span>Three pieces each, the oldest vanishes. No ties.</span></li>
-  <li><b>Cyber Flash</b><span>A Western quick-draw. Draw early and you lose.</span></li>
-  <li><b>Coin Snatch</b><span>Grab the gold, dodge the decoy bombs.</span></li>
-  <li><b>Cyber Tanks</b><span>One-touch tanks and ricochet lasers in a brick maze.</span></li>
-  <li><b>Neon Paint Splat</b><span>A 15-second war to paint the most tiles.</span></li>
-  <li><b>Sumo Push</b><span>Shove your rival off a shrinking ring.</span></li>
-  <li><b>Connect 4</b><span>Classic four in a row with clattering 3D discs.</span></li>
-  <li><b>Color Trap</b><span>The Stroop test: the word says BLUE, the ink is red.</span></li>
-</ul>
-
-<h2>Built for two people, one screen</h2>
-<ul class="features">
-  <li><b>True split-screen multi-touch</b><span>Both players play at once. The top half is turned around for Player 1, and one player's fingers never block the other's.</span></li>
-  <li><b>Tournament Cup</b><span>A best-of-5 across random games, ending with a champion on the podium.</span></li>
-  <li><b>Playing alone? Take on the bot</b><span>Casual, Pro or Unbeatable, in every game.</span></li>
-  <li><b>Plays offline</b><span>Every game runs on your phone with no connection. Ads, if you have not removed them, load when you are online.</span></li>
-</ul>
-
-<h2>Ads, kept out of the way</h2>
-<p>The first three sessions have no ads at all. After that there is a small banner on the
-main menu and, at most, one full-screen ad after a finished Tournament Cup, never more than
-once every 3.5 minutes and never in the middle of a game. A one-time
-<strong>Remove Ads</strong> purchase turns them all off for good.</p>
+<section class="panel cta split" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
+    <div>
+      <h2 id="cta-title" class="display h2">Put the phone between you.</h2><p>DuoClash is free on Google Play and plays offline.</p>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-hero" href="https://play.google.com/store/apps/details?id=game.duoclash.mobile" rel="noopener">Get it on Google Play</a>
+    </div>
+  </div>
+</section>
 
 </main>
-
-<footer class="site-footer">
+<footer class="foot">
   <div class="wrap">
-    <nav>
-      <a href="./">Home</a>
-      <a href="privacy/">Privacy Policy</a>
-      <a href="terms/">Terms of Use</a>
-      <a href="support/">Support</a>
-      <a href="https://play.google.com/store/apps/details?id=game.duoclash.mobile" rel="noopener">Google Play</a>
-    </nav>
-    <p>© 2026 Ash Build · <a href="https://ashbuild.app/">ashbuild.app</a> · <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></p>
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>DuoClash</span></a>
+        <p>2 player games, 1v1, face to face on one phone.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=game.duoclash.mobile" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
   </div>
 </footer>
-
 </body>
 </html>

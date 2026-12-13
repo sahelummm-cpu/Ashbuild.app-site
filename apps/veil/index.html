@@ -1,63 +1,128 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Veil — Privacy Screen for Android</title>
-  <meta name="description" content="Veil dims your screen and covers it when your phone tilts, you look away, or someone else looks in. Harder to read for people beside you. For adults (18+).">
-  <link rel="canonical" href="https://veil.ashbuild.app/">
-  <meta name="theme-color" content="#5856D6">
-  <link rel="icon" type="image/png" href="/static/img/favicon.png">
-  <link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png">
-  <meta property="og:title" content="Veil — Privacy Screen for Android">
-  <meta property="og:description" content="Veil dims your screen and covers it when your phone tilts, you look away, or someone else looks in. Harder to read for people beside you. For adults (18+).">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://veil.ashbuild.app/static/img/og.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/static/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Veil — Privacy Screen for Android</title>
+<meta name="description" content="Veil dims your screen and covers it when your phone tilts, you look away, or someone else looks in. Harder to read for people beside you. For adults (18+).">
+<link rel="canonical" href="https://veil.ashbuild.app/">
+<meta name="theme-color" content="#f2f2f7">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Veil">
+<meta property="og:title" content="Veil — Privacy Screen for Android">
+<meta property="og:description" content="Veil dims your screen and covers it when your phone tilts, you look away, or someone else looks in. Harder to read for people beside you. For adults (18+).">
+<meta property="og:url" content="https://veil.ashbuild.app/">
+<meta property="og:image" content="https://veil.ashbuild.app/static/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/ui/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ui/ash.css?v=d2b9fb48">
+<style>
+:root{ --bg:#f2f2f7;--ink:#111114;--muted:#55555c;--card:#ffffff;--card-2:#e9e8fb;--line:rgba(60,60,67,.16);--hero:#5856d6;--hero-2:#5856d6;--hero-ink:#ffffff;--hero-muted:#e8e7f9;--accent:#5856d6;--accent-ink:#ffffff;--link:#4b49c4;--focus:#4b49c4 }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Veil", "operatingSystem": "ANDROID", "applicationCategory": "UtilitiesApplication", "url": "https://veil.ashbuild.app/", "description": "Veil dims your screen and covers it when your phone tilts, you look away, or someone else looks in. Harder to read for people beside you. For adults (18+).", "publisher": {"@type": "Organization", "name": "Ash Build", "url": "https://ashbuild.app/"}}</script>
 </head>
-<body>
-<nav class="nav">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Veil home"><img src="/static/img/icon-192.png" alt="" width="34" height="34">Veil</a>
-    <div class="nav-links">
+<body class="app light">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>Veil</span></a>
+    <nav class="nav-links collapse" aria-label="Veil">
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
       <a href="/support/">Support</a>
-      <a href="/terms/">Terms</a>
-      <a href="/privacy/">Privacy</a>
+    </nav>
+    <span class="chip nav-cta">Coming soon</span>
+  </div>
+</header>
+<main id="main">
+
+<section class="panel hero has-bigicon" aria-labelledby="app-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <img class="hero-icon" src="/media/icon-256.webp" alt="" width="104" height="104">
+      <h1 id="app-title" class="display h1">Keep your screen to yourself</h1>
+      <p class="lead">Veil dims your screen and covers it the moment your phone tilts, you look away, or someone else looks in.</p>
+      <div class="hero-cta">
+        <span class="chip">Coming soon to Google Play</span>
+        <a class="btn btn-ghost" href="#features">See how it works</a>
+      </div>
+      <p class="hero-small">For adults aged 18 and over. Android 8.0 or newer.</p>
     </div>
+    <div class="hero-media bigicon" aria-hidden="true"><img class="" src="/media/icon-256.webp" alt="" width="330" height="330"></div>
   </div>
-</nav>
-<main>
-<section class="hero"><div class="wrap">
-  <div>
-    <h1>Keep your screen <span>to yourself</span></h1>
-    <p class="lead">Veil dims your screen and covers it the moment your phone tilts, you look away, or someone else looks in. It makes your screen harder to read for people beside you.</p>
-    <div class="cta"><span class="btn off" aria-disabled="true">Coming soon to Google Play</span><a class="btn soft" href="/privacy/">Privacy policy</a></div>
-    <p class="small" style="margin-top:16px">For adults aged 18 and over. Android 8.0 or newer.</p>
-  </div>
-  <img class="icon" src="/static/img/icon-512.png" alt="Veil app icon" width="300" height="300">
-</div></section>
-<section class="features"><div class="wrap grid">
-  <div class="card"><h3>Dim Filter</h3><p>A darkening layer over any app, with tints and a fine pattern. Your touches still go straight through.</p></div>
-  <div class="card"><h3>Tilt Guard</h3><p>Covers the screen when your phone tips past the angle you choose, and uncovers it when you level it again.</p></div>
-  <div class="card"><h3>Instant Cover</h3><p>One tap to black out the screen. Tap twice to bring it back.</p></div>
-  <div class="card"><h3>Look-Away <span class="pill">PRO</span></h3><p>Uses the front camera to cover the screen when you look away from it.</p></div>
-  <div class="card"><h3>Peek Alert <span class="pill">PRO</span></h3><p>Covers the screen when a second face looks at it, and counts the glances blocked.</p></div>
-  <div class="card"><h3>Private by design</h3><p>Camera pictures are checked in memory and thrown away. Nothing is saved or uploaded. Core protection never shows an ad.</p></div>
-</div></section>
-</main>
-<footer>
-  <div class="wrap foot">
+</section>
+
+<div class="wrap">
+  <section class="sec" id="features" aria-labelledby="h-1">
+    <div class="sec-head">
+      <h2 id="h-1" class="display h2">Five ways to keep your screen private</h2><p>Turn on the ones you need. Core protection never shows an ad.</p>
+    </div>
+    <div class="feats c3">
+      <div class="feat">
+        <h3>Dim Filter</h3>
+        <p>A darkening layer over any app, with tints and a fine pattern. Your touches still go straight through.</p>
+      </div>
+      <div class="feat">
+        <h3>Tilt Guard</h3>
+        <p>Covers the screen when your phone tips past the angle you choose, and uncovers it when you level it again.</p>
+      </div>
+      <div class="feat">
+        <h3>Instant Cover</h3>
+        <p>One tap to black out the screen. Tap twice to bring it back.</p>
+      </div>
+      <div class="feat">
+        <h3>Look-Away<span class="pro">Pro</span></h3>
+        <p>Uses the front camera to cover the screen when you look away from it.</p>
+      </div>
+      <div class="feat">
+        <h3>Peek Alert<span class="pro">Pro</span></h3>
+        <p>Covers the screen when a second face looks at it, and counts the glances blocked.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="privacy" aria-labelledby="h-2">
+    <div class="box box-grid">
+      <div>
+        <h2 id="h-2" class="display h3">Private by design</h2><p class="muted">Camera pictures are checked in memory and thrown away. Nothing is saved or uploaded.</p><a class="box-link" href="/privacy/">Read the privacy policy</a>
+      </div>
+    </div>
+  </section>
+</div>
+<section class="panel cta" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
     <div>
-      <a class="brand" href="/"><img src="/static/img/icon-192.png" alt="" width="30" height="30">Veil</a>
-      <p style="margin:12px 0 0;max-width:26em">Veil: Privacy Screen for Android. A dim filter, tilt guard and look-away cover that make your screen harder to read for people beside you.</p>
+      <h2 id="cta-title" class="display h2">Your screen, your business.</h2><p>Veil is coming soon to Google Play.</p>
     </div>
-    <div><h4>Veil</h4><ul><li><a href="/">Home</a></li><li><a href="/support/">Support</a></li></ul></div>
-    <div><h4>Legal</h4><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></li></ul></div>
+    <div class="hero-cta">
+      <span class="chip">Coming soon to Google Play</span>
+    </div>
   </div>
-  <div class="wrap small" style="margin-top:26px">&copy; 2026 Ashbuild. Veil makes a screen harder to read from the side. It is not privacy glass and does not make a screen invisible.</div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img class="" src="/media/icon-256.webp" alt="" width="32" height="32"><span>Veil</span></a>
+        <p>A dim filter, tilt guard and look-away cover that make your screen harder to read for people beside you.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/delete-account/">Delete your data</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <a class="by" href="https://ashbuild.app/"><span class="mark" aria-hidden="true">a</span>Made by Ash Build</a>
+      <span>&copy; 2026 Ash Build. <a href="mailto:contact@ashbuild.app">contact@ashbuild.app</a></span>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
