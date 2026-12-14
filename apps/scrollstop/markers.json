@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "version": 1,
+  "apps": {
+    "instagram": {
+      "parts": {
+        "reels_tab": [
+          {
+            "kind": "viewId",
+            "value": "clips_viewer_view_pager"
+          },
+          {
+            "kind": "viewId",
+            "value": "clips_viewer_video_layout"
+          }
+        ],
+        "feed_reels": [],
+        "explore": [],
+        "stories": []
+      },
+      "allowMarkers": []
+    },
+    "youtube": {
+      "parts": {
+        "shorts": [
+          {
+            "kind": "viewId",
+            "value": "reel_recycler"
+          },
+          {
+            "kind": "viewId",
+            "value": "reel_player_page_container"
+          }
+        ]
+      },
+      "allowMarkers": []
+    },
+    "facebook": {
+      "parts": {
+        "reels": [
+          {
+            "kind": "selectedDesc",
+            "value": "Reels, tab 2 of 6"
+          }
+        ]
+      },
+      "allowMarkers": []
+    },
+    "tiktok": {
+      "parts": {
+        "feed": []
+      },
+      "allowMarkers": []
+    }
+  }
+}
