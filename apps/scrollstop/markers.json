@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "apps": {
     "instagram": {
       "parts": {
@@ -49,6 +49,17 @@
     "tiktok": {
       "parts": {
         "feed": []
+      },
+      "allowMarkers": []
+    },
+    "snapchat": {
+      "parts": {
+        "spotlight": [
+          {
+            "kind": "viewId",
+            "value": "spotlight_container"
+          }
+        ]
       },
       "allowMarkers": []
     }
