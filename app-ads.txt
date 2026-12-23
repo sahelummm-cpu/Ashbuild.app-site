@@ -162,3 +162,6 @@ smartadserver.com, 3964, RESELLER
 smartclip.net, 14679, RESELLER
 smartclip.net, 15458, RESELLER
 zetaglobal.net, 525, RESELLER
+facebook.com, 169479365374393, RESELLER, c3e20eee3f780d68
+pangleglobal.com, 5047268, DIRECT
+ironsrc.com, 697417, DIRECT
